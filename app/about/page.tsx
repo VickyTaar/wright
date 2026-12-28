@@ -1,13 +1,13 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'About — Barbon Insurance Technologies',
+  title: 'About | Barbon Insurance Technologies',
   description:
-    'Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa. We sit between cybersecurity, artificial intelligence, and insurance — making emerging technology insurable.',
+    'Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa. We sit between cybersecurity, artificial intelligence, and insurance, making emerging technology insurable.',
   alternates: {
     canonical: 'https://barbon.tech/about',
   },
@@ -20,17 +20,17 @@ const values = [
   {
     name: 'Independent by design.',
     description:
-      'We are not a cybersecurity vendor. We are not an insurer. We have no commercial relationship with the technologies we assess — which means our intelligence is always objective, and our incentives always align with accuracy.',
+      'We are not a cybersecurity vendor. We are not an insurer. We have no commercial relationship with the technologies we assess, which means our intelligence is always objective, and our incentives always align with accuracy.',
   },
   {
     name: 'Continuous, not annual.',
     description:
-      "Technology risk changes every day. An annual questionnaire cannot reflect reality. Our platform monitors continuously — so insurers have current intelligence, not last year's snapshot.",
+      "Technology risk changes every day. An annual questionnaire cannot reflect reality. Our platform monitors continuously, so insurers have current intelligence, not last year's snapshot.",
   },
   {
     name: 'Intelligence, not compliance.',
     description:
-      'Compliance frameworks tell you whether controls exist. We tell you whether they are working — and whether they are actually reducing the probability of a loss. Those are very different questions.',
+      'Compliance frameworks tell you whether controls exist. We tell you whether they are working, and whether they are actually reducing the probability of a loss. Those are very different questions.',
   },
   {
     name: 'Insurers first.',
@@ -53,7 +53,7 @@ export default function AboutPage() {
               Making technology risk insurable across Africa.
             </h1>
             <p className="text-[18px] text-[#404040] leading-[1.7] max-w-2xl">
-              Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa. We sit between cybersecurity, artificial intelligence, and insurance — helping insurers, reinsurers, and brokers understand, measure, and continuously manage the risks that define modern digital operations.
+              Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa. We sit between cybersecurity, artificial intelligence, and insurance, helping insurers, reinsurers, and brokers understand, measure, and continuously manage the risks that define modern digital operations.
             </p>
           </div>
         </div>
@@ -76,7 +76,7 @@ export default function AboutPage() {
                     We don&apos;t sell cybersecurity products. We don&apos;t replace cybersecurity vendors. We don&apos;t replace insurance companies. We make technology risk measurable. We help insurers understand it. We help organizations reduce it.
                   </p>
                   <p>
-                    Our mission is to build the trust and underwriting infrastructure between technology and insurance across Africa and globally — enabling confident underwriting of digital systems.
+                    Our mission is to build the trust and underwriting infrastructure between technology and insurance across Africa and globally, enabling confident underwriting of digital systems.
                   </p>
                 </div>
               </div>

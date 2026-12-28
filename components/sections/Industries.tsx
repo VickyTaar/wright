@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState } from 'react';
 
@@ -85,7 +85,7 @@ export default function Industries() {
             technology insurance ecosystem.
           </h2>
           <p className="text-[17px] text-[#6b7280] leading-[1.7] max-w-xl">
-            One intelligence platform — configured for every stakeholder involved
+            One intelligence platform, configured for every stakeholder involved
             in underwriting, managing, and insuring modern technology risk.
           </p>
         </div>

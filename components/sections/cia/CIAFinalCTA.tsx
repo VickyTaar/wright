@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+﻿import { ArrowRight } from 'lucide-react';
 
 const COURSES_URL = 'https://lms.barbon.tech/courses';
 const CORPORATE_URL = 'https://lms.barbon.tech/corporate-training';
@@ -23,7 +23,7 @@ export default function CIAFinalCTA() {
                 Start building your cyber insurance capability with Barbon CIA.
               </h2>
               <p className="text-[15.5px] text-[#404040] leading-[1.7] mb-7">
-                Browse the Barbon CIA course catalogue and enrol in the pathway that matches your role — whether you are an agent, broker, or underwriter.
+                Browse the Barbon CIA course catalogue and enrol in the pathway that matches your role, whether you are an agent, broker, or underwriter.
               </p>
               <a
                 href={COURSES_URL}

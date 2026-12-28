@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Continuous Monitoring: What We Collect and Why — Barbon',
+  title: 'Continuous Monitoring: What We Collect and Why | Barbon',
   description:
     'A technical overview of the 15 signal categories and read-only integrations powering Barbon’s continuous cyber risk intelligence.',
   alternates: { canonical: 'https://barbon.tech/resources/continuous-monitoring' },
@@ -31,7 +31,7 @@ export default function ContinuousMonitoringPage() {
         <article className="section-spacing bg-white border-b border-[#E5E7EB]">
           <div className="container-site max-w-3xl space-y-6 text-[16px] text-[#404040] leading-[1.75]">
             <p>
-              Barbon ingests signals across 15 technical categories — spanning Cloud &amp; Infrastructure, Identity &amp; Access Management, Endpoint Protection, Email Security, Network &amp; Perimeter, Threat Intelligence, Dark Web Monitoring, SIEM, Backup Verification, Attack Surface Intelligence, Vulnerability Management, Human Risk, Business Systems, Deception, and Supply Chain exposure.
+              Barbon ingests signals across 15 technical categories, spanning Cloud &amp; Infrastructure, Identity &amp; Access Management, Endpoint Protection, Email Security, Network &amp; Perimeter, Threat Intelligence, Dark Web Monitoring, SIEM, Backup Verification, Attack Surface Intelligence, Vulnerability Management, Human Risk, Business Systems, Deception, and Supply Chain exposure.
             </p>
             <p>
               All authorized integrations operate strictly on a read-only basis without installing agents or disrupting production operations.

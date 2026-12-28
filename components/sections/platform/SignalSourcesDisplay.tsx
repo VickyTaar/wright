@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const signalSourceCategories = [
@@ -170,7 +170,7 @@ export default function SignalSourcesDisplay() {
                 {cat.sources.map((src) => (
                   <li key={src.name} className="text-[14px]">
                     <span className="font-semibold text-[#0A0A0A]">{src.name}</span>
-                    <span className="text-[#6B7280] text-[13px] ml-2">— {src.note}</span>
+                    <span className="text-[#6B7280] text-[13px] ml-2">,  {src.note}</span>
                   </li>
                 ))}
               </ul>

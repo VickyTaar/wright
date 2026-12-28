@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const pipeline = [
@@ -6,13 +6,13 @@ const pipeline = [
     step: '01',
     label: 'Signal Collection',
     detail:
-      'Continuous data ingestion from cloud, identity, endpoint, email, and threat intelligence sources — across all major vendors and environments.',
+      'Continuous data ingestion from cloud, identity, endpoint, email, and threat intelligence sources, across all major vendors and environments.',
   },
   {
     step: '02',
     label: 'Environment Analysis',
     detail:
-      "Full mapping of the insured's technology footprint — cloud workloads, on-premise systems, SaaS tools, and third-party integrations.",
+      "Full mapping of the insured's technology footprint, cloud workloads, on-premise systems, SaaS tools, and third-party integrations.",
   },
   {
     step: '03',
@@ -36,7 +36,7 @@ const pipeline = [
     step: '06',
     label: 'Underwriting Report',
     detail:
-      'Structured technical intelligence translated into underwriting language — with recommended limits, conditions, and pricing signals.',
+      'Structured technical intelligence translated into underwriting language, with recommended limits, conditions, and pricing signals.',
   },
   {
     step: '07',
@@ -55,12 +55,12 @@ const comparisons = [
   {
     dimension: 'Evidence Source',
     legacy: 'Self-reported answers. No technical verification of accuracy or completeness.',
-    barbon: 'Direct read-only telemetry from live infrastructure — verified independently, not self-attested.',
+    barbon: 'Direct read-only telemetry from live infrastructure, verified independently, not self-attested.',
   },
   {
     dimension: 'Risk Measurement',
     legacy: 'Qualitative risk bands from checkbox scoring. Limited ability to compare accounts.',
-    barbon: 'An explainable 0–100 score built from empirical technical signals — consistent and comparable across the portfolio.',
+    barbon: 'An explainable 0–100 score built from empirical technical signals, consistent and comparable across the portfolio.',
   },
   {
     dimension: 'AI System Exposure',
@@ -70,12 +70,12 @@ const comparisons = [
   {
     dimension: 'Vendor Verification',
     legacy: 'Security tools listed on questionnaires taken at face value without confirming deployment or efficacy.',
-    barbon: 'Independent validation of every major security vendor — confirming active implementation and genuine risk reduction.',
+    barbon: 'Independent validation of every major security vendor, confirming active implementation and genuine risk reduction.',
   },
   {
     dimension: 'Underwriting Confidence',
     legacy: 'Decisions made on incomplete, unverified, potentially outdated self-declarations.',
-    barbon: 'Decisions supported by continuous, independently verified technical intelligence — reducing adverse selection.',
+    barbon: 'Decisions supported by continuous, independently verified technical intelligence, reducing adverse selection.',
   },
 ];
 
@@ -95,7 +95,7 @@ export default function ApproachContent() {
               Beyond the questionnaire. Into the infrastructure.
             </h2>
             <p className="text-[16px] text-[#404040] leading-[1.65]">
-              Rather than asking whether a client has antivirus installed, Barbon answers the questions that determine underwriting outcomes — how likely is this organization to experience a cyber loss in the next twelve months, and is their posture improving or deteriorating?
+              Rather than asking whether a client has antivirus installed, Barbon answers the questions that determine underwriting outcomes, how likely is this organization to experience a cyber loss in the next twelve months, and is their posture improving or deteriorating?
             </p>
           </div>
 
@@ -168,7 +168,7 @@ export default function ApproachContent() {
 
           <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[14px] text-[#404040]">
             <p>
-              Barbon is vendor-neutral and independent — we sell no security products and write no insurance policies.
+              Barbon is vendor-neutral and independent, we sell no security products and write no insurance policies.
             </p>
             <Link
               href="/platform"
@@ -199,15 +199,15 @@ export default function ApproachContent() {
             {[
               {
                 title: 'Independent by design.',
-                body: 'We are not a cybersecurity vendor. We are not an insurer. We have no commercial relationship with the technologies we assess — which means our intelligence is always objective, and our incentives always align with accuracy.',
+                body: 'We are not a cybersecurity vendor. We are not an insurer. We have no commercial relationship with the technologies we assess, which means our intelligence is always objective, and our incentives always align with accuracy.',
               },
               {
                 title: 'Continuous, not annual.',
-                body: "Technology risk changes every day. An annual questionnaire cannot reflect that reality. Our platform monitors continuously — giving insurers current intelligence, not last year's snapshot.",
+                body: "Technology risk changes every day. An annual questionnaire cannot reflect that reality. Our platform monitors continuously, giving insurers current intelligence, not last year's snapshot.",
               },
               {
                 title: 'Intelligence, not compliance.',
-                body: 'Compliance frameworks confirm whether controls exist. We confirm whether they are working — and whether they are reducing the actual probability of loss. Those are very different questions.',
+                body: 'Compliance frameworks confirm whether controls exist. We confirm whether they are working, and whether they are reducing the actual probability of loss. Those are very different questions.',
               },
               {
                 title: 'Insurers first.',

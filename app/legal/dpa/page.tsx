@@ -1,10 +1,10 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'Data Processing Agreement — Barbon Insurance Technologies',
+  title: 'Data Processing Agreement | Barbon Insurance Technologies',
   description: 'Data Processing Agreement overview for Barbon Insurance Technologies.',
   alternates: { canonical: 'https://barbon.tech/legal/dpa' },
 };

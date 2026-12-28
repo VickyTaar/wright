@@ -1,17 +1,17 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import ContactForm from '@/components/sections/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'Contact — Barbon Insurance Technologies',
+  title: 'Contact | Barbon Insurance Technologies',
   description:
     'Reach out to Barbon Insurance Technologies for product questions, partnership enquiries, or technical discussions about cyber risk intelligence and AI risk assurance.',
   alternates: {
     canonical: 'https://barbon.tech/contact',
   },
   openGraph: {
-    title: 'Contact — Barbon Insurance Technologies',
+    title: 'Contact | Barbon Insurance Technologies',
     description:
       'Reach out to Barbon Insurance Technologies for product questions, partnership enquiries, or technical discussions.',
     url: 'https://barbon.tech/contact',

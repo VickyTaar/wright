@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
@@ -6,9 +6,9 @@ import CTAEditorial from '@/components/sections/home/CTAEditorial';
 import { ArrowRight, FileText, BookOpen, BarChart3, Newspaper } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Insights — Barbon Insurance Technologies',
+  title: 'Insights | Barbon Insurance Technologies',
   description:
-    'Frameworks, guides, and technical intelligence from Barbon — covering cyber risk underwriting, AI risk assurance, vendor assurance methodology, and continuous monitoring.',
+    'Frameworks, guides, and technical intelligence from Barbon, covering cyber risk underwriting, AI risk assurance, vendor assurance methodology, and continuous monitoring.',
   alternates: {
     canonical: 'https://barbon.tech/resources',
   },
@@ -31,7 +31,7 @@ const resources = [
     icon: BookOpen,
     title: 'Cyber Insurance Underwriting in the Age of Continuous Risk',
     description:
-      'How continuous technical assessment changes the underwriting model — and why annual questionnaires are no longer sufficient for modern cyber risk.',
+      'How continuous technical assessment changes the underwriting model, and why annual questionnaires are no longer sufficient for modern cyber risk.',
     href: '/resources/cyber-underwriting-guide',
   },
   {
@@ -39,7 +39,7 @@ const resources = [
     icon: FileText,
     title: 'AI Risk Assurance Framework',
     description:
-      "Barbon's structured methodology for independently evaluating autonomous AI systems — covering security, governance, reliability, and financial exposure.",
+      "Barbon's structured methodology for independently evaluating autonomous AI systems, covering security, governance, reliability, and financial exposure.",
     href: '/resources/ai-risk-framework',
   },
   {
@@ -47,7 +47,7 @@ const resources = [
     icon: BookOpen,
     title: 'Vendor Assurance Methodology',
     description:
-      'How Barbon independently validates whether cybersecurity vendors are reducing organizational risk — not just fulfilling contractual requirements.',
+      'How Barbon independently validates whether cybersecurity vendors are reducing organizational risk, not just fulfilling contractual requirements.',
     href: '/resources/vendor-assurance',
   },
   {
@@ -63,7 +63,7 @@ const resources = [
     icon: FileText,
     title: 'Cyber Risk Scoring Methodology',
     description:
-      "The technical specification behind Barbon's proprietary Cyber Risk Score — inputs, weightings, model assumptions, and interpretation guidance.",
+      "The technical specification behind Barbon's proprietary Cyber Risk Score, inputs, weightings, model assumptions, and interpretation guidance.",
     href: '/resources/risk-scoring',
   },
   {
@@ -71,7 +71,7 @@ const resources = [
     icon: BookOpen,
     title: 'AI Governance for Insurance Underwriters',
     description:
-      'A practical guide for underwriters evaluating AI risk — covering governance frameworks, regulatory landscape, and assessment criteria.',
+      'A practical guide for underwriters evaluating AI risk, covering governance frameworks, regulatory landscape, and assessment criteria.',
     href: '/resources/ai-governance-guide',
   },
   {
@@ -79,7 +79,7 @@ const resources = [
     icon: Newspaper,
     title: "Cyber Insurance in Africa: The CISO's Guide to Cyber Risk Insurance",
     description:
-      'Cyber insurance is becoming critical across Africa. Learn what CISOs need to know about choosing the right provider — and why technology risk intelligence matters.',
+      'Cyber insurance is becoming critical across Africa. Learn what CISOs need to know about choosing the right provider, and why technology risk intelligence matters.',
     href: '/resources/cyber-insurance-africa',
   },
   {
@@ -95,7 +95,7 @@ const resources = [
     icon: Newspaper,
     title: 'How CISOs Should Choose Cyber Insurance in 2026',
     description:
-      'A practical eight-step guide for CISOs on evaluating cyber insurance providers — from attack surface mapping to incident response and underwriting expertise.',
+      'A practical eight-step guide for CISOs on evaluating cyber insurance providers, from attack surface mapping to incident response and underwriting expertise.',
     href: '/resources/ciso-cyber-insurance-guide-2026',
   },
   {
@@ -103,7 +103,7 @@ const resources = [
     icon: Newspaper,
     title: 'Cyber Insurance for Intellectual Property: Protecting Your Most Valuable Digital Assets',
     description:
-      'Source code, AI models, trade secrets — your most valuable assets may be digital. Learn how cyber insurance and technology risk intelligence can protect them.',
+      'Source code, AI models, trade secrets, your most valuable assets may be digital. Learn how cyber insurance and technology risk intelligence can protect them.',
     href: '/resources/cyber-insurance-intellectual-property',
   },
   {

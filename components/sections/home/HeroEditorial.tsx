@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import UnderwritingWorkbench from '@/components/mockups/UnderwritingWorkbench';
 
@@ -24,7 +24,7 @@ export default function HeroEditorial() {
             </h1>
 
             <p className="text-[17px] sm:text-[18.5px] text-[#404040] leading-[1.65] mb-8 max-w-[540px]">
-              Barbon Insurance Technologies builds cyber risk intelligence, AI risk assurance, and professional underwriting infrastructure — enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite modern technology with measurable confidence.
+              Barbon Insurance Technologies builds cyber risk intelligence, AI risk assurance, and professional underwriting infrastructure, enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite modern technology with measurable confidence.
             </p>
 
             {/* Primary Actions */}

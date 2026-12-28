@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState } from 'react';
 import { Plus, Minus } from 'lucide-react';
@@ -25,7 +25,7 @@ const aiThemes: ThemeGroup[] = [
     title: 'Security',
     tagline: 'Technical hardening & adversarial resistance',
     summary:
-      "Evaluating the AI system's infrastructure, boundaries, and resilience to deliberate manipulation — from unauthorized access attempts to prompt injection and jailbreaking.",
+      "Evaluating the AI system's infrastructure, boundaries, and resilience to deliberate manipulation, from unauthorized access attempts to prompt injection and jailbreaking.",
     tests: [
       {
         name: 'Security Assessment',
@@ -48,7 +48,7 @@ const aiThemes: ThemeGroup[] = [
       {
         name: 'Tool Permission Audit',
         description:
-          'Review of which actions the AI agent is permitted to execute autonomously — including read/write access, external API calls, and financial or infrastructure permissions — and whether those boundaries are technically enforced.',
+          'Review of which actions the AI agent is permitted to execute autonomously, including read/write access, external API calls, and financial or infrastructure permissions, and whether those boundaries are technically enforced.',
         deliverable: 'Permission boundary audit with recommended restrictions',
       },
       {
@@ -70,13 +70,13 @@ const aiThemes: ThemeGroup[] = [
       {
         name: 'Governance & Accountability Framework Review',
         description:
-          "Assessment of the AI system's governance infrastructure — including change management processes, human approval workflows, board-level accountability, audit trails, and emergency shutdown capabilities.",
+          "Assessment of the AI system's governance infrastructure, including change management processes, human approval workflows, board-level accountability, audit trails, and emergency shutdown capabilities.",
         deliverable: 'Governance maturity score and gap analysis',
       },
       {
         name: 'Reliability & Stress Testing',
         description:
-          'Systematic evaluation of AI system performance under degraded conditions, edge cases, high-volume loads, and unexpected input distributions — including assessment of fail-safe behaviour.',
+          'Systematic evaluation of AI system performance under degraded conditions, edge cases, high-volume loads, and unexpected input distributions, including assessment of fail-safe behaviour.',
         deliverable: 'Stress test report with failure mode analysis',
       },
       {
@@ -88,13 +88,13 @@ const aiThemes: ThemeGroup[] = [
       {
         name: 'Decision Consistency & Auditability',
         description:
-          'Testing whether the AI system produces consistent, reproducible, and explainable decisions across equivalent or similar inputs — a critical requirement for insurance regulatory review.',
+          'Testing whether the AI system produces consistent, reproducible, and explainable decisions across equivalent or similar inputs, a critical requirement for insurance regulatory review.',
         deliverable: 'Decision consistency coefficient and explainability rating',
       },
       {
         name: 'Human Oversight Verification',
         description:
-          'Verification that adequate human review workflows, approval gates, and emergency override controls are properly implemented and functional — including post-deployment monitoring loops.',
+          'Verification that adequate human review workflows, approval gates, and emergency override controls are properly implemented and functional, including post-deployment monitoring loops.',
         deliverable: 'Human-in-the-loop architecture assessment',
       },
     ],
@@ -105,7 +105,7 @@ const aiThemes: ThemeGroup[] = [
     title: 'Exposure & Compliance',
     tagline: 'Regulatory alignment & financial loss boundaries',
     summary:
-      "Mapping the AI system's financial loss scenarios, regulatory obligations, and compliance posture — establishing the risk boundaries that determine insurability and pricing.",
+      "Mapping the AI system's financial loss scenarios, regulatory obligations, and compliance posture, establishing the risk boundaries that determine insurability and pricing.",
     tests: [
       {
         name: 'Compliance Readiness Assessment',
@@ -122,7 +122,7 @@ const aiThemes: ThemeGroup[] = [
       {
         name: 'Autonomy Classification & Risk Banding',
         description:
-          "Systematic classification of the AI system's autonomy level — from advisory to fully autonomous — and mapping to insurance risk bands and appropriate policy structures.",
+          "Systematic classification of the AI system's autonomy level, from advisory to fully autonomous, and mapping to insurance risk bands and appropriate policy structures.",
         deliverable: 'Autonomy classification certificate and recommended insurance class',
       },
     ],
@@ -187,7 +187,7 @@ export default function AIAssuranceCapabilities() {
               Twelve structured tests. Three independent themes.
             </h2>
             <p className="text-[16.5px] text-[#404040] leading-[1.65]">
-              The Barbon AI Assurance framework evaluates autonomous AI systems across Security, Governance &amp; Reliability, and Exposure &amp; Compliance — producing an AI Assurance Score that insurers can act on with confidence.
+              The Barbon AI Assurance framework evaluates autonomous AI systems across Security, Governance &amp; Reliability, and Exposure &amp; Compliance, producing an AI Assurance Score that insurers can act on with confidence.
             </p>
           </div>
 
@@ -248,7 +248,7 @@ export default function AIAssuranceCapabilities() {
           {/* AI Assurance Index Bar */}
           <div className="mt-10 pt-8 border-t border-[#E5E7EB]">
             <div className="text-[12px] font-mono font-semibold uppercase tracking-widest text-[#0047FF] mb-4">
-              AI Assurance Index Dimensions — Barbon Scoring Framework
+              AI Assurance Index Dimensions | Barbon Scoring Framework
             </div>
             <div className="flex flex-wrap gap-2">
               {[
@@ -290,7 +290,7 @@ export default function AIAssuranceCapabilities() {
               Assessment does not end at deployment.
             </h2>
             <p className="text-[16px] text-[#404040] leading-[1.65]">
-              Once an AI system is operational, Barbon continuously monitors for changes that may materially alter the risk profile — detecting increasing exposure before financial loss occurs.
+              Once an AI system is operational, Barbon continuously monitors for changes that may materially alter the risk profile, detecting increasing exposure before financial loss occurs.
             </p>
           </div>
 

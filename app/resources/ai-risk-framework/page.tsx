@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'AI Risk Assurance Framework — Barbon',
+  title: 'AI Risk Assurance Framework | Barbon',
   description:
     'Barbon’s structured methodology for independently evaluating autonomous AI systems across Security, Governance & Reliability, and Exposure & Compliance.',
   alternates: { canonical: 'https://barbon.tech/resources/ai-risk-framework' },
@@ -24,7 +24,7 @@ export default function AIRiskFrameworkPage() {
               AI Risk Assurance Framework
             </h1>
             <p className="text-[17.5px] text-[#404040] leading-[1.65]">
-              Barbon&apos;s structured methodology for independently evaluating autonomous AI systems — covering security, governance, reliability, and financial exposure.
+              Barbon&apos;s structured methodology for independently evaluating autonomous AI systems, covering security, governance, reliability, and financial exposure.
             </p>
           </div>
         </div>

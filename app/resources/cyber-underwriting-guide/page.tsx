@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Cyber Insurance Underwriting in the Age of Continuous Risk — Barbon',
+  title: 'Cyber Insurance Underwriting in the Age of Continuous Risk | Barbon',
   description:
     'How continuous technical assessment changes the underwriting model and replaces static annual questionnaires.',
   alternates: { canonical: 'https://barbon.tech/resources/cyber-underwriting-guide' },
@@ -24,7 +24,7 @@ export default function CyberUnderwritingGuidePage() {
               Cyber Insurance Underwriting in the Age of Continuous Risk
             </h1>
             <p className="text-[17.5px] text-[#404040] leading-[1.65]">
-              How continuous technical assessment changes the underwriting model — and why annual questionnaires are no longer sufficient for modern cyber risk.
+              How continuous technical assessment changes the underwriting model, and why annual questionnaires are no longer sufficient for modern cyber risk.
             </p>
           </div>
         </div>
@@ -39,7 +39,7 @@ export default function CyberUnderwritingGuidePage() {
             </p>
             <h2 className="text-[22px] font-bold text-[#0A0A0A] pt-4">What underwriters gain</h2>
             <p>
-              Underwriters receive structured intelligence written in insurance terms — including recommended limits, endorsement considerations, subjectivity conditions, and early loss-prevention warnings when posture deteriorates mid-term.
+              Underwriters receive structured intelligence written in insurance terms, including recommended limits, endorsement considerations, subjectivity conditions, and early loss-prevention warnings when posture deteriorates mid-term.
             </p>
             <div className="pt-4">
               <Link href="/platform" className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors">

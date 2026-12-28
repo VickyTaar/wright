@@ -1,4 +1,4 @@
-import { Shield, Brain, CheckCircle2, Lock, Eye, AlertTriangle, Scale, Users, BarChart3, Cpu, RefreshCw, DollarSign } from 'lucide-react';
+﻿import { Shield, Brain, CheckCircle2, Lock, Eye, AlertTriangle, Scale, Users, BarChart3, Cpu, RefreshCw, DollarSign } from 'lucide-react';
 
 const assessmentAreas = [
   {
@@ -85,7 +85,7 @@ export default function Security() {
           </h2>
           <p className="text-[17px] text-[#9ca3af] leading-[1.7] max-w-xl">
             Businesses are rapidly deploying AI agents capable of making autonomous
-            decisions — approving purchases, managing infrastructure, executing
+            decisions, approving purchases, managing infrastructure, executing
             workflows. Yet one question remains unanswered: who bears financial
             responsibility when an AI system independently causes loss? Barbon
             exists to answer that question.

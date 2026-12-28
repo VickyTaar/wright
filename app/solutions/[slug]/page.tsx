@@ -25,19 +25,19 @@ export async function generateMetadata({
 
   if (!segment) {
     return {
-      title: 'Market Solution Not Found — Barbon',
+      title: 'Market Solution Not Found | Barbon',
     };
   }
 
   return {
-    title: `${segment.title} — Cyber Risk Solutions | Barbon`,
+    title: `${segment.title} | Cyber Risk Solutions | Barbon`,
     description: segment.summary,
     alternates: {
       canonical: `https://barbon.tech/solutions/${segment.id}`,
     },
     openGraph: {
       url: `https://barbon.tech/solutions/${segment.id}`,
-      title: `${segment.title} — Cyber Risk Solutions | Barbon`,
+      title: `${segment.title} | Cyber Risk Solutions | Barbon`,
       description: segment.summary,
     },
   };

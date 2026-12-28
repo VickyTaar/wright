@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight, Search, ShieldCheck, BarChart3, Eye, AlertTriangle, Monitor, Cloud, Users, Globe, FileCheck, TrendingUp, Target, BookOpen, Activity } from 'lucide-react';
 
 const services = [
@@ -101,7 +101,7 @@ export default function PlatformOverview() {
           </h2>
           <p className="text-[17px] text-[#6b7280] leading-[1.7] max-w-xl">
             Barbon enables insurers and brokers to confidently issue and manage
-            cyber insurance through continuous technical assessment — replacing
+            cyber insurance through continuous technical assessment, replacing
             the annual questionnaire with ongoing, measurable intelligence.
           </p>
         </div>

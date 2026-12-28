@@ -1,11 +1,11 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import ApproachContent from '@/components/sections/approach/ApproachContent';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Our Approach — Barbon',
+  title: 'Our Approach | Barbon',
   description:
     'Barbon continuously collects technical telemetry, scores cyber and AI risk independently, and delivers structured underwriting intelligence. Learn how our approach differs from traditional questionnaire-based models.',
   alternates: {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     url: 'https://barbon.tech/security',
-    title: 'Our Approach — Barbon',
+    title: 'Our Approach | Barbon',
   },
 };
 
@@ -32,7 +32,7 @@ export default function SecurityPage() {
                 How we make technology risk measurable.
               </h1>
               <p className="text-[17.5px] text-[#404040] leading-[1.65] max-w-2xl">
-                We continuously collect technical signals from across an organization&apos;s environment, correlate them against global threat intelligence, and deliver structured underwriting reports that reflect actual posture — not self-reported answers to checkbox questions.
+                We continuously collect technical signals from across an organization&apos;s environment, correlate them against global threat intelligence, and deliver structured underwriting reports that reflect actual posture, not self-reported answers to checkbox questions.
               </p>
             </div>
           </div>

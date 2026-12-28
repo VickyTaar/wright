@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Cyber Risk Scoring Methodology — Barbon',
+  title: 'Cyber Risk Scoring Methodology | Barbon',
   description:
     'The technical specification behind Barbon’s proprietary 0–100 Cyber Risk Score and BESS vulnerability exploitability weighting.',
   alternates: { canonical: 'https://barbon.tech/resources/risk-scoring' },
@@ -34,7 +34,7 @@ export default function RiskScoringPage() {
               Checkbox-derived risk bands make it difficult for underwriters to compare accounts consistently across a portfolio. Barbon&apos;s proprietary 0–100 Cyber Risk Score combines empirical perimeter, cloud, identity, backup, and threat intelligence telemetry with the Barbon Exploit Scoring System (BESS) and NIST CPE mapping.
             </p>
             <p>
-              Every score is explainable — highlighting the underlying technical drivers, posture trajectory, and recommended underwriting actions.
+              Every score is explainable, highlighting the underlying technical drivers, posture trajectory, and recommended underwriting actions.
             </p>
             <div className="pt-4">
               <Link href="/risky-tech" className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors">

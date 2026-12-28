@@ -1,4 +1,4 @@
-export interface MarketSegment {
+﻿export interface MarketSegment {
   id: string;
   num: string;
   title: string;
@@ -33,7 +33,7 @@ export const MARKET_SEGMENTS: MarketSegment[] = [
     headline: 'Price and underwrite cyber risk with continuous technical telemetry.',
     summary:
       'Replace static annual questionnaires with live risk intelligence, proprietary 0–100 scoring, and early loss-prevention alerts across your portfolio.',
-    body: 'Barbon provides insurers with continuous technical intelligence across their cyber book — enabling sharper risk selection, grounded pricing decisions, and earlier identification of deteriorating accounts before claims materialize. Our read-only telemetry engine spans attack surface, cloud, identity, backup resilience, and AI systems.',
+    body: 'Barbon provides insurers with continuous technical intelligence across their cyber book, enabling sharper risk selection, grounded pricing decisions, and earlier identification of deteriorating accounts before claims materialize. Our read-only telemetry engine spans attack surface, cloud, identity, backup resilience, and AI systems.',
     capabilities: [
       'Proprietary Cyber Risk Scoring (0–100)',
       'Underwriting Intelligence Reports',
@@ -67,7 +67,7 @@ export const MARKET_SEGMENTS: MarketSegment[] = [
     headline: 'Manage accumulation risk and systemic exposure across cyber treaties.',
     summary:
       'Gain aggregate visibility into correlated technology dependencies, sector concentration, and cedant portfolio quality before catastrophe losses occur.',
-    body: 'Reinsurers require aggregate visibility into correlated cyber exposure. Barbon provides portfolio-level telemetry that reveals concentration risk, shared software and cloud dependencies, and sector-wide vulnerability clusters — grounded in empirical technical signals and the Barbon Exploit Scoring System (BESS).',
+    body: 'Reinsurers require aggregate visibility into correlated cyber exposure. Barbon provides portfolio-level telemetry that reveals concentration risk, shared software and cloud dependencies, and sector-wide vulnerability clusters, grounded in empirical technical signals and the Barbon Exploit Scoring System (BESS).',
     capabilities: [
       'Portfolio Accumulation Mapping',
       'Sector-Wide Exposure Concentration',
@@ -189,7 +189,7 @@ export const ADDITIONAL_STAKEHOLDERS: MarketSegment[] = [
     headline: 'Demonstrate verified cyber posture to insurers on objective terms.',
     summary:
       'Move beyond self-attestation with independently validated evidence of security controls, cloud posture, and ransomware resilience.',
-    body: 'Barbon provides independently validated evidence of your security programme — moving beyond self-attestation to give insurers the technical confidence needed to extend coverage on favourable terms. Our continuous monitoring also surfaces risks that internal teams miss.',
+    body: 'Barbon provides independently validated evidence of your security programme, moving beyond self-attestation to give insurers the technical confidence needed to extend coverage on favourable terms. Our continuous monitoring also surfaces risks that internal teams miss.',
     capabilities: [
       'Independent Posture Validation',
       'Sector Benchmarking',
@@ -206,7 +206,7 @@ export const ADDITIONAL_STAKEHOLDERS: MarketSegment[] = [
     headline: 'Proactive cyber-financial fraud and BEC telemetry.',
     summary:
       'Authorized read-only integrations surface business email compromise, invoice manipulation, and account takeover indicators early.',
-    body: 'Through authorized read-only integrations, Barbon identifies indicators of cyber-enabled financial fraud — business email compromise, invoice manipulation, payroll fraud, and account takeover — before transactions complete. The platform never initiates or modifies financial data.',
+    body: 'Through authorized read-only integrations, Barbon identifies indicators of cyber-enabled financial fraud, business email compromise, invoice manipulation, payroll fraud, and account takeover, before transactions complete. The platform never initiates or modifies financial data.',
     capabilities: [
       'BEC Detection Signals',
       'Invoice Fraud Indicators',
@@ -223,7 +223,7 @@ export const ADDITIONAL_STAKEHOLDERS: MarketSegment[] = [
     headline: 'Make autonomous AI systems measurable and insurable.',
     summary:
       'Pre-deployment testing and post-deployment telemetry across security, governance, reliability, and financial loss boundaries.',
-    body: 'Before an AI system can be insured, it must be independently assessed. Barbon provides the technical assurance framework that enables insurers to understand, quantify, and underwrite autonomous AI systems — giving your deployment commercial viability and stakeholder confidence.',
+    body: 'Before an AI system can be insured, it must be independently assessed. Barbon provides the technical assurance framework that enables insurers to understand, quantify, and underwrite autonomous AI systems, giving your deployment commercial viability and stakeholder confidence.',
     capabilities: [
       'Pre-Deployment AI Assessment',
       'Adversarial Stress Testing',
@@ -240,7 +240,7 @@ export const ADDITIONAL_STAKEHOLDERS: MarketSegment[] = [
     headline: 'Validate multi-cloud security posture at the workload level.',
     summary:
       'Independent assessment of IAM boundaries, workload configurations, and configuration drift across multi-cloud estates.',
-    body: 'Barbon provides independent assessment of cloud security posture — going beyond native cloud tooling to validate configurations, access controls, and workload security across multi-cloud environments for insurance, compliance, and enterprise assurance purposes.',
+    body: 'Barbon provides independent assessment of cloud security posture, going beyond native cloud tooling to validate configurations, access controls, and workload security across multi-cloud environments for insurance, compliance, and enterprise assurance purposes.',
     capabilities: [
       'Multi-Cloud Posture Assessment',
       'IAM & Permission Boundary Review',

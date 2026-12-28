@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const stakeholders = [
@@ -40,7 +40,7 @@ export default function WhoWeServeEditorial() {
             Built for the institutions underwriting digital risk.
           </h2>
           <p className="text-[17px] text-[#52524E] leading-[1.75] mb-4">
-            We partner with insurers, reinsurers, brokers, and MGAs — with an explicit mission to pioneer cyber insurance in Africa, creating the technical underwriting foundation that allows digital enterprise to thrive with confidence.
+            We partner with insurers, reinsurers, brokers, and MGAs, with an explicit mission to pioneer cyber insurance in Africa, creating the technical underwriting foundation that allows digital enterprise to thrive with confidence.
           </p>
         </div>
 

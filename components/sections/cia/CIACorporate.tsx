@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+﻿import { ArrowRight } from 'lucide-react';
 
 const CORPORATE_URL = 'https://lms.barbon.tech/corporate-training';
 const PARTNER_URL = 'https://lms.barbon.tech/partner';
@@ -53,7 +53,7 @@ export default function CIACorporate() {
                 Insurance companies, brokerages, and agencies can engage Barbon to train their teams using the Barbon CIA curriculum. Rather than sending individual staff to enrol separately, corporate partners run structured training cohorts across their teams.
               </p>
               <p>
-                Barbon delivers cohort-based training tailored to agents, brokers, and underwriters — equipping teams with practical expertise on insurance fundamentals, cyber coverage, and winning commercial clients.
+                Barbon delivers cohort-based training tailored to agents, brokers, and underwriters, equipping teams with practical expertise on insurance fundamentals, cyber coverage, and winning commercial clients.
               </p>
               <p>
                 The goal is practical: equip your people to serve clients, structure cover, and underwrite cyber risk effectively.

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
@@ -6,9 +6,9 @@ import Footer from '@/components/layout/Footer';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'AI Governance for Insurance Underwriters — Barbon',
+  title: 'AI Governance for Insurance Underwriters | Barbon',
   description:
-    'A practical guide for underwriters evaluating autonomous AI systems — covering governance frameworks, oversight, and loss exposure criteria.',
+    'A practical guide for underwriters evaluating autonomous AI systems, covering governance frameworks, oversight, and loss exposure criteria.',
   alternates: { canonical: 'https://barbon.tech/resources/ai-governance-guide' },
 };
 
@@ -24,7 +24,7 @@ export default function AIGovernanceGuidePage() {
               AI Governance for Insurance Underwriters
             </h1>
             <p className="text-[17.5px] text-[#404040] leading-[1.65]">
-              Practical criteria for underwriters evaluating autonomous AI risk — spanning governance, human oversight, regulatory alignment, and continuous drift monitoring.
+              Practical criteria for underwriters evaluating autonomous AI risk, spanning governance, human oversight, regulatory alignment, and continuous drift monitoring.
             </p>
           </div>
         </div>

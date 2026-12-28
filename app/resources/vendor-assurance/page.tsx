@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
@@ -6,7 +6,7 @@ import Footer from '@/components/layout/Footer';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Vendor Assurance Methodology — Barbon',
+  title: 'Vendor Assurance Methodology | Barbon',
   description:
     'How Barbon independently validates whether cybersecurity vendors are reducing organizational risk rather than merely fulfilling contractual checkboxes.',
   alternates: { canonical: 'https://barbon.tech/resources/vendor-assurance' },

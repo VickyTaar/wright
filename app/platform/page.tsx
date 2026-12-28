@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import CyberRiskCapabilities from '@/components/sections/platform/CyberRiskCapabilities';
@@ -6,15 +6,15 @@ import SignalSourcesDisplay from '@/components/sections/platform/SignalSourcesDi
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Cyber Risk Intelligence — Barbon',
+  title: 'Cyber Risk Intelligence | Barbon',
   description:
-    'Barbon provides continuous technical cyber risk assessments and real-time underwriting telemetry — replacing annual questionnaires with an empirical, insurer-grade intelligence pipeline.',
+    'Barbon provides continuous technical cyber risk assessments and real-time underwriting telemetry, replacing annual questionnaires with an empirical, insurer-grade intelligence pipeline.',
   alternates: {
     canonical: 'https://barbon.tech/platform',
   },
   openGraph: {
     url: 'https://barbon.tech/platform',
-    title: 'Cyber Risk Intelligence — Barbon',
+    title: 'Cyber Risk Intelligence | Barbon',
     description:
       'Continuous technical telemetry, explainable risk scoring, and independent control validation for confident cyber underwriting.',
   },
@@ -35,7 +35,7 @@ export default function PlatformPage() {
                 Continuous technical assessment for cyber underwriting.
               </h1>
               <p className="text-[17.5px] text-[#404040] leading-[1.65] max-w-2xl">
-                Barbon evaluates organizations throughout the entire policy lifecycle — not just at renewal. We continuously collect technical telemetry, score cyber risk independently, and deliver structured underwriting intelligence that enables confident risk decisions without relying on self-attestation.
+                Barbon evaluates organizations throughout the entire policy lifecycle, not just at renewal. We continuously collect technical telemetry, score cyber risk independently, and deliver structured underwriting intelligence that enables confident risk decisions without relying on self-attestation.
               </p>
             </div>
           </div>

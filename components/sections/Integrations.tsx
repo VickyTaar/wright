@@ -1,4 +1,4 @@
-import { Cloud, Shield, Mail, Monitor, Wifi, AlertTriangle, Eye, Database, HardDrive, Globe, Activity, Lock, Building, Users, Code2, CreditCard } from 'lucide-react';
+﻿import { Cloud, Shield, Mail, Monitor, Wifi, AlertTriangle, Eye, Database, HardDrive, Globe, Activity, Lock, Building, Users, Code2, CreditCard } from 'lucide-react';
 
 const signalSources = [
   {
@@ -105,7 +105,7 @@ export default function Integrations() {
           </h2>
           <p className="text-[17px] text-[#6b7280] leading-[1.7] max-w-xl">
             Our platform aggregates intelligence from every layer of an organization&apos;s
-            digital infrastructure — cloud platforms, identity providers, endpoint
+            digital infrastructure, cloud platforms, identity providers, endpoint
             protection, threat intelligence feeds, and beyond.
           </p>
         </div>

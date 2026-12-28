@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import CIAHero from '@/components/sections/cia/CIAHero';
@@ -95,7 +95,7 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'Course',
-    name: 'CIA Foundation — Introduction to Cyber Insurance',
+    name: 'CIA Foundation: Introduction to Cyber Insurance',
     description:
       'An introductory course covering cyber risk fundamentals, cyber threats and business impact, cyber insurance terminology, products, coverage areas, exclusions and policy understanding.',
     provider: {
@@ -111,7 +111,7 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'Course',
-    name: 'CIA Professional — Cyber Insurance for Agents, Brokers & Underwriters',
+    name: 'CIA Professional: Cyber Insurance for Agents, Brokers & Underwriters',
     description:
       'A professional-level course for agents, brokers, underwriters, and risk professionals. Covers cyber risk assessment, underwriting, questionnaires, risk selection, policy construction, winning clients, claims, accumulation risk, supply chain risk, data protection, and AI-related risks.',
     provider: {
@@ -127,7 +127,7 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'Course',
-    name: 'CIA Advanced — Cyber Insurance for Specialists',
+    name: 'CIA Advanced: Cyber Insurance for Specialists',
     description:
       'An advanced course for experienced underwriters, specialist brokers, claims professionals and risk specialists covering portfolio cyber risk, accumulation, scenario analysis, modelling, reinsurance, incident response, silent cyber, and emerging technology risks.',
     provider: {

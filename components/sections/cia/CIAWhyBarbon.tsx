@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const pillars = [
@@ -8,7 +8,7 @@ const pillars = [
   },
   {
     heading: 'Designed for agents, brokers & underwriters',
-    body: 'The Barbon CIA curriculum is not a generic technology awareness course. It is built for people working in insurance — with the terminology, client advisory skills, and practical focus needed to win clients and underwrite cyber risk.',
+    body: 'The Barbon CIA curriculum is not a generic technology awareness course. It is built for people working in insurance, with the terminology, client advisory skills, and practical focus needed to win clients and underwrite cyber risk.',
   },
   {
     heading: 'Focused on practical knowledge',

@@ -1,4 +1,4 @@
-export default function CIAWhatIs() {
+﻿export default function CIAWhatIs() {
   return (
     <section
       className="section-spacing bg-white border-b border-[#E5E7EB]"
@@ -48,7 +48,7 @@ export default function CIAWhatIs() {
               Structured learning pathways
             </h3>
             <p className="text-[14.5px] text-[#404040] leading-[1.65]">
-              The Barbon CIA curriculum is organised into three progressive levels: Foundation, Professional, and Advanced — covering coverage fundamentals, underwriting, and winning clients.
+              The Barbon CIA curriculum is organised into three progressive levels: Foundation, Professional, and Advanced, covering coverage fundamentals, underwriting, and winning clients.
             </p>
           </div>
 

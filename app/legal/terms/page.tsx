@@ -1,10 +1,10 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service — Barbon Insurance Technologies',
+  title: 'Terms of Service | Barbon Insurance Technologies',
   description: 'Terms of Service for Barbon Insurance Technologies.',
   alternates: { canonical: 'https://barbon.tech/legal/terms' },
 };
@@ -28,7 +28,7 @@ export default function TermsPage() {
             <div>
               <h2 className="text-[20px] font-bold text-[#0A0A0A] mb-2">1. Informational Purpose</h2>
               <p>
-                Materials published on barbon.tech — including the Barbon Risk Index, guides, and technical frameworks — are provided for informational purposes to insurance industry professionals and do not constitute legal, actuarial, or underwriting advice.
+                Materials published on barbon.tech, including the Barbon Risk Index, guides, and technical frameworks, are provided for informational purposes to insurance industry professionals and do not constitute legal, actuarial, or underwriting advice.
               </p>
             </div>
             <div>

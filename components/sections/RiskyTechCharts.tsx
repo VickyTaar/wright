@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { TrendingUp, BarChart2 } from 'lucide-react';
 import {
@@ -32,7 +32,7 @@ export default function RiskyTechCharts() {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8">
-          {/* Chart 1: Average Vendor Score — solid blue fill, NO gradient */}
+          {/* Chart 1: Average Vendor Score, solid blue fill, NO gradient */}
           <div className="p-6 md:p-8 bg-white border border-[#E5E7EB] rounded-[8px]">
             <div className="flex items-start justify-between gap-4 mb-4">
               <div>

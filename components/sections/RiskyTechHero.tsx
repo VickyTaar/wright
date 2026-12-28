@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState } from 'react';
 import { ShieldAlert, BookOpen, Layers, Cpu, ArrowUpRight, CheckCircle2 } from 'lucide-react';
@@ -59,7 +59,7 @@ export default function RiskyTechHero() {
           </div>
         </div>
 
-        {/* Methodology Callout Box — Solid white, crisp border, no gradient */}
+        {/* Methodology Callout Box, Solid white, crisp border, no gradient */}
         <div
           id="why-we-built-this"
           className="mt-12 p-6 md:p-8 bg-white border border-[#E5E7EB] rounded-[8px] scroll-mt-24"

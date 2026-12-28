@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { MARKET_SEGMENTS, ADDITIONAL_STAKEHOLDERS } from '@/lib/marketSolutions';
 
@@ -149,7 +149,7 @@ export default function WhoWeServeDetailed() {
             Mission
           </span>
           <p className="text-[17px] text-[#0A0A0A] leading-[1.7] max-w-3xl">
-            Barbon partners with insurers, reinsurers, brokers, and MGAs with an explicit mission to <strong className="font-bold">pioneer cyber insurance in Africa</strong> — building the independent technical underwriting infrastructure that makes meaningful cyber coverage sustainable across emerging markets.
+            Barbon partners with insurers, reinsurers, brokers, and MGAs with an explicit mission to <strong className="font-bold">pioneer cyber insurance in Africa</strong>, building the independent technical underwriting infrastructure that makes meaningful cyber coverage sustainable across emerging markets.
           </p>
         </div>
       </div>

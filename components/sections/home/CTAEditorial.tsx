@@ -32,7 +32,7 @@ export default function CTAEditorial() {
               <Link
                 href="/contact"
                 id="cta-contact-secondary"
-                className="inline-flex items-center justify-center gap-1.5 px-4 py-3.5 text-[15px] font-semibold text-[#0A0A0A] hover:text-[#0047FF] transition-colors group"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
               >
                 <span>Contact our team</span>
                 <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />

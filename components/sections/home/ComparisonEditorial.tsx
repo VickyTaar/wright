@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const comparisons = [
@@ -10,7 +10,7 @@ const comparisons = [
   {
     dimension: 'Evidence Source',
     legacy: 'Self-reported answers by the applicant. No independent technical verification of accuracy or completeness.',
-    barbon: 'Direct, read-only telemetry from live infrastructure, cloud estates, and identity systems — verified objectively.',
+    barbon: 'Direct, read-only telemetry from live infrastructure, cloud estates, and identity systems, verified objectively.',
   },
   {
     dimension: 'Risk Quantification',
@@ -30,7 +30,7 @@ const comparisons = [
   {
     dimension: 'Underwriting Outcome',
     legacy: 'Decisions reliant on unverified, potentially outdated self-declarations, risking adverse selection.',
-    barbon: 'Decisions grounded in continuous, independent technical telemetry — reducing claims and unexpected aggregate losses.',
+    barbon: 'Decisions grounded in continuous, independent technical telemetry, reducing claims and unexpected aggregate losses.',
   },
 ];
 

@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+﻿import { ArrowRight } from 'lucide-react';
 
 const LMS_BASE = 'https://lms.barbon.tech/courses';
 
@@ -88,7 +88,7 @@ export default function CIACurriculum() {
             Barbon CIA Courses
           </h2>
           <p className="text-[16px] text-[#404040] leading-[1.65]">
-            The Barbon CIA curriculum is structured across three progressive levels — building practical capability in insurance, cyber insurance, underwriting, and winning clients.
+            The Barbon CIA curriculum is structured across three progressive levels, building practical capability in insurance, cyber insurance, underwriting, and winning clients.
           </p>
         </div>
 

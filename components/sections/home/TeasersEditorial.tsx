@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { RISKY_TECH_VENDORS } from '@/lib/riskyTechData';
 
@@ -26,7 +26,7 @@ export default function TeasersEditorial() {
               </h2>
 
               <p className="text-[15px] text-[#404040] leading-[1.65] mb-6">
-                Barbon CIA trains agents and brokers on insurance, cyber insurance, and winning clients — alongside structured pathways for underwriters, claims specialists, and risk professionals across Africa and emerging markets.
+                Barbon CIA trains agents and brokers on insurance, cyber insurance, and winning clients, alongside structured pathways for underwriters, claims specialists, and risk professionals across Africa and emerging markets.
               </p>
 
               <div className="border border-[#E5E7EB] rounded-[6px] mb-8 divide-y divide-[#E5E7EB] text-[13.5px]">

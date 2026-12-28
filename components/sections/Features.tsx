@@ -1,4 +1,4 @@
-import {
+﻿import {
   Cloud, Monitor, Shield, Users, Mail, AlertTriangle,
   Eye, Key, RefreshCw, HardDrive, Wifi, Database,
   Globe, Activity, ShieldCheck, TrendingUp
@@ -109,7 +109,7 @@ export default function Features() {
           </h2>
           <p className="text-[17px] text-[#6b7280] leading-[1.7] max-w-xl">
             Our platform continuously collects and analyzes signals from across an
-            organization&apos;s entire technology environment — transforming raw technical
+            organization&apos;s entire technology environment, transforming raw technical
             data into structured underwriting intelligence.
           </p>
         </div>

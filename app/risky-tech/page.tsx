@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import RiskyTechHero from '@/components/sections/RiskyTechHero';
@@ -9,7 +9,7 @@ import RiskyTechCTA from '@/components/sections/RiskyTechCTA';
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Barbon Risk Index 2026 — Technology Risk Index | Barbon',
+  title: 'Barbon Risk Index 2026 | Technology Risk Index | Barbon',
   description:
     'Explore the 2026 Barbon Risk Index: a data-driven index evaluating commercial technology providers based on vulnerability exploitability, NIST CPE mapping, and threat score density.',
   alternates: {

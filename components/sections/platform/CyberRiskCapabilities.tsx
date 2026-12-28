@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState } from 'react';
 import { Plus, Minus } from 'lucide-react';
@@ -48,7 +48,7 @@ const themeGroups: ThemeGroup[] = [
       {
         name: 'Identity Risk Monitoring',
         description:
-          'Evaluation of enterprise identity infrastructure across Okta, Azure AD, and Google Workspace — assessing MFA coverage, dormant accounts, privileged access, and sign-in anomalies.',
+          'Evaluation of enterprise identity infrastructure across Okta, Azure AD, and Google Workspace, assessing MFA coverage, dormant accounts, privileged access, and sign-in anomalies.',
         signals: ['MFA enforcement rate', 'Privileged access management (PAM)', 'Dormant service accounts', 'Suspicious geolocation logins'],
       },
       {
@@ -88,7 +88,7 @@ const themeGroups: ThemeGroup[] = [
       {
         name: 'Configuration Drift & Patch Management',
         description:
-          'Longitudinal tracking of security hygiene — measuring how rapidly known vulnerabilities are patched and detecting unauthorized configuration changes.',
+          'Longitudinal tracking of security hygiene, measuring how rapidly known vulnerabilities are patched and detecting unauthorized configuration changes.',
         signals: ['Patch cycle latency', 'Critical CVE remediation velocity', 'Baseline configuration variance', 'End-of-life OS/software tracking'],
       },
       {
@@ -122,7 +122,7 @@ const themeGroups: ThemeGroup[] = [
       {
         name: 'Backup Health & Ransomware Resilience',
         description:
-          'Verification of enterprise backup integrity, immutable storage status, air-gapped copies, and tested recovery time objectives (RTO) — the prime indicators of ransomware survivability.',
+          'Verification of enterprise backup integrity, immutable storage status, air-gapped copies, and tested recovery time objectives (RTO), the prime indicators of ransomware survivability.',
         signals: ['Immutable backup verification', 'Offline air-gap validation', 'Restoration test recency', 'Backup encryption standards'],
       },
       {
@@ -150,7 +150,7 @@ const themeGroups: ThemeGroup[] = [
       {
         name: 'Underwriting Intelligence Reports',
         description:
-          'Structured risk dossiers engineered specifically for underwriters and risk committees — highlighting exposure limits, policy condition recommendations, and loss mitigation requirements.',
+          'Structured risk dossiers engineered specifically for underwriters and risk committees, highlighting exposure limits, policy condition recommendations, and loss mitigation requirements.',
         signals: ['Executive risk summary', 'Policy endorsement recommendations', 'Subjectivity conditions', 'Pricing tier calibration'],
       },
       {
@@ -162,13 +162,13 @@ const themeGroups: ThemeGroup[] = [
       {
         name: 'Executive & Underwriter Dashboards',
         description:
-          'Institutional-grade interfaces translating technical infrastructure data into underwriting vocabulary — risk trends, portfolio concentration, and renewal timelines.',
+          'Institutional-grade interfaces translating technical infrastructure data into underwriting vocabulary, risk trends, portfolio concentration, and renewal timelines.',
         signals: ['Portfolio aggregation views', 'Account posture shifts', 'Sector-wide exposure tracking', 'Renewal alert workflows'],
       },
       {
         name: 'Longitudinal Trend Analysis',
         description:
-          'Historical tracking of an organization’s security posture over weeks, quarters, and years — demonstrating whether risk is improving, stable, or deteriorating.',
+          'Historical tracking of an organization’s security posture over weeks, quarters, and years, demonstrating whether risk is improving, stable, or deteriorating.',
         signals: ['Quarterly score deltas', 'Hygiene trajectory trends', 'Loss probability movement', 'Renewal pricing adjustments'],
       },
       {

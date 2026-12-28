@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+﻿import { ArrowRight } from 'lucide-react';
 
 const CERTIFICATION_URL = 'https://lms.barbon.tech/certification';
 
@@ -25,7 +25,7 @@ export default function CIACertification() {
                 Professionals who successfully complete a Barbon CIA course and its associated assessment receive a Barbon CIA certificate.
               </p>
               <p>
-                The certificate records the course completed, the level achieved, and the date of completion — providing a verifiable record of structured professional learning in insurance and cyber insurance.
+                The certificate records the course completed, the level achieved, and the date of completion, providing a verifiable record of structured professional learning in insurance and cyber insurance.
               </p>
               <p>
                 Barbon CIA certificates represent successful completion of Barbon&apos;s courses and assessments. Any external accreditation or CPD recognition will be stated separately where formally established.
@@ -97,7 +97,7 @@ export default function CIACertification() {
 
               <div className="border-t border-[#E5E7EB] px-8 py-3 bg-white">
                 <p className="text-[11.5px] font-mono text-[#6B7280] text-center">
-                  Issued by Barbon CIA — barbon.tech/cyber-insurance-academy
+                  Issued by Barbon CIA | Barbon.tech/cyber-insurance-academy
                 </p>
               </div>
             </div>

@@ -1,25 +1,25 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import DemoForm from '@/components/sections/DemoForm';
 
 export const metadata: Metadata = {
-  title: 'Request a Briefing — Barbon Insurance Technologies',
+  title: 'Request a Briefing | Barbon Insurance Technologies',
   description:
     'Request a product briefing with the Barbon team. See how our cyber risk intelligence and AI risk assurance platform works in your specific underwriting context.',
   alternates: {
     canonical: 'https://barbon.tech/demo',
   },
   openGraph: {
-    title: 'Request a Briefing — Barbon Insurance Technologies',
+    title: 'Request a Briefing | Barbon Insurance Technologies',
     description:
-      'A focused product walkthrough with the Barbon team — configured around your business model, your lines, and your operational requirements.',
+      'A focused product walkthrough with the Barbon team, configured around your business model, your lines, and your operational requirements.',
     url: 'https://barbon.tech/demo',
   },
 };
 
 const steps = [
-  { step: '01', text: 'Submit your request — we respond within one business day.' },
+  { step: '01', text: 'Submit your request, we respond within one business day.' },
   { step: '02', text: 'A brief discovery call to understand your portfolio or brokerage.' },
   { step: '03', text: 'A focused product walkthrough, live, with your team.' },
   { step: '04', text: 'A follow-up environment configured for your evaluation.' },
@@ -41,7 +41,7 @@ export default function DemoPage() {
                   See Barbon in your context.
                 </h1>
                 <p className="text-[16.5px] text-[#404040] leading-[1.65] mb-10 max-w-md">
-                  A focused product walkthrough with a member of our team — configured around your business model, your lines, and your operational requirements.
+                  A focused product walkthrough with a member of our team, configured around your business model, your lines, and your operational requirements.
                 </p>
 
                 <ol className="space-y-0 mb-10 border-t border-b border-[#E5E7EB] divide-y divide-[#E5E7EB]" aria-label="Briefing process steps">

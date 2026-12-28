@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -47,7 +47,7 @@ export default function Navbar() {
           aria-label="Main navigation"
           className="flex items-center gap-4 h-18"
         >
-          {/* Logo — always visible, far left */}
+          {/* Logo, always visible, far left */}
           <Link
             href="/"
             aria-label="Barbon Insurance Technologies - Home"
@@ -59,7 +59,7 @@ export default function Navbar() {
           {/* Spacer */}
           <div className="flex-1" />
 
-          {/* Desktop Nav Links — centered bubbly pill */}
+          {/* Desktop Nav Links, centered bubbly pill */}
           <div className="hidden xl:flex items-center gap-0.5 bg-[#F9FAFB] border border-[#E5E7EB] rounded-full px-1.5 py-1.5">
             {navLinks.slice(0, 7).map((link) => {
               const isActive =

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const pipeline = [
@@ -30,7 +30,7 @@ const pipeline = [
   {
     step: '06',
     label: 'Underwriting Report',
-    detail: 'Structured intelligence delivered in the language of insurance underwriting — with recommended terms and limits.',
+    detail: 'Structured intelligence delivered in the language of insurance underwriting, with recommended terms and limits.',
   },
   {
     step: '07',
