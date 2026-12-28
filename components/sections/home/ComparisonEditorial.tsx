@@ -36,53 +36,46 @@ const comparisons = [
 
 export default function ComparisonEditorial() {
   return (
-    <section className="py-20 md:py-28 bg-[#F4F3EE] border-y border-[#E5E3DC]" aria-labelledby="comparison-title">
+    <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="comparison-title">
       <div className="container-site">
-        {/* Header */}
-        <div className="max-w-2xl mb-16">
-          <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
+        <div className="max-w-2xl mb-14">
+          <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
             The Underwriting Shift
           </span>
           <h2
             id="comparison-title"
-            className="text-[32px] sm:text-[40px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.12] mb-4"
+            className="text-[32px] sm:text-[42px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.1] mb-4"
           >
             Why Barbon vs. the traditional approach.
           </h2>
-          <p className="text-[16px] text-[#52524E] leading-[1.7]">
+          <p className="text-[16px] text-[#404040] leading-[1.65]">
             Cyber threats evolve hourly and AI systems learn continuously. Traditional insurance models relying on annual self-attestation cannot keep pace with modern technology risk.
           </p>
         </div>
 
-        {/* Two-Column Comparison */}
-        <div className="border border-[#D5D2C7] bg-[#FFFFFF]">
-          {/* Table Header */}
-          <div className="grid grid-cols-1 md:grid-cols-12 border-b border-[#E5E3DC] text-[12px] font-mono uppercase bg-[#FBFBF9]">
-            <div className="md:col-span-3 p-4 md:p-5 text-[#767670] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+        <div className="border border-[#E5E7EB] rounded-[8px] overflow-hidden bg-white">
+          <div className="grid grid-cols-1 md:grid-cols-12 border-b border-[#E5E7EB] text-[12px] font-mono uppercase">
+            <div className="md:col-span-3 p-4 md:p-5 text-[#6B7280] font-semibold border-b md:border-b-0 md:border-r border-[#E5E7EB]">
               Dimension
             </div>
-            <div className="md:col-span-4 p-4 md:p-5 text-[#767670] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+            <div className="md:col-span-4 p-4 md:p-5 text-[#6B7280] font-semibold border-b md:border-b-0 md:border-r border-[#E5E7EB]">
               The Traditional Approach
             </div>
-            <div className="md:col-span-5 p-4 md:p-5 text-[#0F2537] font-semibold bg-[#F0F4F7]">
+            <div className="md:col-span-5 p-4 md:p-5 text-[#0047FF] font-semibold bg-[#F0F5FF]">
               The Barbon Intelligence Engine
             </div>
           </div>
 
-          {/* Rows */}
-          <div className="divide-y divide-[#E5E3DC]">
+          <div className="divide-y divide-[#E5E7EB]">
             {comparisons.map((row) => (
-              <div key={row.dimension} className="grid grid-cols-1 md:grid-cols-12 text-[13.5px]">
-                {/* Dimension */}
-                <div className="md:col-span-3 p-4 md:p-5 font-medium text-[#141413] bg-[#FBFBF9] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+              <div key={row.dimension} className="grid grid-cols-1 md:grid-cols-12 text-[14px]">
+                <div className="md:col-span-3 p-4 md:p-5 font-semibold text-[#0A0A0A] border-b md:border-b-0 md:border-r border-[#E5E7EB]">
                   {row.dimension}
                 </div>
-                {/* Traditional */}
-                <div className="md:col-span-4 p-4 md:p-5 text-[#767670] leading-[1.6] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+                <div className="md:col-span-4 p-4 md:p-5 text-[#6B7280] leading-[1.65] border-b md:border-b-0 md:border-r border-[#E5E7EB]">
                   {row.legacy}
                 </div>
-                {/* Barbon */}
-                <div className="md:col-span-5 p-4 md:p-5 text-[#141413] leading-[1.6] bg-[#FFFFFF]">
+                <div className="md:col-span-5 p-4 md:p-5 text-[#0A0A0A] leading-[1.65] bg-white">
                   {row.barbon}
                 </div>
               </div>
@@ -90,21 +83,19 @@ export default function ComparisonEditorial() {
           </div>
         </div>
 
-        {/* Footer note */}
-        <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[13px] text-[#767670]">
+        <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[14px] text-[#404040]">
           <p>
             Barbon is vendor-neutral and independent. We neither sell security products nor write insurance policies.
           </p>
           <Link
             href="/security"
-            className="inline-flex items-center gap-1.5 font-medium text-[#0F2537] hover:text-[#1A3852] transition-colors whitespace-nowrap group"
+            className="inline-flex items-center gap-1.5 font-semibold text-[#0047FF] hover:underline whitespace-nowrap group"
           >
             <span>Read full methodology</span>
-            <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
+            <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
           </Link>
         </div>
       </div>
     </section>
   );
 }
-

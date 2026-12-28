@@ -3,42 +3,37 @@ import { ArrowRight } from 'lucide-react';
 const CONTACT_URL = 'https://lms.barbon.tech/contact';
 
 const outcomes = [
-  'Build internal cyber insurance knowledge',
-  'Improve conversations with clients about cyber risk',
-  'Help teams understand cyber insurance products',
+  'Train agents and brokers on insurance, cyber insurance, and winning clients',
+  'Build internal cyber insurance knowledge across underwriting and distribution',
+  'Improve conversations with commercial clients about cyber risk',
+  'Help teams understand cyber insurance products, exclusions, and limits',
   'Develop cyber underwriting capability',
-  'Improve understanding of cyber claims and risk',
-  'Equip teams to identify cyber insurance opportunities',
+  'Improve understanding of cyber claims and incident response',
   'Create a stronger internal cyber insurance culture',
 ];
 
 export default function CIAPartner() {
   return (
     <section
-      className="section-spacing bg-white"
+      className="section-spacing bg-white border-b border-[#E5E7EB]"
       aria-labelledby="cia-partner-heading"
     >
       <div className="container-site">
-        {/* Full-width card */}
-        <div className="border border-[#e5e7eb] rounded-[8px] overflow-hidden">
+        <div className="border border-[#E5E7EB] rounded-[8px] overflow-hidden bg-white">
           <div className="grid lg:grid-cols-2">
-            {/* Left — dark blue panel */}
-            <div className="bg-gradient-to-br from-[#0165FC] to-[#0044cc] p-10 lg:p-12 flex flex-col justify-between">
+            <div className="p-8 sm:p-10 lg:p-12 border-b lg:border-b-0 lg:border-r border-[#E5E7EB] flex flex-col justify-between bg-white">
               <div>
-                <p className="text-[12px] font-semibold uppercase tracking-widest text-white/60 mb-4">
+                <p className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] mb-4">
                   Corporate Partnership
                 </p>
                 <h2
                   id="cia-partner-heading"
-                  className="text-[28px] md:text-[34px] font-bold text-white leading-[1.15] mb-5 text-balance"
+                  className="text-[28px] md:text-[34px] font-bold text-[#0A0A0A] tracking-[-0.02em] leading-[1.15] mb-5 text-balance"
                 >
                   Build Cyber Insurance Capability Within Your Team
                 </h2>
-                <p className="text-[15px] text-white/80 leading-[1.7]">
-                  Barbon can partner with your organisation to deliver structured cyber
-                  insurance training using the CIA curriculum. Whether you are an insurer,
-                  a broker or another organisation working with cyber risk, we can work
-                  with you to build the knowledge your team needs.
+                <p className="text-[15.5px] text-[#404040] leading-[1.7]">
+                  Barbon can partner with your organisation to deliver structured training using the Barbon CIA curriculum. Whether you are an insurer, a brokerage, or an agency, we work with you to build the knowledge your team needs.
                 </p>
               </div>
 
@@ -48,35 +43,32 @@ export default function CIAPartner() {
                   id="cia-partner-cta"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 text-[15px] font-medium text-[#0165FC] bg-white hover:bg-[#f7f8fa] rounded-[6px] transition-colors duration-150 group"
+                  className="inline-flex items-center gap-2 px-6 py-3 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
                 >
-                  Talk to Barbon CIA
-                  <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" />
+                  <span>Talk to Barbon CIA</span>
+                  <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
                 </a>
               </div>
             </div>
 
-            {/* Right — outcomes list */}
-            <div className="p-10 lg:p-12 bg-[#f7f8fa]">
-              <h3 className="text-[15px] font-semibold text-[#0a0a0b] mb-6">
+            <div className="p-8 sm:p-10 lg:p-12 bg-white">
+              <h3 className="text-[16px] font-bold text-[#0A0A0A] mb-6">
                 What a partnership delivers for your organisation
               </h3>
               <ul className="space-y-4" role="list">
                 {outcomes.map((o, i) => (
                   <li key={o} className="flex items-start gap-3">
-                    <div className="flex-shrink-0 w-5 h-5 rounded-full bg-[#e8f0fe] border border-[#c7d8fd] flex items-center justify-center text-[10px] font-bold text-[#0165FC] mt-0.5">
+                    <div className="flex-shrink-0 w-6 h-6 rounded-[4px] bg-[#F0F5FF] border border-[#C7D7FF] flex items-center justify-center text-[11px] font-mono font-bold text-[#0047FF] mt-0.5">
                       {i + 1}
                     </div>
-                    <p className="text-[14px] text-[#0a0a0b] leading-[1.6]">{o}</p>
+                    <p className="text-[14.5px] text-[#0A0A0A] leading-[1.6]">{o}</p>
                   </li>
                 ))}
               </ul>
 
-              <div className="mt-8 pt-6 border-t border-[#e5e7eb]">
-                <p className="text-[13px] text-[#6b7280] leading-[1.6]">
-                  Training programmes can be delivered as cohorts using the standard CIA
-                  curriculum. For organisations with specific requirements, tailored
-                  delivery options are available to discuss.
+              <div className="mt-8 pt-6 border-t border-[#E5E7EB]">
+                <p className="text-[13.5px] text-[#404040] leading-[1.6]">
+                  Training programmes can be delivered as cohorts using the standard Barbon CIA curriculum, or tailored for specific team requirements.
                 </p>
               </div>
             </div>

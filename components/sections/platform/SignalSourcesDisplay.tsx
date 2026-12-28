@@ -141,38 +141,36 @@ const signalSourceCategories = [
 
 export default function SignalSourcesDisplay() {
   return (
-    <section className="py-16 md:py-24 bg-[#F4F3EE] border-t border-[#E5E3DC]" aria-labelledby="signals-heading">
+    <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="signals-heading">
       <div className="container-site">
-        {/* Header */}
-        <div className="max-w-2xl mb-16 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div className="max-w-2xl mb-14 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
               Data Infrastructure
             </span>
             <h2
               id="signals-heading"
-              className="text-[32px] sm:text-[40px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.12]"
+              className="text-[32px] sm:text-[40px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.1]"
             >
               15 signal categories. 60+ integrations.
             </h2>
           </div>
-          <p className="text-[14px] text-[#52524E] max-w-xs text-balance">
+          <p className="text-[14.5px] text-[#404040] max-w-xs">
             All integrations operate on a secure, read-only basis with no business disruption.
           </p>
         </div>
 
-        {/* Signal Source Typographic List — No tiles, no logos, no gloss */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10">
           {signalSourceCategories.map((cat) => (
             <div key={cat.group}>
-              <h3 className="text-[11px] font-mono uppercase tracking-widest text-[#0F2537] border-b border-[#D5D2C7] pb-2 mb-3">
+              <h3 className="text-[12px] font-mono font-semibold uppercase tracking-widest text-[#0047FF] border-b border-[#E5E7EB] pb-2.5 mb-3.5">
                 {cat.group}
               </h3>
               <ul className="space-y-2.5">
                 {cat.sources.map((src) => (
-                  <li key={src.name} className="text-[13.5px]">
-                    <span className="font-medium text-[#141413]">{src.name}</span>
-                    <span className="text-[#767670] text-[12px] ml-2">— {src.note}</span>
+                  <li key={src.name} className="text-[14px]">
+                    <span className="font-semibold text-[#0A0A0A]">{src.name}</span>
+                    <span className="text-[#6B7280] text-[13px] ml-2">— {src.note}</span>
                   </li>
                 ))}
               </ul>
@@ -180,21 +178,19 @@ export default function SignalSourcesDisplay() {
           ))}
         </div>
 
-        {/* Footer note */}
-        <div className="mt-14 pt-6 border-t border-[#D5D2C7] flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[12.5px] text-[#767670]">
+        <div className="mt-14 pt-8 border-t border-[#E5E7EB] flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[13.5px] text-[#6B7280]">
           <p className="font-mono">
             Secure read-only integration across all sources. No agents installed. No write permissions required.
           </p>
           <Link
             href="/security"
-            className="inline-flex items-center gap-1.5 font-medium text-[#0F2537] hover:text-[#1A3852] transition-colors whitespace-nowrap group"
+            className="inline-flex items-center gap-2 px-4 py-2 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors whitespace-nowrap group self-start sm:self-auto"
           >
-            <span>Read the full methodology</span>
-            <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
+            <span>Read full methodology</span>
+            <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
           </Link>
         </div>
       </div>
     </section>
   );
 }
-

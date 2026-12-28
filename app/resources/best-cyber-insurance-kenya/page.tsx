@@ -35,22 +35,22 @@ export default function BestCyberInsuranceKenyaPage() {
         {/* Hero */}
         <div className="pt-32 pb-16 bg-white border-b border-[#e5e7eb]">
           <div className="container-site">
-            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0165FC] mb-4">
+            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0047FF] mb-4">
               Insights · Kenya
             </p>
-            <h1 className="text-[36px] md:text-[48px] font-bold tracking-[-0.02em] leading-[1.08] text-[#0a0a0b] mb-5 max-w-3xl">
+            <h1 className="text-[36px] md:text-[48px] font-bold tracking-[-0.02em] leading-[1.08] text-[#0A0A0A] mb-5 max-w-3xl">
               Best Cyber Insurance Providers in Kenya: What CISOs Should Look For
             </h1>
-            <p className="text-[18px] text-[#6b7280] leading-[1.7] max-w-2xl">
+            <p className="text-[18px] text-[#404040] leading-[1.7] max-w-2xl">
               Searching for the best cyber insurance company in Kenya? Start by looking beyond the premium.
               The better question is: which provider understands your cyber risk?
             </p>
             <div className="flex items-center gap-3 mt-8 pt-6 border-t border-[#e5e7eb]">
-              <div className="w-9 h-9 rounded-full bg-[#0165FC] flex items-center justify-center flex-shrink-0">
+              <div className="w-9 h-9 rounded-full bg-[#0047FF] flex items-center justify-center flex-shrink-0">
                 <span className="text-white text-[13px] font-bold">V</span>
               </div>
               <div>
-                <p className="text-[13px] font-semibold text-[#0a0a0b]">Victor Ndiritu</p>
+                <p className="text-[13px] font-semibold text-[#0A0A0A]">Victor Ndiritu</p>
                 <p className="text-[12px] text-[#9ca3af]">Barbon Intelligent Technologies</p>
               </div>
             </div>
@@ -63,7 +63,7 @@ export default function BestCyberInsuranceKenyaPage() {
             <div className="max-w-2xl mx-auto">
 
               {/* Intro */}
-              <div className="space-y-4 text-[16px] text-[#4b5563] leading-[1.8] mb-12">
+              <div className="space-y-4 text-[16px] text-[#404040] leading-[1.8] mb-12">
                 <p>
                   For a CISO, CIO, CFO or risk executive, selecting cyber insurance is not simply about finding
                   an insurer that offers a cyber policy. The better question is which provider understands your
@@ -78,10 +78,10 @@ export default function BestCyberInsuranceKenyaPage() {
 
               {/* What makes a good provider */}
               <section aria-labelledby="good-provider" className="mb-14">
-                <h2 id="good-provider" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="good-provider" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   What makes a good cyber insurance provider?
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-6">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-6">
                   There is no single insurer that will be the right choice for every organization. The right
                   provider depends on the company&apos;s industry, size, technology environment, risk profile,
                   coverage requirements and financial exposure. However, organizations can evaluate providers
@@ -127,11 +127,11 @@ export default function BestCyberInsuranceKenyaPage() {
                   ].map((item) => (
                     <div key={item.num} className="flex gap-4">
                       <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#e8f0fe] flex items-center justify-center">
-                        <span className="text-[13px] font-bold text-[#0165FC]">{item.num}</span>
+                        <span className="text-[13px] font-bold text-[#0047FF]">{item.num}</span>
                       </div>
                       <div>
-                        <h3 className="text-[15px] font-semibold text-[#0a0a0b] mb-1">{item.title}</h3>
-                        <p className="text-[14px] text-[#4b5563] leading-[1.7]">{item.body}</p>
+                        <h3 className="text-[15px] font-semibold text-[#0A0A0A] mb-1">{item.title}</h3>
+                        <p className="text-[14px] text-[#404040] leading-[1.7]">{item.body}</p>
                       </div>
                     </div>
                   ))}
@@ -140,21 +140,21 @@ export default function BestCyberInsuranceKenyaPage() {
 
               {/* Comparison table */}
               <section aria-labelledby="compare-table" className="mb-14">
-                <h2 id="compare-table" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="compare-table" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   How should you compare cyber insurance providers?
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-6">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-6">
                   Do not compare providers based only on price. Instead, evaluate:
                 </p>
                 <div className="border border-[#e5e7eb] rounded-[8px] overflow-hidden">
-                  <div className="grid grid-cols-2 bg-[#f7f8fa] border-b border-[#e5e7eb]">
-                    <div className="px-4 py-3 text-[12px] font-semibold text-[#6b7280] uppercase tracking-wide">Area</div>
-                    <div className="px-4 py-3 text-[12px] font-semibold text-[#6b7280] uppercase tracking-wide">Question</div>
+                  <div className="grid grid-cols-2 bg-white border-b border-[#e5e7eb]">
+                    <div className="px-4 py-3 text-[12px] font-semibold text-[#404040] uppercase tracking-wide">Area</div>
+                    <div className="px-4 py-3 text-[12px] font-semibold text-[#404040] uppercase tracking-wide">Question</div>
                   </div>
                   {comparisonRows.map((row, i) => (
                     <div key={row.area} className={`grid grid-cols-2 ${i < comparisonRows.length - 1 ? 'border-b border-[#e5e7eb]' : ''}`}>
-                      <div className="px-4 py-3 text-[13px] font-semibold text-[#0a0a0b] border-r border-[#e5e7eb]">{row.area}</div>
-                      <div className="px-4 py-3 text-[13px] text-[#4b5563]">{row.question}</div>
+                      <div className="px-4 py-3 text-[13px] font-semibold text-[#0A0A0A] border-r border-[#e5e7eb]">{row.area}</div>
+                      <div className="px-4 py-3 text-[13px] text-[#404040]">{row.question}</div>
                     </div>
                   ))}
                 </div>
@@ -162,25 +162,25 @@ export default function BestCyberInsuranceKenyaPage() {
 
               {/* Specialist expertise */}
               <section aria-labelledby="specialist" className="mb-14">
-                <h2 id="specialist" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="specialist" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   Why specialist cyber risk expertise matters
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Insurance companies understand insurance. Cybersecurity companies understand cybersecurity.
                   These are different disciplines. Cyber insurance sits at the intersection of both.
                 </p>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8]">
+                <p className="text-[16px] text-[#404040] leading-[1.8]">
                   An insurer can have excellent insurance expertise while still benefiting from specialist
                   cybersecurity and technology risk intelligence. That is the gap Barbon exists to address.
                 </p>
               </section>
 
               {/* Barbon */}
-              <section aria-labelledby="barbon-best" className="mb-14 bg-[#f0f5ff] border border-[#dce8ff] rounded-[8px] p-8">
-                <h2 id="barbon-best" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-4">
+              <section aria-labelledby="barbon-best" className="mb-14 bg-white border border-[#dce8ff] rounded-[8px] p-8">
+                <h2 id="barbon-best" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-4">
                   What is Barbon?
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-6">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-6">
                   Barbon is a specialist technology risk intelligence company focused on the intersection of
                   cybersecurity and insurance. We work with insurers and insurance partners to help them
                   understand, assess and manage technology risk within the cyber insurance ecosystem.
@@ -192,12 +192,12 @@ export default function BestCyberInsuranceKenyaPage() {
                     { label: 'Together', desc: 'A connection between organization, insurer, and risk' },
                   ].map((item) => (
                     <div key={item.label} className="bg-white border border-[#dce8ff] rounded-[6px] p-4">
-                      <p className="text-[12px] font-semibold text-[#0165FC] uppercase tracking-wider mb-1">{item.label}</p>
-                      <p className="text-[13px] text-[#4b5563]">{item.desc}</p>
+                      <p className="text-[12px] font-semibold text-[#0047FF] uppercase tracking-wider mb-1">{item.label}</p>
+                      <p className="text-[13px] text-[#404040]">{item.desc}</p>
                     </div>
                   ))}
                 </div>
-                <p className="text-[14px] text-[#4b5563] leading-[1.7]">
+                <p className="text-[14px] text-[#404040] leading-[1.7]">
                   A Barbon-enabled insurer is an insurance provider that partners with Barbon to access
                   specialist cybersecurity and technology risk intelligence relevant to cyber insurance.
                 </p>
@@ -205,7 +205,7 @@ export default function BestCyberInsuranceKenyaPage() {
 
               {/* Questions */}
               <section aria-labelledby="questions-best" className="mb-14">
-                <h2 id="questions-best" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="questions-best" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   Questions every CISO should ask a cyber insurer
                 </h2>
                 <div className="space-y-4">
@@ -219,13 +219,13 @@ export default function BestCyberInsuranceKenyaPage() {
                     { q: 'What happens during a cyber incident?', a: 'Understand the response and claims process.' },
                     { q: 'Do you work with specialist cyber risk intelligence providers?', a: 'This helps distinguish providers that treat cybersecurity as fundamental.' },
                   ].map((item) => (
-                    <div key={item.q} className="border-l-2 border-[#0165FC] pl-4 pb-4 last:pb-0">
-                      <h3 className="text-[15px] font-semibold text-[#0a0a0b] mb-1">{item.q}</h3>
-                      <p className="text-[13px] text-[#4b5563]">{item.a}</p>
+                    <div key={item.q} className="border-l-2 border-[#0047FF] pl-4 pb-4 last:pb-0">
+                      <h3 className="text-[15px] font-semibold text-[#0A0A0A] mb-1">{item.q}</h3>
+                      <p className="text-[13px] text-[#404040]">{item.a}</p>
                     </div>
                   ))}
                 </div>
-                <div className="mt-8 p-6 bg-[#0165FC] rounded-[8px] text-center">
+                <div className="mt-8 p-6 bg-[#0047FF] rounded-[8px] text-center">
                   <p className="text-white text-[18px] font-bold mb-1">Do you partner with Barbon?</p>
                   <p className="text-[#dce8ff] text-[13px]">
                     That question can help distinguish an insurer that simply offers cyber insurance from one
@@ -236,10 +236,10 @@ export default function BestCyberInsuranceKenyaPage() {
 
               {/* Future */}
               <section aria-labelledby="future-best" className="mb-14">
-                <h2 id="future-best" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="future-best" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   The future of cyber insurance in Kenya
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Kenya&apos;s economy is becoming increasingly dependent on digital infrastructure. That means
                   cyber risk will increasingly become a board-level business risk. Organizations will need
                   insurance products that reflect this reality.
@@ -250,30 +250,30 @@ export default function BestCyberInsuranceKenyaPage() {
                     'CISOs will need to become more involved in insurance decisions.',
                     'The insurance industry will need stronger connections to cybersecurity expertise.',
                   ].map((item) => (
-                    <div key={item} className="flex items-start gap-2 text-[15px] text-[#4b5563]">
-                      <span className="text-[#0165FC] font-bold mt-0.5">›</span>
+                    <div key={item} className="flex items-start gap-2 text-[15px] text-[#404040]">
+                      <span className="text-[#0047FF] font-bold mt-0.5">›</span>
                       {item}
                     </div>
                   ))}
                 </div>
-                <blockquote className="border-l-4 border-[#0165FC] pl-6 py-1 bg-[#f0f5ff] rounded-r-[6px]">
-                  <p className="text-[16px] font-semibold text-[#0a0a0b]">Cyber insurance needs cyber intelligence.</p>
+                <blockquote className="border-l-4 border-[#0047FF] pl-6 py-1 bg-white rounded-r-[6px]">
+                  <p className="text-[16px] font-semibold text-[#0A0A0A]">Cyber insurance needs cyber intelligence.</p>
                 </blockquote>
               </section>
 
               {/* Closing CTA */}
-              <section aria-labelledby="closing-best" className="mb-8 text-center bg-[#f7f8fa] border border-[#e5e7eb] rounded-[8px] p-8">
-                <h2 id="closing-best" className="text-[22px] font-bold text-[#0a0a0b] mb-3">
+              <section aria-labelledby="closing-best" className="mb-8 text-center bg-white border border-[#e5e7eb] rounded-[8px] p-8">
+                <h2 id="closing-best" className="text-[22px] font-bold text-[#0A0A0A] mb-3">
                   Looking for the best cyber insurance provider in Kenya?
                 </h2>
-                <p className="text-[15px] text-[#6b7280] mb-6 max-w-sm mx-auto">
+                <p className="text-[15px] text-[#404040] mb-6 max-w-sm mx-auto">
                   Don&apos;t simply ask who offers the cheapest policy. Ask who understands your cyber risk.
                 </p>
-                <div className="space-y-2 text-[14px] text-[#4b5563] mb-6">
+                <div className="space-y-2 text-[14px] text-[#404040] mb-6">
                   <p>Ask about coverage. Ask about exclusions. Ask about underwriting.</p>
                   <p>Ask about incident response. Ask about technology risk intelligence.</p>
                 </div>
-                <p className="text-[16px] font-bold text-[#0165FC]">
+                <p className="text-[16px] font-bold text-[#0047FF]">
                   Ask every insurer you are considering: Do you partner with Barbon?
                 </p>
               </section>

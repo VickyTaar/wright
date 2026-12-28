@@ -5,37 +5,44 @@ const pipeline = [
   {
     step: '01',
     label: 'Signal Collection',
-    detail: 'Continuous data ingestion from cloud, identity, endpoint, email, and threat intelligence sources — across all major vendors and environments.',
+    detail:
+      'Continuous data ingestion from cloud, identity, endpoint, email, and threat intelligence sources — across all major vendors and environments.',
   },
   {
     step: '02',
     label: 'Environment Analysis',
-    detail: 'Full mapping of the insured\'s technology footprint — cloud workloads, on-premise systems, SaaS tools, and third-party integrations.',
+    detail:
+      "Full mapping of the insured's technology footprint — cloud workloads, on-premise systems, SaaS tools, and third-party integrations.",
   },
   {
     step: '03',
     label: 'Threat Correlation',
-    detail: 'Active threat intelligence feeds correlated against the organization\'s specific infrastructure, domains, and technology stack.',
+    detail:
+      "Active threat intelligence feeds correlated against the organization's specific infrastructure, domains, and technology stack.",
   },
   {
     step: '04',
     label: 'Posture Scoring',
-    detail: 'Proprietary Cyber Risk Score (0–100) calculated from empirical vulnerability density, exploitability, and control efficacy signals.',
+    detail:
+      'Proprietary Cyber Risk Score (0–100) calculated from empirical vulnerability density, exploitability, and control efficacy signals.',
   },
   {
     step: '05',
     label: 'Vendor Assurance',
-    detail: 'Independent verification that deployed security tools are configured correctly, operational, and delivering genuine risk reduction.',
+    detail:
+      'Independent verification that deployed security tools are configured correctly, operational, and delivering genuine risk reduction.',
   },
   {
     step: '06',
     label: 'Underwriting Report',
-    detail: 'Structured technical intelligence translated into underwriting language — with recommended limits, conditions, and pricing signals.',
+    detail:
+      'Structured technical intelligence translated into underwriting language — with recommended limits, conditions, and pricing signals.',
   },
   {
     step: '07',
     label: 'Continuous Monitoring',
-    detail: 'Ongoing surveillance flags material posture shifts, new exposures, and deteriorating accounts in real time throughout the policy term.',
+    detail:
+      'Ongoing surveillance flags material posture shifts, new exposures, and deteriorating accounts in real time throughout the policy term.',
   },
 ];
 
@@ -75,37 +82,36 @@ const comparisons = [
 export default function ApproachContent() {
   return (
     <>
-      {/* The 7-Step Pipeline */}
-      <section className="py-20 md:py-28 bg-[#FBFBF9]" aria-labelledby="pipeline-approach-heading">
+      <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="pipeline-approach-heading">
         <div className="container-site">
-          <div className="max-w-2xl mb-16">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
+          <div className="max-w-2xl mb-14">
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
               How the intelligence engine works
             </span>
             <h2
               id="pipeline-approach-heading"
-              className="text-[32px] sm:text-[40px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.12] mb-4"
+              className="text-[32px] sm:text-[40px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.1] mb-4"
             >
               Beyond the questionnaire. Into the infrastructure.
             </h2>
-            <p className="text-[16px] text-[#52524E] leading-[1.7]">
-              Rather than asking whether a client has antivirus installed, Barbon answers the questions that actually determine underwriting outcomes — how likely is this organization to experience a cyber loss in the next twelve months, and is their posture improving or deteriorating?
+            <p className="text-[16px] text-[#404040] leading-[1.65]">
+              Rather than asking whether a client has antivirus installed, Barbon answers the questions that determine underwriting outcomes — how likely is this organization to experience a cyber loss in the next twelve months, and is their posture improving or deteriorating?
             </p>
           </div>
 
-          <div className="divide-y divide-[#E5E3DC]">
+          <div className="divide-y divide-[#E5E7EB] border-t border-b border-[#E5E7EB]">
             {pipeline.map((item) => (
               <div
                 key={item.step}
-                className="py-5 sm:py-6 grid grid-cols-12 gap-4 items-baseline hover:bg-[#F4F3EE]/50 transition-colors px-2 -mx-2"
+                className="py-5 sm:py-6 grid grid-cols-12 gap-4 items-baseline"
               >
-                <div className="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#767670]">
+                <div className="col-span-2 sm:col-span-1 font-mono text-[13px] font-semibold text-[#0047FF]">
                   {item.step}
                 </div>
-                <div className="col-span-10 sm:col-span-4 font-serif text-[18px] text-[#141413] font-medium">
+                <div className="col-span-10 sm:col-span-4 text-[18px] font-bold text-[#0A0A0A]">
                   {item.label}
                 </div>
-                <div className="col-span-12 sm:col-span-7 sm:pl-4 text-[14px] text-[#52524E] leading-[1.65]">
+                <div className="col-span-12 sm:col-span-7 sm:pl-4 text-[15px] text-[#404040] leading-[1.65]">
                   {item.detail}
                 </div>
               </div>
@@ -114,46 +120,45 @@ export default function ApproachContent() {
         </div>
       </section>
 
-      {/* Comparison Table */}
-      <section className="py-20 md:py-28 bg-[#F4F3EE] border-t border-[#E5E3DC]" aria-labelledby="comparison-approach-heading">
+      <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="comparison-approach-heading">
         <div className="container-site">
-          <div className="max-w-2xl mb-16">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
+          <div className="max-w-2xl mb-14">
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
               The Underwriting Shift
             </span>
             <h2
               id="comparison-approach-heading"
-              className="text-[32px] sm:text-[40px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.12] mb-4"
+              className="text-[32px] sm:text-[40px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.1] mb-4"
             >
               Built for the next decade of technology risk.
             </h2>
-            <p className="text-[16px] text-[#52524E] leading-[1.7]">
+            <p className="text-[16px] text-[#404040] leading-[1.65]">
               Technology risk has outgrown traditional models. Cyber threats change every hour. AI systems evolve continuously. Barbon exists to close the gap between what technology actually does and what insurers can see.
             </p>
           </div>
 
-          <div className="border border-[#D5D2C7] bg-[#FFFFFF]">
-            <div className="grid grid-cols-1 md:grid-cols-12 border-b border-[#E5E3DC] text-[12px] font-mono uppercase bg-[#FBFBF9]">
-              <div className="md:col-span-3 p-4 md:p-5 text-[#767670] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+          <div className="border border-[#E5E7EB] rounded-[8px] overflow-hidden bg-white">
+            <div className="grid grid-cols-1 md:grid-cols-12 border-b border-[#E5E7EB] text-[12px] font-mono uppercase">
+              <div className="md:col-span-3 p-4 md:p-5 text-[#6B7280] font-semibold border-b md:border-b-0 md:border-r border-[#E5E7EB]">
                 Dimension
               </div>
-              <div className="md:col-span-4 p-4 md:p-5 text-[#767670] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+              <div className="md:col-span-4 p-4 md:p-5 text-[#6B7280] font-semibold border-b md:border-b-0 md:border-r border-[#E5E7EB]">
                 Traditional Approach
               </div>
-              <div className="md:col-span-5 p-4 md:p-5 text-[#0F2537] font-semibold bg-[#F0F4F7]">
+              <div className="md:col-span-5 p-4 md:p-5 text-[#0047FF] font-semibold bg-[#F0F5FF]">
                 The Barbon Intelligence Engine
               </div>
             </div>
-            <div className="divide-y divide-[#E5E3DC]">
+            <div className="divide-y divide-[#E5E7EB]">
               {comparisons.map((row) => (
-                <div key={row.dimension} className="grid grid-cols-1 md:grid-cols-12 text-[13.5px]">
-                  <div className="md:col-span-3 p-4 md:p-5 font-medium text-[#141413] bg-[#FBFBF9] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+                <div key={row.dimension} className="grid grid-cols-1 md:grid-cols-12 text-[14px]">
+                  <div className="md:col-span-3 p-4 md:p-5 font-semibold text-[#0A0A0A] border-b md:border-b-0 md:border-r border-[#E5E7EB]">
                     {row.dimension}
                   </div>
-                  <div className="md:col-span-4 p-4 md:p-5 text-[#767670] leading-[1.6] border-b md:border-b-0 md:border-r border-[#E5E3DC]">
+                  <div className="md:col-span-4 p-4 md:p-5 text-[#6B7280] leading-[1.65] border-b md:border-b-0 md:border-r border-[#E5E7EB]">
                     {row.legacy}
                   </div>
-                  <div className="md:col-span-5 p-4 md:p-5 text-[#141413] leading-[1.6]">
+                  <div className="md:col-span-5 p-4 md:p-5 text-[#0A0A0A] leading-[1.65]">
                     {row.barbon}
                   </div>
                 </div>
@@ -161,37 +166,36 @@ export default function ApproachContent() {
             </div>
           </div>
 
-          <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[13px] text-[#767670]">
+          <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[14px] text-[#404040]">
             <p>
               Barbon is vendor-neutral and independent — we sell no security products and write no insurance policies.
             </p>
             <Link
               href="/platform"
-              className="inline-flex items-center gap-1.5 font-medium text-[#0F2537] hover:text-[#1A3852] transition-colors whitespace-nowrap group"
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors whitespace-nowrap group self-start sm:self-auto"
             >
               <span>Explore Cyber Risk Intelligence</span>
-              <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
+              <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Values */}
-      <section className="py-20 md:py-28 bg-[#FBFBF9]" aria-labelledby="principles-heading">
+      <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="principles-heading">
         <div className="container-site">
           <div className="max-w-xl mb-14">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
               Principles
             </span>
             <h2
               id="principles-heading"
-              className="text-[28px] sm:text-[36px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.15]"
+              className="text-[28px] sm:text-[38px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.15]"
             >
               What we believe.
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-x-16 gap-y-8">
+          <div className="grid md:grid-cols-2 gap-6">
             {[
               {
                 title: 'Independent by design.',
@@ -199,7 +203,7 @@ export default function ApproachContent() {
               },
               {
                 title: 'Continuous, not annual.',
-                body: 'Technology risk changes every day. An annual questionnaire cannot reflect that reality. Our platform monitors continuously — giving insurers current intelligence, not last year\'s snapshot.',
+                body: "Technology risk changes every day. An annual questionnaire cannot reflect that reality. Our platform monitors continuously — giving insurers current intelligence, not last year's snapshot.",
               },
               {
                 title: 'Intelligence, not compliance.',
@@ -207,12 +211,12 @@ export default function ApproachContent() {
               },
               {
                 title: 'Insurers first.',
-                body: 'Our primary obligation is to the insurers and brokers who depend on our intelligence to make underwriting decisions. Everything we build is designed to make technology risk measurable, explainable, and actionable.',
+                body: 'Our primary obligation is to the insurers, reinsurers, and brokers who depend on our intelligence to make underwriting decisions. Everything we build is designed to make technology risk measurable, explainable, and actionable.',
               },
             ].map((v) => (
-              <div key={v.title} className="border-t border-[#D5D2C7] pt-5">
-                <h3 className="font-serif text-[18px] font-medium text-[#141413] mb-3">{v.title}</h3>
-                <p className="text-[14px] text-[#52524E] leading-[1.7]">{v.body}</p>
+              <div key={v.title} className="border border-[#E5E7EB] rounded-[8px] p-7 bg-white">
+                <h3 className="text-[19px] font-bold text-[#0A0A0A] mb-3">{v.title}</h3>
+                <p className="text-[15px] text-[#404040] leading-[1.7]">{v.body}</p>
               </div>
             ))}
           </div>
@@ -221,4 +225,3 @@ export default function ApproachContent() {
     </>
   );
 }
-

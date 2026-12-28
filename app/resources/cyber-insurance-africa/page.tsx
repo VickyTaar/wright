@@ -23,23 +23,23 @@ export default function CyberInsuranceAfricaPage() {
         {/* Hero */}
         <div className="pt-32 pb-16 bg-white border-b border-[#e5e7eb]">
           <div className="container-site">
-            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0165FC] mb-4">
+            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0047FF] mb-4">
               Insights · Cyber Insurance
             </p>
-            <h1 className="text-[36px] md:text-[48px] font-bold tracking-[-0.02em] leading-[1.08] text-[#0a0a0b] mb-5 max-w-3xl">
+            <h1 className="text-[36px] md:text-[48px] font-bold tracking-[-0.02em] leading-[1.08] text-[#0A0A0A] mb-5 max-w-3xl">
               Cyber Insurance in Africa: The CISO&apos;s Guide to Cyber Risk Insurance
             </h1>
-            <p className="text-[18px] text-[#6b7280] leading-[1.7] max-w-2xl">
+            <p className="text-[18px] text-[#404040] leading-[1.7] max-w-2xl">
               Cyber insurance is becoming an increasingly important part of enterprise risk management across Africa.
               But choosing the right cyber insurance provider requires more than comparing premiums. Organizations
               need insurers that understand the technology risk behind the policy.
             </p>
             <div className="flex items-center gap-3 mt-8 pt-6 border-t border-[#e5e7eb]">
-              <div className="w-9 h-9 rounded-full bg-[#0165FC] flex items-center justify-center flex-shrink-0">
+              <div className="w-9 h-9 rounded-full bg-[#0047FF] flex items-center justify-center flex-shrink-0">
                 <span className="text-white text-[13px] font-bold">V</span>
               </div>
               <div>
-                <p className="text-[13px] font-semibold text-[#0a0a0b]">Victor Ndiritu</p>
+                <p className="text-[13px] font-semibold text-[#0A0A0A]">Victor Ndiritu</p>
                 <p className="text-[12px] text-[#9ca3af]">Barbon Intelligent Technologies</p>
               </div>
             </div>
@@ -52,7 +52,7 @@ export default function CyberInsuranceAfricaPage() {
             <div className="max-w-2xl mx-auto">
 
               {/* Intro */}
-              <div className="space-y-4 text-[16px] text-[#4b5563] leading-[1.8] mb-12">
+              <div className="space-y-4 text-[16px] text-[#404040] leading-[1.8] mb-12">
                 <p>Africa&apos;s businesses are becoming increasingly digital.</p>
                 <p>
                   Banks process enormous volumes of digital transactions. Fintech companies operate entirely through
@@ -74,20 +74,20 @@ export default function CyberInsuranceAfricaPage() {
               </div>
 
               {/* Pull quote */}
-              <blockquote className="border-l-4 border-[#0165FC] pl-6 py-1 mb-12 bg-[#f0f5ff] rounded-r-[6px]">
-                <p className="text-[18px] font-semibold text-[#0a0a0b] leading-[1.6]">
+              <blockquote className="border-l-4 border-[#0047FF] pl-6 py-1 mb-12 bg-white rounded-r-[6px]">
+                <p className="text-[18px] font-semibold text-[#0A0A0A] leading-[1.6]">
                   Does the insurer actually understand the technology risk it is underwriting?
                 </p>
               </blockquote>
 
-              <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-12">This is where Barbon comes in.</p>
+              <p className="text-[16px] text-[#404040] leading-[1.8] mb-12">This is where Barbon comes in.</p>
 
               {/* Section 1 */}
               <section aria-labelledby="what-is-cyber-insurance" className="mb-14">
-                <h2 id="what-is-cyber-insurance" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="what-is-cyber-insurance" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   What is cyber insurance?
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Cyber insurance is a form of insurance designed to help organizations manage financial losses
                   associated with cyber incidents and technology related risks. Depending on the policy, coverage
                   may include areas such as:
@@ -106,13 +106,13 @@ export default function CyberInsuranceAfricaPage() {
                     'Crisis management',
                     'Certain cybercrime related losses',
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[15px] text-[#4b5563]">
-                      <span className="mt-[6px] w-[5px] h-[5px] rounded-full bg-[#0165FC] flex-shrink-0" />
+                    <li key={item} className="flex items-start gap-3 text-[15px] text-[#404040]">
+                      <span className="mt-[6px] w-[5px] h-[5px] rounded-full bg-[#0047FF] flex-shrink-0" />
                       {item}
                     </li>
                   ))}
                 </ul>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8]">
+                <p className="text-[16px] text-[#404040] leading-[1.8]">
                   The exact coverage, limits, exclusions and conditions vary between policies and insurers.
                   Organizations should evaluate the actual policy wording rather than assuming that every
                   cyber insurance policy provides the same protection.
@@ -121,15 +121,15 @@ export default function CyberInsuranceAfricaPage() {
 
               {/* Section 2 */}
               <section aria-labelledby="why-different" className="mb-14">
-                <h2 id="why-different" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="why-different" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   Why cyber insurance is different
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Cyber risk behaves differently from many traditional insurance risks. A building does not
                   suddenly change its structure because an administrator changed a configuration. A company&apos;s
                   cyber risk can change overnight.
                 </p>
-                <div className="bg-[#f7f8fa] border border-[#e5e7eb] rounded-[6px] p-5 mb-6 space-y-2">
+                <div className="bg-white border border-[#e5e7eb] rounded-[6px] p-5 mb-6 space-y-2">
                   {[
                     'A new cloud application can be deployed.',
                     'A vulnerability can become publicly exploitable.',
@@ -138,18 +138,18 @@ export default function CyberInsuranceAfricaPage() {
                     'A third party can suffer a breach.',
                     'A previously secure system can become exposed to the internet.',
                   ].map((item) => (
-                    <p key={item} className="text-[14px] text-[#4b5563] leading-[1.7]">{item}</p>
+                    <p key={item} className="text-[14px] text-[#404040] leading-[1.7]">{item}</p>
                   ))}
                 </div>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-6">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-6">
                   The organization&apos;s risk environment is therefore not necessarily the same six months after
                   a policy is issued as it was on the day the application was completed.
                 </p>
 
-                <h3 className="text-[18px] font-semibold text-[#0a0a0b] mb-3">
+                <h3 className="text-[18px] font-semibold text-[#0A0A0A] mb-3">
                   Cyber insurance requires an understanding of technology risk
                 </h3>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Traditional underwriting relies heavily on information supplied during the insurance
                   application process. That information remains important. But cyber risk requires a
                   deeper understanding of the technology environment behind the organization.
@@ -164,8 +164,8 @@ export default function CyberInsuranceAfricaPage() {
                     'What third parties have access?',
                     'How resilient is the organization if a critical system fails?',
                   ].map((q) => (
-                    <div key={q} className="flex items-start gap-2 text-[14px] text-[#4b5563]">
-                      <span className="text-[#0165FC] font-bold mt-0.5">›</span>
+                    <div key={q} className="flex items-start gap-2 text-[14px] text-[#404040]">
+                      <span className="text-[#0047FF] font-bold mt-0.5">›</span>
                       {q}
                     </div>
                   ))}
@@ -174,10 +174,10 @@ export default function CyberInsuranceAfricaPage() {
 
               {/* Section 3 – Point in time */}
               <section aria-labelledby="point-in-time" className="mb-14">
-                <h2 id="point-in-time" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="point-in-time" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   The limitations of point-in-time risk assessment
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   A cyber insurance application can provide an important snapshot of an organization&apos;s security
                   posture. But a snapshot is still a snapshot.
                 </p>
@@ -190,31 +190,31 @@ export default function CyberInsuranceAfricaPage() {
                     'Attack techniques change.',
                     'The threat environment changes.',
                   ].map((item) => (
-                    <p key={item} className="text-[15px] text-[#4b5563] leading-[1.7]">{item}</p>
+                    <p key={item} className="text-[15px] text-[#404040] leading-[1.7]">{item}</p>
                   ))}
                 </div>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8]">
+                <p className="text-[16px] text-[#404040] leading-[1.8]">
                   This is one of the reasons technology risk intelligence is becoming increasingly important to
                   cyber insurance.
                 </p>
               </section>
 
               {/* Barbon section */}
-              <section aria-labelledby="barbon-section" className="mb-14 bg-[#f0f5ff] border border-[#dce8ff] rounded-[8px] p-8">
-                <h2 id="barbon-section" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-3">
+              <section aria-labelledby="barbon-section" className="mb-14 bg-white border border-[#dce8ff] rounded-[8px] p-8">
+                <h2 id="barbon-section" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-3">
                   Barbon: Bringing Cybersecurity Expertise to Insurance
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Barbon is a specialist technology risk intelligence company focused on the intersection of
                   cybersecurity and insurance. Our mission is straightforward:
                 </p>
-                <blockquote className="border-l-4 border-[#0165FC] pl-4 mb-6">
-                  <p className="text-[16px] font-semibold text-[#0a0a0b] leading-[1.6]">
+                <blockquote className="border-l-4 border-[#0047FF] pl-4 mb-6">
+                  <p className="text-[16px] font-semibold text-[#0A0A0A] leading-[1.6]">
                     Bring specialist cybersecurity expertise into the insurance industry so cyber risk can be
                     better understood, assessed and managed.
                   </p>
                 </blockquote>
-                <p className="text-[15px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[15px] text-[#404040] leading-[1.8] mb-4">
                   Barbon works with insurance companies and insurance partners to help bring technology risk
                   intelligence into the cyber insurance ecosystem. The insurer remains the insurer. Barbon
                   provides specialist expertise around the technology risk that sits behind the insurance
@@ -227,8 +227,8 @@ export default function CyberInsuranceAfricaPage() {
                     { label: 'Together', desc: 'A more informed approach to cyber risk' },
                   ].map((item) => (
                     <div key={item.label} className="bg-white border border-[#dce8ff] rounded-[6px] p-4">
-                      <p className="text-[12px] font-semibold text-[#0165FC] uppercase tracking-wider mb-1">{item.label}</p>
-                      <p className="text-[13px] text-[#4b5563]">{item.desc}</p>
+                      <p className="text-[12px] font-semibold text-[#0047FF] uppercase tracking-wider mb-1">{item.label}</p>
+                      <p className="text-[13px] text-[#404040]">{item.desc}</p>
                     </div>
                   ))}
                 </div>
@@ -236,10 +236,10 @@ export default function CyberInsuranceAfricaPage() {
 
               {/* Section – CISO checklist */}
               <section aria-labelledby="ciso-checklist" className="mb-14">
-                <h2 id="ciso-checklist" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-5">
+                <h2 id="ciso-checklist" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-5">
                   What should CISOs look for in a cyber insurance provider?
                 </h2>
-                <p className="text-[15px] text-[#4b5563] leading-[1.8] mb-6">
+                <p className="text-[15px] text-[#404040] leading-[1.8] mb-6">
                   A CISO evaluating cyber insurance should consider more than the premium.
                 </p>
                 <div className="space-y-5">
@@ -272,11 +272,11 @@ export default function CyberInsuranceAfricaPage() {
                   ].map((item) => (
                     <div key={item.num} className="flex gap-4">
                       <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#e8f0fe] flex items-center justify-center">
-                        <span className="text-[13px] font-bold text-[#0165FC]">{item.num}</span>
+                        <span className="text-[13px] font-bold text-[#0047FF]">{item.num}</span>
                       </div>
                       <div>
-                        <h3 className="text-[15px] font-semibold text-[#0a0a0b] mb-1">{item.title}</h3>
-                        <p className="text-[14px] text-[#4b5563] leading-[1.7]">{item.body}</p>
+                        <h3 className="text-[15px] font-semibold text-[#0A0A0A] mb-1">{item.title}</h3>
+                        <p className="text-[14px] text-[#404040] leading-[1.7]">{item.body}</p>
                       </div>
                     </div>
                   ))}
@@ -285,23 +285,23 @@ export default function CyberInsuranceAfricaPage() {
 
               {/* Call to action inline */}
               <section aria-labelledby="choose-barbon" className="mb-8">
-                <h2 id="choose-barbon" className="text-[24px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-4">
+                <h2 id="choose-barbon" className="text-[24px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-4">
                   Cyber insurance in Africa needs better cyber intelligence
                 </h2>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-4">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-4">
                   Africa&apos;s digital economy will continue to grow. So will the importance of cyber risk.
                   The organizations that benefit most from cyber insurance will be those that understand exactly
                   what they are trying to protect, how their technology environment creates exposure and whether
                   their insurance provider understands that risk.
                 </p>
-                <blockquote className="border-l-4 border-[#0165FC] pl-6 py-1 bg-[#f0f5ff] rounded-r-[6px] mb-6">
-                  <p className="text-[16px] font-semibold text-[#0a0a0b]">Cyber insurance needs cyber intelligence.</p>
+                <blockquote className="border-l-4 border-[#0047FF] pl-6 py-1 bg-white rounded-r-[6px] mb-6">
+                  <p className="text-[16px] font-semibold text-[#0A0A0A]">Cyber insurance needs cyber intelligence.</p>
                 </blockquote>
-                <p className="text-[16px] text-[#4b5563] leading-[1.8] mb-2">
+                <p className="text-[16px] text-[#404040] leading-[1.8] mb-2">
                   Don&apos;t only ask whether an insurer sells cyber insurance.
                   Ask how they understand your technology risk.
                 </p>
-                <p className="text-[16px] font-semibold text-[#0a0a0b]">Ask whether your insurer partners with Barbon.</p>
+                <p className="text-[16px] font-semibold text-[#0A0A0A]">Ask whether your insurer partners with Barbon.</p>
               </section>
 
             </div>

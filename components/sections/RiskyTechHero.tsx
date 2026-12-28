@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { ShieldAlert, BookOpen, Layers, Cpu, ArrowUpRight, CheckCircle2 } from 'lucide-react';
-import { motion } from 'framer-motion';
 
 export default function RiskyTechHero() {
   const [activeTab, setActiveTab] = useState<'ranking' | 'why' | 'comparison' | 'methodology'>('ranking');
@@ -16,66 +15,29 @@ export default function RiskyTechHero() {
   };
 
   return (
-    <section className="relative pt-32 pb-16 md:pt-40 md:pb-20 bg-white border-b border-[#e5e7eb] overflow-hidden">
-      {/* Background Tech Grid */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-40"
-        style={{
-          backgroundImage: `
-            linear-gradient(to right, #e5e7eb 1px, transparent 1px),
-            linear-gradient(to bottom, #e5e7eb 1px, transparent 1px)
-          `,
-          backgroundSize: '48px 48px',
-          maskImage: 'linear-gradient(to bottom, black 40%, transparent)',
-          WebkitMaskImage: 'linear-gradient(to bottom, black 40%, transparent)',
-        }}
-        aria-hidden="true"
-      />
-
-      <div className="container-site relative">
+    <section className="pt-28 pb-16 md:pt-36 md:pb-20 bg-white border-b border-[#E5E7EB]">
+      <div className="container-site">
         <div className="max-w-4xl">
-          {/* Eyebrow badge */}
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-            className="inline-flex items-center gap-2 px-3 py-1.5 mb-6 text-[12px] font-semibold tracking-wider text-[#0165FC] uppercase bg-[#e8f0fe] border border-[#c7d8fd] rounded-full"
-          >
-            <ShieldAlert size={14} className="text-[#0165FC]" />
-            <span>BARBON RISK INDEX • 2026 EDITION</span>
-          </motion.div>
+          <div className="inline-flex items-center gap-2 mb-6">
+            <span className="w-2 h-2 rounded-full bg-[#0047FF]" aria-hidden="true" />
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF]">
+              Barbon Risk Index · 2026 Edition
+            </span>
+          </div>
 
-          {/* Main Title */}
-          <motion.h1
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-[40px] md:text-[54px] lg:text-[62px] font-extrabold tracking-[-0.03em] leading-[1.06] text-[#0a0a0b] mb-6 text-balance"
-          >
+          <h1 className="text-[40px] md:text-[54px] lg:text-[60px] font-bold tracking-[-0.03em] leading-[1.06] text-[#0A0A0A] mb-6 text-balance">
             Barbon Risk Index
-          </motion.h1>
+          </h1>
 
-          {/* Description */}
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-[18px] md:text-[20px] text-[#6b7280] leading-[1.6] mb-10 text-pretty max-w-3xl"
-          >
-            The <strong className="text-[#0a0a0b] font-semibold">Barbon Risk Index</strong> is a continuous index of technology providers whose products were vulnerable to exploitation by threat actors. The ranking leverages public data, threat intelligence, and machine learning exploitability models to help underwriters, brokers, and enterprise security leaders make better-informed technology adoption and cyber risk decisions.
-          </motion.p>
+          <p className="text-[17.5px] md:text-[19px] text-[#404040] leading-[1.65] mb-10 max-w-3xl">
+            The <strong className="text-[#0A0A0A] font-semibold">Barbon Risk Index</strong> is a continuous index of technology providers whose products were vulnerable to exploitation by threat actors. The ranking leverages public data, threat intelligence, and machine learning exploitability models to help underwriters, brokers, and enterprise security leaders make better-informed technology adoption and cyber risk decisions.
+          </p>
 
-          {/* Navigation Pills / Tabs */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="flex flex-wrap gap-2 pt-2 border-t border-[#e5e7eb]"
-          >
+          <div className="flex flex-wrap gap-3 pt-4 border-t border-[#E5E7EB]">
             {[
               { id: 'vendor-ranking-table', tab: 'ranking', label: 'Barbon Risk Index', icon: ShieldAlert },
               { id: 'why-we-built-this', tab: 'why', label: 'Why We Built This', icon: BookOpen },
-              { id: 'vendor-comparison', tab: 'comparison', label: 'Vendor Comparison & Analytics', icon: Layers },
+              { id: 'vendor-comparison', tab: 'comparison', label: 'Vendor Analytics', icon: Layers },
               { id: 'methodology-section', tab: 'methodology', label: 'Methodology & CPE Mapping', icon: Cpu },
             ].map((item) => {
               const Icon = item.icon;
@@ -84,51 +46,46 @@ export default function RiskyTechHero() {
                 <button
                   key={item.tab}
                   type="button"
-                  onClick={() => scrollToSection(item.id, item.tab as any)}
-                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-[14px] font-medium transition-all duration-150 ${
-                    isActive
-                      ? 'bg-[#0a0a0b] text-white shadow-sm'
-                      : 'bg-[#f7f8fa] text-[#6b7280] hover:text-[#0a0a0b] hover:bg-[#e8f0fe]/60 border border-[#e5e7eb]'
+                  onClick={() => scrollToSection(item.id, item.tab as 'ranking' | 'why' | 'comparison' | 'methodology')}
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-[6px] text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] transition-colors cursor-pointer ${
+                    isActive ? 'ring-2 ring-offset-2 ring-[#0047FF]' : ''
                   }`}
                 >
-                  <Icon size={16} />
+                  <Icon size={15} aria-hidden="true" />
                   <span>{item.label}</span>
                 </button>
               );
             })}
-          </motion.div>
+          </div>
         </div>
 
-        {/* Methodology Highlight Callout Box */}
-        <motion.div
+        {/* Methodology Callout Box — Solid white, crisp border, no gradient */}
+        <div
           id="why-we-built-this"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-12 p-6 md:p-8 bg-gradient-to-br from-[#f8fafc] via-[#f1f5f9] to-[#e2e8f0] border border-[#cbd5e1] rounded-2xl shadow-sm relative overflow-hidden"
+          className="mt-12 p-6 md:p-8 bg-white border border-[#E5E7EB] rounded-[8px] scroll-mt-24"
         >
-          <div className="flex flex-col md:flex-row gap-6 items-start justify-between relative z-10">
+          <div className="flex flex-col md:flex-row gap-6 items-start justify-between">
             <div className="space-y-3 max-w-3xl">
-              <div className="flex items-center gap-2 text-[#0165FC] font-semibold text-[13px] tracking-wide uppercase">
-                <CheckCircle2 size={16} />
+              <div className="flex items-center gap-2 text-[#0047FF] font-mono font-semibold text-[12px] tracking-wider uppercase">
+                <CheckCircle2 size={15} aria-hidden="true" />
                 <span>How the Barbon Risk Index was created</span>
               </div>
-              <h2 className="text-[20px] md:text-[24px] font-bold text-[#0f172a] tracking-tight">
-                Empowered by the Barbon Exploit Scoring System (BESS)¹ & NIST CPE Dictionary
+              <h2 className="text-[20px] md:text-[24px] font-bold text-[#0A0A0A] tracking-[-0.015em]">
+                Empowered by the Barbon Exploit Scoring System (BESS)¹ &amp; NIST CPE Dictionary
               </h2>
-              <p className="text-[14px] md:text-[15px] text-[#475569] leading-[1.65]">
-                To create the Barbon Risk Index, we use the <strong>Barbon Exploit Scoring System (BESS)¹</strong> to score vulnerabilities that appear in the National Institute of Standards and Technology's (NIST) Official Common Platform Enumeration (CPE) Dictionary. We map vulnerabilities from the National Vulnerability Database (NVD) to vendors using NIST enrichment, scoring vendors by adding up all of their vulnerabilities weighted by real-world exploitability over time.
+              <p className="text-[15px] text-[#404040] leading-[1.65]">
+                To create the Barbon Risk Index, we use the <strong className="text-[#0A0A0A]">Barbon Exploit Scoring System (BESS)¹</strong> to score vulnerabilities that appear in the National Institute of Standards and Technology&apos;s (NIST) Official Common Platform Enumeration (CPE) Dictionary. We map vulnerabilities from the National Vulnerability Database (NVD) to vendors using NIST enrichment, scoring vendors by adding up all of their vulnerabilities weighted by real-world exploitability over time.
               </p>
             </div>
             <a
               href="#methodology-section"
-              className="inline-flex items-center gap-2 shrink-0 px-4 py-2.5 text-[14px] font-medium text-[#0f172a] bg-white border border-[#cbd5e1] hover:bg-[#f8fafc] hover:border-[#94a3b8] rounded-lg shadow-xs transition-colors"
+              className="inline-flex items-center gap-2 shrink-0 px-4 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors"
             >
               <span>Full Methodology</span>
-              <ArrowUpRight size={16} />
+              <ArrowUpRight size={15} aria-hidden="true" />
             </a>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

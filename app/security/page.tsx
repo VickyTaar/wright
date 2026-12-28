@@ -21,17 +21,17 @@ export default function SecurityPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content">
-        <div className="pt-32 pb-16 bg-[#FBFBF9] border-b border-[#E5E3DC]">
+      <main id="main-content" className="bg-white">
+        <div className="pt-28 pb-16 md:pt-36 bg-white border-b border-[#E5E7EB]">
           <div className="container-site">
             <div className="max-w-3xl">
-              <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-5">
+              <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-4">
                 Our Approach
               </span>
-              <h1 className="text-[42px] sm:text-[52px] font-serif font-normal text-[#141413] tracking-[-0.025em] leading-[1.08] mb-5">
+              <h1 className="text-[40px] sm:text-[52px] font-bold text-[#0A0A0A] tracking-[-0.03em] leading-[1.06] mb-5">
                 How we make technology risk measurable.
               </h1>
-              <p className="text-[17px] text-[#52524E] leading-[1.7] max-w-2xl">
+              <p className="text-[17.5px] text-[#404040] leading-[1.65] max-w-2xl">
                 We continuously collect technical signals from across an organization&apos;s environment, correlate them against global threat intelligence, and deliver structured underwriting reports that reflect actual posture — not self-reported answers to checkbox questions.
               </p>
             </div>

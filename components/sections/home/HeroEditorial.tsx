@@ -4,61 +4,59 @@ import UnderwritingWorkbench from '@/components/mockups/UnderwritingWorkbench';
 
 export default function HeroEditorial() {
   return (
-    <section className="pt-32 pb-20 md:pt-40 md:pb-28 bg-[#FBFBF9]" aria-labelledby="hero-title">
+    <section className="pt-28 pb-20 md:pt-36 md:pb-28 bg-white border-b border-[#E5E7EB]" aria-labelledby="hero-title">
       <div className="container-site">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-          {/* Left Column: Editorial Statement */}
-          <div className="lg:col-span-6 flex flex-col justify-center">
-            {/* Subject Tag */}
-            <div className="mb-6">
-              <span className="text-[12px] font-mono uppercase tracking-widest text-[#767670]">
-                Technology Risk Intelligence · Insurtech
+          {/* Left Column */}
+          <div className="lg:col-span-6 flex flex-col justify-center pt-2">
+            <div className="inline-flex items-center gap-2 mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#0047FF]" aria-hidden="true" />
+              <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF]">
+                Cyber Risk Intelligence · Africa
               </span>
             </div>
 
-            {/* Headline */}
             <h1
               id="hero-title"
-              className="text-[42px] sm:text-[52px] lg:text-[58px] font-serif font-normal text-[#141413] tracking-[-0.025em] leading-[1.08] mb-6 text-balance"
+              className="text-[40px] sm:text-[52px] lg:text-[60px] font-bold text-[#0A0A0A] tracking-[-0.03em] leading-[1.05] mb-6 text-balance"
             >
-              The underwriting engine for cyber risk.
+              Underwriting infrastructure for cyber risk in Africa.
             </h1>
 
-            {/* Supporting Sentence */}
-            <p className="text-[17px] sm:text-[18px] text-[#52524E] leading-[1.7] mb-8 max-w-[520px]">
-              Barbon continuously measures cyber and AI risk — providing insurers, reinsurers, and brokers with the independent intelligence needed to underwrite modern technology with confidence.
+            <p className="text-[17px] sm:text-[18.5px] text-[#404040] leading-[1.65] mb-8 max-w-[540px]">
+              Barbon Insurance Technologies builds cyber risk intelligence, AI risk assurance, and professional underwriting infrastructure — enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite modern technology with measurable confidence.
             </p>
 
-            {/* CTAs */}
+            {/* Primary Actions */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
               <Link
                 href="/demo"
                 id="hero-cta-primary"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[14px] font-medium text-[#FBFBF9] bg-[#0F2537] hover:bg-[#1A3852] rounded-[2px] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors"
               >
                 <span>Request a Briefing</span>
-                <ArrowRight size={14} aria-hidden="true" />
+                <ArrowRight size={15} aria-hidden="true" />
               </Link>
               <Link
-                href="/security"
+                href="/platform"
                 id="hero-cta-secondary"
-                className="inline-flex items-center justify-center gap-1.5 px-4 py-3.5 text-[14px] font-medium text-[#141413] hover:text-[#0F2537] transition-colors group"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-3.5 text-[15px] font-semibold text-[#0A0A0A] hover:text-[#0047FF] transition-colors group"
               >
-                <span>Explore our approach</span>
-                <span className="group-hover:translate-x-0.5 transition-transform">→</span>
+                <span>Explore Cyber Risk Intelligence</span>
+                <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
               </Link>
             </div>
 
-            {/* Quiet Trust Baseline */}
-            <div className="pt-6 border-t border-[#E5E3DC]">
-              <p className="text-[11.5px] font-mono text-[#767670] tracking-wide uppercase leading-relaxed">
-                ISO 27001 · Independent & Vendor-Neutral · Continuous Telemetry · Insurer-Trusted
+            {/* Factual Posture Baseline */}
+            <div className="pt-6 border-t border-[#E5E7EB]">
+              <p className="text-[12px] font-mono text-[#6B7280] tracking-wide uppercase leading-relaxed">
+                Independent &amp; Vendor-Neutral · Continuous Read-Only Telemetry · Africa &amp; Global
               </p>
             </div>
           </div>
 
-          {/* Right Column: Refined Underwriting Workbench Artifact */}
-          <div className="lg:col-span-6 lg:pt-2">
+          {/* Right Column */}
+          <div className="lg:col-span-6">
             <UnderwritingWorkbench />
           </div>
         </div>
@@ -66,4 +64,3 @@ export default function HeroEditorial() {
     </section>
   );
 }
-

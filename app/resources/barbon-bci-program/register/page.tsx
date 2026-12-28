@@ -34,20 +34,20 @@ export default function BCIRegisterPage() {
           <div className="container-site">
             <Link
               href="/resources/barbon-bci-program"
-              className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-[#0165FC] mb-6 hover:underline"
+              className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-[#0047FF] mb-6 hover:underline"
             >
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M8.5 3L5 7l3.5 4" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>
               Back to BCI Program
             </Link>
-            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0165FC] mb-4">
+            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0047FF] mb-4">
               Barbon BCI Program
             </p>
-            <h1 className="text-[36px] md:text-[48px] font-bold tracking-[-0.02em] leading-[1.08] text-[#0a0a0b] mb-4 max-w-2xl">
+            <h1 className="text-[36px] md:text-[48px] font-bold tracking-[-0.02em] leading-[1.08] text-[#0A0A0A] mb-4 max-w-2xl">
               Register your interest
             </h1>
-            <p className="text-[18px] text-[#4b5563] max-w-xl leading-[1.7]">
+            <p className="text-[18px] text-[#404040] max-w-xl leading-[1.7]">
               For insurance brokers who want to build cyber insurance into their client offering and identify new opportunities within their existing commercial portfolios.
             </p>
           </div>
@@ -60,12 +60,12 @@ export default function BCIRegisterPage() {
 
               {/* Left: Program summary */}
               <div>
-                <h2 className="text-[20px] font-bold tracking-[-0.015em] text-[#0a0a0b] mb-4">
+                <h2 className="text-[20px] font-bold tracking-[-0.015em] text-[#0A0A0A] mb-4">
                   What is the Barbon BCI Program?
                 </h2>
-                <div className="space-y-3 text-[15px] text-[#4b5563] leading-[1.8] mb-8">
+                <div className="space-y-3 text-[15px] text-[#404040] leading-[1.8] mb-8">
                   <p>
-                    The <strong className="text-[#0a0a0b]">Barbon BCI Program (Barbon Cyber Insurance Program)</strong> gives insurance brokers a structured way to identify clients with meaningful technology exposure, understand their risk, and create a pathway toward cyber insurance.
+                    The <strong className="text-[#0A0A0A]">Barbon BCI Program (Barbon Cyber Insurance Program)</strong> gives insurance brokers a structured way to identify clients with meaningful technology exposure, understand their risk, and create a pathway toward cyber insurance.
                   </p>
                   <p>
                     The broker remains at the centre of the client relationship. Barbon provides the technology risk intelligence that supports it.
@@ -79,26 +79,26 @@ export default function BCIRegisterPage() {
                 <div className="space-y-0 border border-[#e5e7eb] rounded-[8px] overflow-hidden mb-8">
                   {journey.map((item, i) => (
                     <div key={item.step} className={`flex gap-4 p-4 ${i < journey.length - 1 ? 'border-b border-[#e5e7eb]' : ''}`}>
-                      <span className="text-[12px] font-semibold text-[#0165FC] w-[72px] flex-shrink-0 pt-0.5">
+                      <span className="text-[12px] font-semibold text-[#0047FF] w-[72px] flex-shrink-0 pt-0.5">
                         {item.step}
                       </span>
-                      <p className="text-[14px] text-[#4b5563] leading-[1.6]">{item.body}</p>
+                      <p className="text-[14px] text-[#404040] leading-[1.6]">{item.body}</p>
                     </div>
                   ))}
                 </div>
 
                 {/* Value division */}
-                <div className="bg-[#f0f5ff] border border-[#dce8ff] rounded-[8px] p-6 space-y-3">
+                <div className="bg-white border border-[#dce8ff] rounded-[8px] p-6 space-y-3">
                   {[
                     { label: 'The broker', value: 'brings the relationship and insurance expertise.' },
                     { label: 'Barbon', value: 'brings technology risk intelligence.' },
                     { label: 'The insurer', value: 'provides capacity and underwriting expertise.' },
                   ].map((item) => (
                     <div key={item.label} className="flex gap-3 pb-3 border-b border-[#dce8ff] last:border-0 last:pb-0">
-                      <span className="text-[12px] font-semibold text-[#0165FC] w-24 flex-shrink-0 pt-0.5">
+                      <span className="text-[12px] font-semibold text-[#0047FF] w-24 flex-shrink-0 pt-0.5">
                         {item.label}
                       </span>
-                      <p className="text-[13px] text-[#4b5563] leading-[1.6]">{item.value}</p>
+                      <p className="text-[13px] text-[#404040] leading-[1.6]">{item.value}</p>
                     </div>
                   ))}
                 </div>

@@ -1,109 +1,122 @@
 import React from 'react';
 
-const portfolioAccounts = [
-  { id: 'ORG-0291', name: 'Acacia Holdings Ltd', sector: 'Financial Services', score: 82, rating: 'A (Low Risk)', trend: 'Improving (+4)', action: 'Standard Renewal' },
-  { id: 'ORG-0287', name: 'Meridian Corp', sector: 'Technology & Cloud', score: 54, rating: 'C (Elevated)', trend: 'Declining (-8)', action: 'Endorsement Review' },
-  { id: 'ORG-0281', name: 'Rho Transport Group', sector: 'Logistics & Marine', score: 71, rating: 'B (Moderate)', trend: 'Stable', action: 'Standard Terms' },
-  { id: 'ORG-0276', name: 'Port Logistics Ltd', sector: 'Infrastructure', score: 48, rating: 'D (Critical)', trend: 'Declining (-12)', action: 'Remediation Required' },
-  { id: 'ORG-0264', name: 'Greenfield Holdings', sector: 'Enterprise SaaS', score: 89, rating: 'A (Low Risk)', trend: 'Improving (+2)', action: 'Preferred Pricing' },
+const assessmentThemes = [
+  {
+    code: '01',
+    theme: 'Assess',
+    scope: 'Attack surface, cloud configurations & identity baseline',
+    signals: 'Perimeter · DNS · IAM · Cloud',
+  },
+  {
+    code: '02',
+    theme: 'Monitor',
+    scope: 'Continuous 24/7 posture delta & threat intelligence correlation',
+    signals: 'CVE / EPSS · Dark Web · BEC',
+  },
+  {
+    code: '03',
+    theme: 'Validate',
+    scope: 'Independent control efficacy & backup ransomware resilience',
+    signals: 'EDR · Immutable Backups · Vendor SLA',
+  },
+  {
+    code: '04',
+    theme: 'Report',
+    scope: 'Explainable 0–100 Cyber Risk Score & underwriting dossier',
+    signals: 'Scoring · Terms · Early Alerts',
+  },
+];
+
+const scoreBands = [
+  { band: 'Band A', range: '80 – 100', label: 'Low Risk', note: 'Verified controls & resilient posture' },
+  { band: 'Band B', range: '65 – 79', label: 'Moderate', note: 'Standard underwriting parameters' },
+  { band: 'Band C', range: '45 – 64', label: 'Elevated', note: 'Subjectivities & targeted remediation' },
+  { band: 'Band D', range: '0 – 44', label: 'Critical', note: 'Material exposures requiring action' },
 ];
 
 export default function UnderwritingWorkbench() {
   return (
-    <div className="w-full bg-[#FFFFFF] border border-[#D5D2C7] text-[#141413] text-[13px] select-none">
-      {/* Workbench Header */}
-      <div className="border-b border-[#E5E3DC] bg-[#F4F3EE] px-5 py-3 flex items-center justify-between text-[11px] font-mono text-[#52524E]">
-        <div className="flex items-center gap-2">
-          <span className="w-2 h-2 rounded-[1px] bg-[#0F2537]" />
-          <span className="text-[#141413] font-medium tracking-tight">BARBON RISK ENGINE</span>
-          <span className="text-[#9E9D96]">/</span>
-          <span>UNDERWRITING TELEMETRY</span>
+    <div
+      className="w-full bg-white border border-[#E5E7EB] rounded-[8px] overflow-hidden text-[#0A0A0A]"
+      aria-label="Barbon Risk Engine architecture overview"
+    >
+      {/* Top Bar */}
+      <div className="border-b border-[#E5E7EB] px-5 py-3.5 flex items-center justify-between text-[12px] font-mono">
+        <div className="flex items-center gap-2.5">
+          <span className="w-2 h-2 rounded-full bg-[#0047FF]" aria-hidden="true" />
+          <span className="font-semibold text-[#0A0A0A] tracking-tight">BARBON RISK ENGINE</span>
         </div>
-        <div className="hidden sm:flex items-center gap-4 text-[#767670]">
-          <span>PORTFOLIO: 147 ENTITIES</span>
-          <span>VALIDATION: CONTINUOUS</span>
+        <span className="text-[#0047FF] font-medium">READ-ONLY TELEMETRY</span>
+      </div>
+
+      {/* Four Core Capabilities */}
+      <div className="p-5 sm:p-6 border-b border-[#E5E7EB]">
+        <div className="flex items-center justify-between mb-4">
+          <span className="text-[11px] font-mono uppercase tracking-wider text-[#6B7280]">
+            Underwriting Telemetry Architecture
+          </span>
+          <span className="text-[11px] font-mono text-[#0047FF] bg-[#F0F5FF] border border-[#C7D7FF] px-2 py-0.5 rounded-[4px]">
+            15 SIGNAL CATEGORIES
+          </span>
+        </div>
+
+        <div className="divide-y divide-[#E5E7EB] border border-[#E5E7EB] rounded-[6px]">
+          {assessmentThemes.map((item) => (
+            <div key={item.code} className="p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-white">
+              <div className="flex items-start gap-3">
+                <span className="font-mono text-[11px] text-[#0047FF] font-semibold mt-0.5">
+                  {item.code}
+                </span>
+                <div>
+                  <div className="text-[14px] font-semibold text-[#0A0A0A] leading-snug">
+                    {item.theme}
+                  </div>
+                  <div className="text-[12.5px] text-[#404040] leading-snug mt-0.5">
+                    {item.scope}
+                  </div>
+                </div>
+              </div>
+              <div className="text-[11px] font-mono text-[#6B7280] sm:text-right shrink-0 pl-7 sm:pl-0">
+                {item.signals}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 
-      {/* Metrics Row */}
-      <div className="grid grid-cols-2 md:grid-cols-4 border-b border-[#E5E3DC] divide-x divide-[#E5E3DC]">
-        <div className="p-4 bg-[#FFFFFF]">
-          <div className="text-[11px] font-mono text-[#767670] uppercase tracking-wider mb-1">Portfolio Risk Index</div>
-          <div className="text-[22px] font-serif font-bold text-[#0F2537] leading-none mb-1">74 <span className="text-[13px] font-sans font-normal text-[#767670]">/ 100</span></div>
-          <div className="text-[11px] text-[#52524E]">+5.1 pts vs baseline</div>
+      {/* 0–100 Cyber Risk Score Framework */}
+      <div className="p-5 sm:p-6 bg-white">
+        <div className="flex items-center justify-between mb-4">
+          <span className="text-[11px] font-mono uppercase tracking-wider text-[#6B7280]">
+            Proprietary Cyber Risk Score (0–100)
+          </span>
+          <span className="text-[11px] font-mono text-[#6B7280]">
+            BESS + NIST CPE
+          </span>
         </div>
-        <div className="p-4 bg-[#FFFFFF]">
-          <div className="text-[11px] font-mono text-[#767670] uppercase tracking-wider mb-1">Active Accounts</div>
-          <div className="text-[22px] font-serif font-bold text-[#0F2537] leading-none mb-1">147</div>
-          <div className="text-[11px] text-[#52524E]">Continuous telemetry</div>
-        </div>
-        <div className="p-4 bg-[#FFFFFF]">
-          <div className="text-[11px] font-mono text-[#767670] uppercase tracking-wider mb-1">Posture Trajectory</div>
-          <div className="text-[22px] font-serif font-bold text-[#0F2537] leading-none mb-1">70.3%</div>
-          <div className="text-[11px] text-[#52524E]">Improving or stable</div>
-        </div>
-        <div className="p-4 bg-[#FFFFFF]">
-          <div className="text-[11px] font-mono text-[#767670] uppercase tracking-wider mb-1">Active Threat Signals</div>
-          <div className="text-[22px] font-serif font-bold text-[#0F2537] leading-none mb-1">1,794</div>
-          <div className="text-[11px] text-[#52524E]">-15.1% correlated risk</div>
+
+        <div className="grid grid-cols-2 gap-2.5">
+          {scoreBands.map((b) => (
+            <div
+              key={b.band}
+              className="p-3 border border-[#E5E7EB] rounded-[6px] bg-white"
+            >
+              <div className="flex items-center justify-between mb-1">
+                <span className="text-[12px] font-semibold text-[#0A0A0A]">{b.band} · {b.label}</span>
+                <span className="text-[11px] font-mono font-semibold text-[#0047FF]">{b.range}</span>
+              </div>
+              <p className="text-[11.5px] text-[#6B7280] leading-snug">{b.note}</p>
+            </div>
+          ))}
         </div>
       </div>
 
-      {/* Table Section */}
-      <div className="p-5">
-        <div className="flex items-center justify-between pb-3 mb-2 border-b border-[#E5E3DC]">
-          <div>
-            <div className="font-serif font-semibold text-[15px] text-[#141413]">Underwriting Risk Register</div>
-            <div className="text-[11px] text-[#767670]">Live telemetry feed mapped to insurer policy terms</div>
-          </div>
-          <div className="text-[11px] font-mono text-[#767670] border border-[#E5E3DC] px-2.5 py-1 bg-[#F4F3EE]">
-            INDEPENDENT VALIDATION
-          </div>
-        </div>
-
-        <div className="overflow-x-auto">
-          <table className="w-full text-left border-collapse" aria-label="Organization Underwriting Register">
-            <thead>
-              <tr className="border-b border-[#E5E3DC] text-[11px] font-mono uppercase text-[#767670]">
-                <th scope="col" className="py-2.5 pr-4 font-normal">Account</th>
-                <th scope="col" className="py-2.5 pr-4 font-normal hidden sm:table-cell">Sector</th>
-                <th scope="col" className="py-2.5 pr-4 font-normal">Score</th>
-                <th scope="col" className="py-2.5 pr-4 font-normal">Rating</th>
-                <th scope="col" className="py-2.5 pr-4 font-normal hidden md:table-cell">Trajectory</th>
-                <th scope="col" className="py-2.5 font-normal text-right">Underwriting Action</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[#F4F3EE] text-[12.5px]">
-              {portfolioAccounts.map((row) => (
-                <tr key={row.id} className="hover:bg-[#F9F8F6] transition-colors">
-                  <td className="py-3 pr-4">
-                    <div className="font-medium text-[#141413]">{row.name}</div>
-                    <div className="text-[11px] font-mono text-[#767670]">{row.id}</div>
-                  </td>
-                  <td className="py-3 pr-4 text-[#52524E] hidden sm:table-cell">{row.sector}</td>
-                  <td className="py-3 pr-4 font-mono font-medium text-[#0F2537]">{row.score}</td>
-                  <td className="py-3 pr-4">
-                    <span className="text-[11px] font-mono px-2 py-0.5 border border-[#E5E3DC] bg-[#F4F3EE] text-[#141413]">
-                      {row.rating}
-                    </span>
-                  </td>
-                  <td className="py-3 pr-4 text-[#52524E] hidden md:table-cell">{row.trend}</td>
-                  <td className="py-3 text-right font-mono text-[11px] text-[#52524E]">
-                    {row.action}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      {/* Footer bar */}
-      <div className="border-t border-[#E5E3DC] bg-[#F4F3EE] px-5 py-2.5 flex items-center justify-between text-[11px] text-[#767670] font-mono">
-        <span>DATA PIPELINE: LIVE INGESTION</span>
-        <span>TELEMETRY MODEL: BARBON BESS v2.4</span>
+      {/* Footer Strip */}
+      <div className="border-t border-[#E5E7EB] px-5 py-3 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-[#6B7280]">
+        <span>NO SECURITY PRODUCTS SOLD</span>
+        <span>NO POLICIES WRITTEN</span>
+        <span className="text-[#0A0A0A] font-medium">VENDOR-NEUTRAL</span>
       </div>
     </div>
   );
 }
-

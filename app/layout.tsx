@@ -1,24 +1,19 @@
-import type { Metadata } from "next";
-import { Newsreader, Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
+const instrumentSans = Instrument_Sans({
+  variable: "--font-instrument-sans",
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
-  display: "swap",
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
@@ -26,16 +21,22 @@ const GTM_ID = "GTM-KRNMLW6C";
 const GA4_ID = "G-273Q8CJ278";
 const baseUrl = "https://barbon.tech";
 
+export const viewport: Viewport = {
+  colorScheme: "light",
+  themeColor: "#FFFFFF",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Barbon - Technology Risk Intelligence for Insurance",
-    template: "%s | Barbon",
+    default: "Barbon Insurance Technologies — Cyber Risk Intelligence & Underwriting Infrastructure for Africa",
+    template: "%s | Barbon Insurance Technologies",
   },
   description:
-    "Barbon is a Technology Risk Intelligence company. We enable insurers to confidently underwrite cyber and AI risks through continuous technical assessment, real-time risk intelligence, and independent validation.",
+    "Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa. Enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite cyber and AI risk with confidence.",
   keywords: [
-    "technology risk intelligence",
+    "cyber risk intelligence",
+    "underwriting infrastructure Africa",
     "cyber insurance",
     "AI risk assurance",
     "cyber risk monitoring",
@@ -46,18 +47,12 @@ export const metadata: Metadata = {
     "AI governance",
     "vendor assurance",
     "Barbon",
-    "insurer",
-    "cyber underwriting",
-    "active risk underwriting",
-    "cyber telemetry",
-    "cyber risk assessment",
-    "insurance technology",
-    "risk intelligence platform",
-    "Barbon Intelligent Technologies",
+    "Barbon CIA",
+    "Barbon Insurance Technologies",
   ],
-  authors: [{ name: "Barbon Intelligent Technologies" }],
-  creator: "Barbon Intelligent Technologies",
-  publisher: "Barbon Intelligent Technologies",
+  authors: [{ name: "Barbon Insurance Technologies" }],
+  creator: "Barbon Insurance Technologies",
+  publisher: "Barbon Insurance Technologies",
   category: "Cyber Insurance Technology",
   alternates: {
     canonical: baseUrl,
@@ -77,30 +72,33 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: baseUrl,
-    siteName: "Barbon",
-    title: "Barbon - Technology Risk Intelligence for Insurance",
+    siteName: "Barbon Insurance Technologies",
+    title: "Barbon Insurance Technologies — Cyber Risk Intelligence for Africa",
     description:
-      "Barbon continuously measures cyber and AI risk - providing insurers with the real-time intelligence needed to underwrite modern technology with confidence.",
+      "Cyber risk intelligence and underwriting infrastructure for insurers, reinsurers, brokers, and industry stakeholders across Africa.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Barbon - Technology Risk Intelligence",
+        alt: "Barbon Insurance Technologies — Cyber Risk Intelligence",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Barbon - Technology Risk Intelligence for Insurance",
+    title: "Barbon Insurance Technologies — Cyber Risk Intelligence for Africa",
     description:
-      "Barbon continuously measures cyber and AI risk - providing insurers with the real-time intelligence needed to underwrite modern technology with confidence.",
+      "Cyber risk intelligence and underwriting infrastructure for insurers, reinsurers, brokers, and industry stakeholders across Africa.",
     images: ["/og-image.png"],
   },
   icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
+    icon: "https://barbon.tech/logo.png",
+    shortcut: "https://barbon.tech/logo.png",
+    apple: "https://barbon.tech/logo.png",
+  },
+  other: {
+    "color-scheme": "light only",
   },
 };
 
@@ -112,10 +110,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${newsreader.variable} ${geistSans.variable} ${geistMono.variable}`}
+      className={`${instrumentSans.variable} ${jetbrainsMono.variable}`}
+      style={{ colorScheme: "light" }}
       suppressHydrationWarning
     >
       <head>
+        <meta name="color-scheme" content="light only" />
         {/* Organization schema */}
         <script
           type="application/ld+json"
@@ -123,23 +123,23 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Barbon Intelligent Technologies",
+              name: "Barbon Insurance Technologies",
               alternateName: "Barbon",
               url: baseUrl,
-              logo: `${baseUrl}/logo.png`,
+              logo: "https://barbon.tech/logo.png",
               sameAs: [
-                "https://linkedin.com/company/barbon",
+                "https://linkedin.com/company/barbon-insurance-technologies",
               ],
               description:
-                "Barbon is a Technology Risk Intelligence company enabling insurers to confidently underwrite cyber and AI risks through continuous technical assessment and real-time risk intelligence.",
+                "Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa, enabling insurers, reinsurers, brokers, and insurance stakeholders to underwrite cyber and AI risks with confidence.",
               contactPoint: {
                 "@type": "ContactPoint",
-                email: "hello@barbon.tech",
-                telephone: "+25470696363",
+                email: "victor@barbon.tech",
+                telephone: "+254706906363",
                 contactType: "customer service",
                 availableLanguage: "English",
               },
-              areaServed: "Worldwide",
+              areaServed: "Africa",
               knowsAbout: [
                 "Cyber Insurance",
                 "AI Risk Assessment",
@@ -157,16 +157,15 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "Barbon",
+              name: "Barbon Insurance Technologies",
               url: baseUrl,
               description:
-                "Technology Risk Intelligence for the Insurance Industry.",
+                "Cyber risk intelligence and underwriting infrastructure for Africa.",
             }),
           }}
         />
       </head>
-      <body className="min-h-screen flex flex-col antialiased bg-[#FBFBF9] text-[#141413] selection:bg-[#0F2537] selection:text-[#FBFBF9]">
-        {/* GTM noscript fallback — must be immediately after <body> open */}
+      <body className="min-h-screen flex flex-col antialiased bg-white text-[#0A0A0A] selection:bg-[#0047FF] selection:text-white">
         <noscript>
           <iframe
             src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
@@ -177,17 +176,15 @@ export default function RootLayout({
           />
         </noscript>
 
-        {/* Skip to main content — accessibility */}
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#0F2537] focus:text-[#FBFBF9] focus:text-[14px] focus:font-medium focus:outline-none"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#0047FF] focus:text-white focus:text-[14px] focus:font-semibold focus:rounded-[6px] focus:outline-none"
         >
           Skip to main content
         </a>
 
         {children}
 
-        {/* Google Tag Manager — afterInteractive is the documented strategy for tag managers */}
         <Script
           id="gtm-loader"
           strategy="afterInteractive"
@@ -200,7 +197,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           }}
         />
 
-        {/* Google Analytics 4 — GA4 measurement ID: G-273Q8CJ278 */}
         <Script
           id="ga4-loader"
           strategy="afterInteractive"

@@ -1,219 +1,152 @@
 'use client';
 
-import { useState } from 'react';
-
-const audiences = [
-  {
-    id: 'insurers',
-    label: 'Insurers & Underwriters',
-    headline: 'Underwrite cyber risk with measurable confidence.',
-    body: 'Barbon provides insurers with continuous technical intelligence across their cyber book — enabling better risk selection, more accurate pricing, and earlier identification of deteriorating accounts before claims occur. Replace the annual questionnaire with a live telemetry feed.',
-    capabilities: [
-      'Proprietary Cyber Risk Scoring (0–100)',
-      'Portfolio Risk Intelligence',
-      'Underwriting Intelligence Reports',
-      'Posture Trend & Trajectory Analysis',
-      'Renewal Telemetry',
-      'Loss Prevention Early Alerts',
-    ],
-  },
-  {
-    id: 'reinsurers',
-    label: 'Reinsurers',
-    headline: 'Manage accumulation risk across the cyber book.',
-    body: 'Reinsurers require aggregate visibility into correlated cyber exposure. Barbon provides portfolio-level telemetry that reveals concentration risk, systemic technology dependencies, and sector-wide vulnerability clusters — before they become catastrophe losses.',
-    capabilities: [
-      'Portfolio Accumulation Mapping',
-      'Sector-Wide Exposure Concentration',
-      'Correlated Technology Dependency Analysis',
-      'Catastrophe Scenario Modelling Support',
-      'Treaty Underwriting Intelligence',
-      'Cedant Portfolio Benchmarking',
-    ],
-  },
-  {
-    id: 'brokers',
-    label: 'Brokers & MGAs',
-    headline: 'Differentiate your cyber proposition.',
-    body: 'Barbon enables brokers and MGAs to offer clients what insurers increasingly require: independent, continuous evidence of cyber posture. Strengthen submissions, improve placement outcomes, and reduce claims frequency across your book — while building deeper, evidence-led client relationships.',
-    capabilities: [
-      'Client Posture Reports',
-      'Submission Enhancement Intelligence',
-      'Continuous Client Monitoring',
-      'Renewal Preparation Dossiers',
-      'Insurer-Grade Risk Documentation',
-      'Client Cyber Benchmarking',
-    ],
-  },
-  {
-    id: 'enterprise',
-    label: 'Enterprise Organizations',
-    headline: 'Demonstrate your cyber posture to insurers.',
-    body: 'Barbon provides independently validated evidence of your security programme — moving beyond self-attestation to give insurers the technical confidence needed to extend coverage on favourable terms. Our continuous monitoring also surfaces risks that internal teams miss.',
-    capabilities: [
-      'Independent Posture Validation',
-      'Sector Benchmarking',
-      'Vendor Assurance Reviews',
-      'Executive Risk Reporting',
-      'Insurance Readiness Assessment',
-      'Continuous Improvement Telemetry',
-    ],
-  },
-  {
-    id: 'financial',
-    label: 'Financial Institutions',
-    headline: 'Proactive cyber-financial fraud monitoring.',
-    body: 'Through authorized read-only integrations, Barbon identifies indicators of cyber-enabled financial fraud — business email compromise, invoice manipulation, payroll fraud, and account takeover — before transactions complete. The platform never initiates or modifies financial data.',
-    capabilities: [
-      'BEC Detection Signals',
-      'Invoice Fraud Indicators',
-      'Beneficiary Anomaly Monitoring',
-      'Payroll Manipulation Alerts',
-      'Impossible Travel Detection',
-      'Executive Impersonation Signals',
-    ],
-  },
-  {
-    id: 'ai-developers',
-    label: 'AI System Developers',
-    headline: 'Make your AI system insurable.',
-    body: 'Before an AI system can be insured, it must be independently assessed. Barbon provides the technical assurance framework that enables insurers to understand, quantify, and underwrite autonomous AI systems — giving your deployment commercial viability and stakeholder confidence.',
-    capabilities: [
-      'Pre-deployment AI Assessment',
-      'Adversarial Stress Testing',
-      'Governance & Accountability Review',
-      'Continuous AI Monitoring',
-      'Compliance Validation',
-      'Insurer-Grade Assurance Certificate',
-    ],
-  },
-  {
-    id: 'government',
-    label: 'Government & Regulators',
-    headline: 'Technology risk intelligence for policy and oversight.',
-    body: 'Barbon\'s independent assessment framework provides regulators and government bodies with objective technical intelligence on cyber and AI risk — informing regulatory design, national cyber oversight programmes, and technology risk standards across public and private sectors.',
-    capabilities: [
-      'Independent Risk Assessment',
-      'Sector Risk Intelligence',
-      'AI Governance Frameworks',
-      'Standards Alignment Review',
-      'Regulatory Reporting Support',
-      'Policy Scenario Intelligence',
-    ],
-  },
-  {
-    id: 'cloud',
-    label: 'Cloud Providers',
-    headline: 'Validate cloud security at the workload level.',
-    body: 'Barbon provides independent assessment of cloud security posture — going beyond native cloud tooling to validate configurations, access controls, and workload security across multi-cloud environments for insurance, compliance, and enterprise assurance purposes.',
-    capabilities: [
-      'Multi-Cloud Posture Assessment',
-      'IAM & Permission Boundary Review',
-      'Workload Security Validation',
-      'Configuration Drift Monitoring',
-      'Compliance Framework Mapping',
-      'Third-Party Assurance Reports',
-    ],
-  },
-];
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
+import { MARKET_SEGMENTS, ADDITIONAL_STAKEHOLDERS } from '@/lib/marketSolutions';
 
 export default function WhoWeServeDetailed() {
-  const [active, setActive] = useState('insurers');
-  const current = audiences.find((a) => a.id === active)!;
-
   return (
-    <section className="py-16 md:py-24 bg-[#FBFBF9]" aria-labelledby="solutions-heading">
+    <section className="section-spacing bg-white" aria-labelledby="solutions-heading">
       <div className="container-site">
-        <div className="max-w-2xl mb-16">
-          <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
-            Ecosystem Intelligence
-          </span>
-          <h2
-            id="solutions-heading"
-            className="text-[32px] sm:text-[42px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.12] mb-4"
-          >
-            One intelligence engine. Every stakeholder.
-          </h2>
-          <p className="text-[16px] text-[#52524E] leading-[1.7]">
-            From reinsurance treaty underwriters to African brokerage networks — Barbon configures to the specific intelligence needs of every party in the technology insurance value chain.
-          </p>
+        {/* Quick Navigation */}
+        <div className="mb-14 pb-8 border-b border-[#E5E7EB]">
+          <div className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] mb-4">
+            Market Segments
+          </div>
+          <div className="flex flex-wrap gap-2.5">
+            {MARKET_SEGMENTS.map((seg) => (
+              <a
+                key={seg.id}
+                href={`#${seg.id}`}
+                className="text-[13px] font-medium text-[#0A0A0A] hover:text-[#0047FF] border border-[#E5E7EB] hover:border-[#0047FF] rounded-[6px] px-3.5 py-2 bg-white transition-colors"
+              >
+                {seg.title}
+              </a>
+            ))}
+          </div>
         </div>
 
-        {/* Tab Layout */}
-        <div className="border border-[#D5D2C7] bg-[#FFFFFF]">
-          <div className="grid lg:grid-cols-[260px,1fr]">
-            {/* Tab Sidebar */}
-            <div className="border-b lg:border-b-0 lg:border-r border-[#E5E3DC] bg-[#F4F3EE]">
-              <nav
-                role="tablist"
-                aria-label="Audience segments"
-                className="flex flex-row lg:flex-col overflow-x-auto lg:overflow-x-visible"
-              >
-                {audiences.map((aud) => (
-                  <button
-                    key={aud.id}
-                    role="tab"
-                    id={`tab-${aud.id}`}
-                    aria-selected={active === aud.id}
-                    aria-controls={`panel-${aud.id}`}
-                    onClick={() => setActive(aud.id)}
-                    className={`flex-shrink-0 text-left px-4 py-3.5 text-[13px] transition-colors border-b border-[#E5E3DC] lg:border-b-0 lg:border-l-2 cursor-pointer ${
-                      active === aud.id
-                        ? 'text-[#141413] font-semibold bg-[#FFFFFF] border-[#0F2537]'
-                        : 'text-[#52524E] hover:text-[#141413] hover:bg-[#EDEBE3] border-transparent'
-                    }`}
-                  >
-                    {aud.label}
-                  </button>
-                ))}
-              </nav>
-            </div>
-
-            {/* Tab Panel */}
-            <div
-              role="tabpanel"
-              id={`panel-${current.id}`}
-              aria-labelledby={`tab-${current.id}`}
-              className="p-7 md:p-10"
+        {/* 10 Core Market Segments */}
+        <div className="mb-20">
+          <div className="max-w-2xl mb-12">
+            <h2
+              id="solutions-heading"
+              className="text-[28px] sm:text-[36px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.12] mb-3"
             >
-              <h3 className="text-[24px] sm:text-[28px] font-serif font-normal text-[#141413] tracking-[-0.02em] mb-4 leading-tight">
-                {current.headline}
-              </h3>
-              <p className="text-[15px] text-[#52524E] leading-[1.7] mb-8 max-w-xl">
-                {current.body}
-              </p>
-              <div>
-                <div className="text-[11px] font-mono uppercase tracking-widest text-[#767670] mb-3">
-                  Capabilities delivered
+              One intelligence engine. Ten market perspectives.
+            </h2>
+            <p className="text-[16px] text-[#404040] leading-[1.65]">
+              Barbon configures to the specific underwriting, placement, accumulation, oversight, or diligence requirements of each market participant.
+            </p>
+          </div>
+
+          <div className="divide-y divide-[#E5E7EB] border-t border-b border-[#E5E7EB]">
+            {MARKET_SEGMENTS.map((seg) => (
+              <article
+                key={seg.id}
+                id={seg.id}
+                className="py-10 md:py-12 scroll-mt-24 grid lg:grid-cols-12 gap-8 items-start"
+                aria-labelledby={`heading-${seg.id}`}
+              >
+                <div className="lg:col-span-4">
+                  <div className="font-mono text-[12px] font-semibold text-[#0047FF] mb-2">
+                    {seg.num}
+                  </div>
+                  <h3
+                    id={`heading-${seg.id}`}
+                    className="text-[24px] font-bold text-[#0A0A0A] tracking-[-0.015em] mb-3"
+                  >
+                    {seg.title}
+                  </h3>
+                  <Link
+                    href="/demo"
+                    className="inline-flex items-center gap-2 px-4 py-2 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors mt-2"
+                  >
+                    <span>Request a Briefing</span>
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </Link>
                 </div>
-                <div className="flex flex-wrap gap-2">
-                  {current.capabilities.map((cap) => (
+
+                <div className="lg:col-span-8">
+                  <p className="text-[18px] font-semibold text-[#0A0A0A] leading-[1.4] mb-3">
+                    {seg.headline}
+                  </p>
+                  <p className="text-[15.5px] text-[#404040] leading-[1.7] mb-6">
+                    {seg.body}
+                  </p>
+                  <div className="text-[11px] font-mono font-semibold uppercase tracking-widest text-[#6B7280] mb-3">
+                    Capabilities Delivered
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {seg.capabilities.map((cap) => (
+                      <span
+                        key={cap}
+                        className="text-[12.5px] font-mono text-[#0A0A0A] border border-[#E5E7EB] bg-white px-3 py-1.5 rounded-[4px]"
+                      >
+                        {cap}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {/* Additional Technology & Enterprise Stakeholders */}
+        <div>
+          <div className="max-w-2xl mb-10">
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-2">
+              Enterprise &amp; Technology Ecosystem
+            </span>
+            <h2 className="text-[26px] sm:text-[32px] font-bold text-[#0A0A0A] tracking-[-0.02em] leading-[1.15]">
+              Supporting organizations across the digital risk lifecycle.
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {ADDITIONAL_STAKEHOLDERS.map((stakeholder) => (
+              <article
+                key={stakeholder.id}
+                id={stakeholder.id}
+                className="border border-[#E5E7EB] rounded-[8px] p-7 bg-white scroll-mt-24 flex flex-col justify-between"
+              >
+                <div>
+                  <h3 className="text-[20px] font-bold text-[#0A0A0A] mb-2">
+                    {stakeholder.title}
+                  </h3>
+                  <p className="text-[15px] font-semibold text-[#0047FF] mb-3">
+                    {stakeholder.headline}
+                  </p>
+                  <p className="text-[14.5px] text-[#404040] leading-[1.65] mb-5">
+                    {stakeholder.body}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-1.5 pt-4 border-t border-[#E5E7EB]">
+                  {stakeholder.capabilities.map((cap) => (
                     <span
                       key={cap}
-                      className="text-[12.5px] font-mono text-[#52524E] border border-[#D5D2C7] bg-[#F4F3EE] px-3 py-1.5"
+                      className="text-[11.5px] font-mono text-[#404040] border border-[#E5E7EB] px-2.5 py-1 rounded-[4px]"
                     >
                       {cap}
                     </span>
                   ))}
                 </div>
-              </div>
-            </div>
+              </article>
+            ))}
           </div>
         </div>
 
-        {/* Africa Mission Note */}
-        <div className="mt-10 pt-8 border-t border-[#E5E3DC]">
-          <div className="max-w-2xl">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
-              Mission
-            </span>
-            <p className="text-[16px] text-[#141413] leading-[1.7]">
-              Barbon partners with insurers, reinsurers, brokers, and MGAs with an explicit mission to <strong className="font-semibold">pioneer cyber insurance in Africa</strong> — building the independent technical underwriting infrastructure that makes meaningful cyber coverage possible in emerging markets.
-            </p>
-          </div>
+        {/* Africa Mission */}
+        <div className="mt-16 border border-[#E5E7EB] rounded-[8px] p-8 sm:p-10 bg-white">
+          <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
+            Mission
+          </span>
+          <p className="text-[17px] text-[#0A0A0A] leading-[1.7] max-w-3xl">
+            Barbon partners with insurers, reinsurers, brokers, and MGAs with an explicit mission to <strong className="font-bold">pioneer cyber insurance in Africa</strong> — building the independent technical underwriting infrastructure that makes meaningful cyber coverage sustainable across emerging markets.
+          </p>
         </div>
       </div>
     </section>
   );
 }
-

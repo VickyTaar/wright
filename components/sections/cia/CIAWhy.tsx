@@ -4,76 +4,66 @@ const points = [
   {
     icon: BookOpen,
     heading: 'Cyber risk is complex and evolving',
-    body: 'Cyber threats, attack techniques and technology systems change constantly. Insurance professionals need a reliable foundation to keep pace with what they are underwriting, selling and advising on.',
+    body: 'Cyber threats, attack techniques and technology systems change constantly. Insurance agents, brokers, and underwriters need a reliable foundation to keep pace with what they sell, underwrite, and advise on.',
   },
   {
     icon: Users,
     heading: 'The knowledge gap is real',
-    body: 'Many insurance professionals enter cyber insurance without a background in technology or cybersecurity. This makes it harder to assess risk accurately, explain coverage clearly or identify the right opportunities.',
+    body: 'Many insurance professionals enter cyber insurance without a background in technology or cybersecurity. This makes it harder to assess risk, explain coverage clearly, or win commercial clients.',
   },
   {
     icon: TrendingUp,
     heading: 'Demand for cyber insurance is growing',
-    body: 'Across Africa and globally, demand for cyber insurance is increasing. Organisations are seeking cover, but the insurance industry needs professionals who can confidently support this growth.',
+    body: 'Across Africa and globally, demand for cyber insurance is increasing. Organisations are seeking cover, and the industry needs trained agents, brokers, and underwriters to support that growth.',
   },
   {
     icon: Shield,
-    heading: 'Better knowledge means better outcomes',
-    body: 'Professionals who understand cyber risk can underwrite it more accurately, serve clients more effectively, and help the market develop in a sustainable direction.',
+    heading: 'Better knowledge wins clients',
+    body: 'Professionals who understand insurance fundamentals and cyber risk can structure stronger placements, earn client trust, and help the market develop sustainably.',
   },
 ];
 
 export default function CIAWhy() {
   return (
     <section
-      className="section-spacing bg-[#f7f8fa] border-y border-[#e5e7eb]"
+      className="section-spacing bg-white border-b border-[#E5E7EB]"
       aria-labelledby="cia-why-heading"
     >
       <div className="container-site">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* Left — copy */}
+        <div className="grid lg:grid-cols-2 gap-14 items-start">
           <div>
-            <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0165FC] mb-4">
+            <p className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] mb-3">
               Why it matters
             </p>
             <h2
               id="cia-why-heading"
-              className="text-[32px] md:text-[40px] font-bold tracking-[-0.02em] leading-[1.1] text-[#0a0a0b] mb-6 text-balance"
+              className="text-[32px] md:text-[40px] font-bold tracking-[-0.025em] leading-[1.1] text-[#0A0A0A] mb-6 text-balance"
             >
-              Cyber insurance cannot grow without people who understand cyber risk.
+              Cyber insurance cannot grow without professionals trained to explain and underwrite it.
             </h2>
-            <div className="space-y-4 text-[16px] text-[#6b7280] leading-[1.75]">
+            <div className="space-y-4 text-[16px] text-[#404040] leading-[1.7]">
               <p>
-                The cyber insurance market is expanding, but it faces a persistent challenge:
-                the people responsible for underwriting, selling and advising on cyber
-                insurance often have limited exposure to the technology and threat landscape
-                they are working with.
+                The cyber insurance market is expanding, but it faces a persistent challenge: the agents, brokers, and underwriters responsible for selling, advising on, and underwriting cyber policies often have limited exposure to the technology and threat landscape behind them.
               </p>
               <p>
-                This knowledge gap affects the quality of risk assessment, client
-                conversations and claims handling. It also slows the development of a
-                sustainable, well-priced cyber insurance market.
+                This knowledge gap affects client conversations, risk selection, policy construction, and claims handling. It also slows the growth of a well-priced cyber insurance market.
               </p>
               <p>
-                Barbon CIA exists to close that gap. Through structured cyber insurance
-                training, practical curriculum and professional certification, the Academy
-                equips insurance professionals with the knowledge they need to work
-                confidently in cyber insurance.
+                Barbon CIA exists to close that gap. Through structured training on insurance, cyber insurance, and winning clients, Barbon CIA equips insurance professionals with practical capability and recognized certification.
               </p>
             </div>
           </div>
 
-          {/* Right — points */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#e5e7eb] border border-[#e5e7eb] rounded-[8px] overflow-hidden">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {points.map((pt) => (
-              <div key={pt.heading} className="bg-white p-6 group hover:bg-[#f7f8fa] transition-colors">
-                <div className="w-8 h-8 rounded-[6px] bg-[#f7f8fa] border border-[#e5e7eb] flex items-center justify-center mb-4 group-hover:border-[#c7d8fd] group-hover:bg-[#e8f0fe] transition-colors">
-                  <pt.icon size={15} className="text-[#6b7280] group-hover:text-[#0165FC] transition-colors" />
+              <div key={pt.heading} className="border border-[#E5E7EB] rounded-[8px] p-6 bg-white">
+                <div className="w-9 h-9 rounded-[6px] bg-[#F0F5FF] border border-[#C7D7FF] flex items-center justify-center mb-4">
+                  <pt.icon size={16} className="text-[#0047FF]" aria-hidden="true" />
                 </div>
-                <h3 className="text-[14px] font-semibold text-[#0a0a0b] mb-2 leading-[1.4]">
+                <h3 className="text-[15.5px] font-bold text-[#0A0A0A] mb-2 leading-[1.35]">
                   {pt.heading}
                 </h3>
-                <p className="text-[13px] text-[#6b7280] leading-[1.6]">{pt.body}</p>
+                <p className="text-[14px] text-[#404040] leading-[1.6]">{pt.body}</p>
               </div>
             ))}
           </div>

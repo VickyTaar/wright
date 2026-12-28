@@ -5,15 +5,15 @@ import WhoWeServeDetailed from '@/components/sections/solutions/WhoWeServeDetail
 import CTAEditorial from '@/components/sections/home/CTAEditorial';
 
 export const metadata: Metadata = {
-  title: 'Who We Serve — Barbon',
+  title: 'Cyber Risk Solutions for Every Part of the Market — Barbon',
   description:
-    'Barbon serves insurers, reinsurers, brokers, MGAs, enterprise organizations, AI developers, regulators, and financial institutions — providing technology risk intelligence across the full insurance ecosystem.',
+    'Barbon serves insurance brokers, insurers, reinsurance brokers, reinsurers, managing general agents, insurance-linked securities, risk pools, private equity, government, regulators and rating agencies.',
   alternates: {
     canonical: 'https://barbon.tech/solutions',
   },
   openGraph: {
     url: 'https://barbon.tech/solutions',
-    title: 'Who We Serve — Barbon',
+    title: 'Cyber Risk Solutions for Every Part of the Market — Barbon',
   },
 };
 
@@ -21,18 +21,18 @@ export default function SolutionsPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content">
-        <div className="pt-32 pb-16 bg-[#FBFBF9] border-b border-[#E5E3DC]">
+      <main id="main-content" className="bg-white">
+        <div className="pt-28 pb-16 md:pt-36 bg-white border-b border-[#E5E7EB]">
           <div className="container-site">
             <div className="max-w-3xl">
-              <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-5">
-                Who We Serve
+              <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-4">
+                Market Solutions
               </span>
-              <h1 className="text-[42px] sm:text-[52px] font-serif font-normal text-[#141413] tracking-[-0.025em] leading-[1.08] mb-5">
-                Technology intelligence for every stakeholder.
+              <h1 className="text-[40px] sm:text-[52px] font-bold text-[#0A0A0A] tracking-[-0.03em] leading-[1.06] mb-5">
+                Cyber risk solutions for every part of the market.
               </h1>
-              <p className="text-[17px] text-[#52524E] leading-[1.7] max-w-2xl">
-                From insurers and brokers to enterprise organizations and AI system developers — Barbon provides the independent technical intelligence each stakeholder needs to navigate technology risk with measurable confidence. We partner with insurers across Africa and beyond to pioneer cyber insurance in markets that need it most.
+              <p className="text-[17.5px] text-[#404040] leading-[1.65] max-w-2xl">
+                From insurers and reinsurers to brokers, managing general agents, capital markets, and public institutions — Barbon builds the cyber risk intelligence and underwriting infrastructure Africa&apos;s insurance ecosystem needs.
               </p>
             </div>
           </div>

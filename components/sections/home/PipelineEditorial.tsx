@@ -41,61 +41,57 @@ const pipeline = [
 
 export default function PipelineEditorial() {
   return (
-    <section className="py-20 md:py-28 bg-[#FBFBF9]" aria-labelledby="pipeline-title">
+    <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="pipeline-title">
       <div className="container-site">
-        {/* Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-8 border-b border-[#E5E3DC]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 pb-8 border-b border-[#E5E7EB]">
           <div className="max-w-xl">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-3">
+            <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
               How It Works
             </span>
             <h2
               id="pipeline-title"
-              className="text-[32px] sm:text-[40px] font-serif font-normal text-[#141413] tracking-[-0.02em] leading-[1.12]"
+              className="text-[32px] sm:text-[42px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.1]"
             >
               The 7-step risk intelligence pipeline.
             </h2>
           </div>
-          <div className="text-[14px] text-[#52524E] max-w-sm">
+          <p className="text-[15px] text-[#404040] max-w-sm leading-[1.65]">
             Replacing point-in-time questionnaires with an automated telemetry pipeline that runs from policy inception through renewal.
-          </div>
+          </p>
         </div>
 
-        {/* 7-Step Sequence — Clean, quiet list with hairline dividers */}
-        <div className="divide-y divide-[#E5E3DC]">
+        <div className="divide-y divide-[#E5E7EB]">
           {pipeline.map((item) => (
             <div
               key={item.step}
-              className="py-5 sm:py-6 grid grid-cols-12 gap-4 items-baseline hover:bg-[#F4F3EE]/50 transition-colors px-2 -mx-2"
+              className="py-5 sm:py-6 grid grid-cols-12 gap-4 items-baseline"
             >
-              <div className="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#767670]">
+              <div className="col-span-2 sm:col-span-1 font-mono text-[13px] font-semibold text-[#0047FF]">
                 {item.step}
               </div>
-              <div className="col-span-10 sm:col-span-4 font-serif text-[18px] text-[#141413] font-medium">
+              <div className="col-span-10 sm:col-span-4 text-[18px] font-bold text-[#0A0A0A]">
                 {item.label}
               </div>
-              <div className="col-span-12 sm:col-span-7 sm:pl-4 text-[14px] text-[#52524E] leading-[1.6]">
+              <div className="col-span-12 sm:col-span-7 sm:pl-4 text-[15px] text-[#404040] leading-[1.65]">
                 {item.detail}
               </div>
             </div>
           ))}
         </div>
 
-        {/* Quiet secondary link */}
-        <div className="mt-12 pt-6 border-t border-[#E5E3DC] flex items-center justify-between">
-          <span className="text-[12px] font-mono text-[#767670]">
-            INDEPENDENT TELEMETRY ENGINE
+        <div className="mt-10 pt-8 border-t border-[#E5E7EB] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <span className="text-[12px] font-mono text-[#6B7280] uppercase tracking-wider">
+            Independent Telemetry Engine
           </span>
           <Link
             href="/security"
-            className="inline-flex items-center gap-1.5 text-[13.5px] font-medium text-[#0F2537] hover:text-[#1A3852] transition-colors group"
+            className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group self-start sm:self-auto"
           >
-            <span>Learn more about our methodology</span>
-            <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
+            <span>Explore our methodology</span>
+            <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
           </Link>
         </div>
       </div>
     </section>
   );
 }
-

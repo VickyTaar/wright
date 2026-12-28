@@ -6,11 +6,10 @@ const levels = [
   {
     id: 'foundation',
     label: 'CIA Foundation',
-    badge: 'Level 1',
-    badgeColor: 'bg-[#e8f0fe] text-[#0165FC] border-[#c7d8fd]',
+    badge: 'Level 01',
     url: `${LMS_BASE}/foundation`,
     description:
-      'An introduction to cyber insurance for professionals entering the field or building a foundational understanding of cyber risk and coverage.',
+      'An introduction to cyber insurance for agents, brokers, and professionals entering the field or building a foundational understanding of insurance, cyber risk, and coverage.',
     modules: [
       'Cyber risk fundamentals',
       'Cyber threats and business impact',
@@ -20,16 +19,15 @@ const levels = [
       'Exclusions and limitations',
       'Understanding cyber policies',
     ],
-    suitedFor: 'New entrants to cyber insurance, insurance generalists, sales teams and support staff.',
+    suitedFor: 'Agents, new entrants to cyber insurance, insurance generalists, sales teams, and support staff.',
   },
   {
     id: 'professional',
     label: 'CIA Professional',
-    badge: 'Level 2',
-    badgeColor: 'bg-[#fef3c7] text-[#92400e] border-[#fde68a]',
+    badge: 'Level 02',
     url: `${LMS_BASE}/professional`,
     description:
-      'For professionals directly involved in insurance and risk who need a working knowledge of cyber risk assessment, underwriting and policy construction.',
+      'For agents, brokers, underwriters, and risk professionals who need working mastery of cyber risk assessment, underwriting, policy construction, and winning clients.',
     modules: [
       'Cyber risk assessment',
       'Cyber underwriting',
@@ -37,24 +35,23 @@ const levels = [
       'Risk selection',
       'Pricing considerations',
       'Policy construction',
+      'Winning and advising cyber clients',
       'Claims and incident response',
       'Accumulation risk',
       'Third-party and supply chain risk',
       'Data protection and privacy risk',
-      'Technology risk',
-      'AI-related risks',
+      'Technology and AI-related risks',
       'Cyber risk for SMEs and large enterprises',
     ],
-    suitedFor: 'Underwriters, brokers, risk managers, claims professionals and compliance officers.',
+    suitedFor: 'Insurance brokers, agents, underwriters, risk managers, claims professionals, and compliance officers.',
   },
   {
     id: 'advanced',
     label: 'CIA Advanced',
-    badge: 'Level 3',
-    badgeColor: 'bg-[#f0fdf4] text-[#166534] border-[#bbf7d0]',
+    badge: 'Level 03',
     url: `${LMS_BASE}/advanced`,
     description:
-      'For experienced underwriters, brokers, claims specialists and risk professionals working on complex cyber risks and portfolios.',
+      'For experienced underwriters, specialist brokers, claims specialists, and risk professionals working on complex cyber risks, treaties, and portfolios.',
     modules: [
       'Portfolio cyber risk',
       'Cyber accumulation',
@@ -69,82 +66,75 @@ const levels = [
       'AI and insurability',
       'Cyber risk intelligence',
     ],
-    suitedFor: 'Senior underwriters, specialist brokers, claims professionals and risk specialists.',
+    suitedFor: 'Senior underwriters, specialist brokers, claims professionals, and risk specialists.',
   },
 ];
 
 export default function CIACurriculum() {
   return (
     <section
-      className="section-spacing bg-[#f7f8fa] border-y border-[#e5e7eb]"
+      className="section-spacing bg-white border-b border-[#E5E7EB]"
       aria-labelledby="cia-curriculum-heading"
     >
       <div className="container-site">
-        {/* Header */}
         <div className="max-w-2xl mb-14">
-          <p className="text-[12px] font-semibold uppercase tracking-widest text-[#0165FC] mb-4">
+          <p className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] mb-3">
             Learning Pathways
           </p>
           <h2
             id="cia-curriculum-heading"
-            className="text-[32px] md:text-[40px] font-bold tracking-[-0.02em] leading-[1.1] text-[#0a0a0b] mb-5"
+            className="text-[32px] md:text-[40px] font-bold tracking-[-0.025em] leading-[1.1] text-[#0A0A0A] mb-5"
           >
-            Cyber Insurance Courses
+            Barbon CIA Courses
           </h2>
-          <p className="text-[16px] text-[#6b7280] leading-[1.7]">
-            The CIA curriculum is structured as a professional learning pathway across
-            three progressive levels. Each level is designed to build practical knowledge
-            relevant to the insurance professional&apos;s role.
+          <p className="text-[16px] text-[#404040] leading-[1.65]">
+            The Barbon CIA curriculum is structured across three progressive levels — building practical capability in insurance, cyber insurance, underwriting, and winning clients.
           </p>
         </div>
 
-        {/* Level cards */}
         <div className="grid lg:grid-cols-3 gap-6">
           {levels.map((level) => (
             <article
               key={level.id}
-              className="bg-white border border-[#e5e7eb] rounded-[8px] flex flex-col hover:border-[#c7d8fd] hover:shadow-sm transition-all duration-200"
+              className="bg-white border border-[#E5E7EB] rounded-[8px] flex flex-col justify-between"
               aria-labelledby={`level-${level.id}-heading`}
             >
-              {/* Card header */}
-              <div className="p-6 border-b border-[#e5e7eb]">
-                <div className="flex items-center gap-2 mb-4">
-                  <span className={`px-2.5 py-0.5 text-[11px] font-semibold rounded-full border ${level.badgeColor}`}>
+              <div>
+                <div className="p-6 border-b border-[#E5E7EB]">
+                  <span className="inline-block px-2.5 py-1 text-[11px] font-mono font-semibold rounded-[4px] bg-[#F0F5FF] text-[#0047FF] border border-[#C7D7FF] mb-4">
                     {level.badge}
                   </span>
+                  <h3
+                    id={`level-${level.id}-heading`}
+                    className="text-[20px] font-bold text-[#0A0A0A] mb-3"
+                  >
+                    {level.label}
+                  </h3>
+                  <p className="text-[14px] text-[#404040] leading-[1.65]">
+                    {level.description}
+                  </p>
                 </div>
-                <h3
-                  id={`level-${level.id}-heading`}
-                  className="text-[18px] font-bold text-[#0a0a0b] mb-3"
-                >
-                  {level.label}
-                </h3>
-                <p className="text-[13px] text-[#6b7280] leading-[1.65]">
-                  {level.description}
-                </p>
+
+                <div className="p-6">
+                  <p className="text-[11px] font-mono font-semibold uppercase tracking-widest text-[#6B7280] mb-3">
+                    Topics covered
+                  </p>
+                  <ul className="space-y-2" role="list">
+                    {level.modules.map((mod) => (
+                      <li key={mod} className="flex items-start gap-2.5 text-[13.5px] text-[#0A0A0A]">
+                        <svg width="13" height="13" viewBox="0 0 12 12" fill="none" className="flex-shrink-0 mt-1" aria-hidden="true">
+                          <path d="M2 6l3 3 5-5" stroke="#0047FF" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                        {mod}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
 
-              {/* Modules */}
-              <div className="p-6 flex-1">
-                <p className="text-[11px] font-semibold uppercase tracking-widest text-[#9ca3af] mb-3">
-                  Topics covered
-                </p>
-                <ul className="space-y-2" role="list">
-                  {level.modules.map((mod) => (
-                    <li key={mod} className="flex items-start gap-2 text-[13px] text-[#0a0a0b]">
-                      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" className="flex-shrink-0 mt-0.5" aria-hidden="true">
-                        <path d="M2 6l3 3 5-5" stroke="#0165FC" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                      {mod}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Suited for + CTA */}
-              <div className="p-6 border-t border-[#e5e7eb] bg-[#f7f8fa] rounded-b-[8px]">
-                <p className="text-[12px] text-[#6b7280] leading-[1.5] mb-4">
-                  <span className="font-medium text-[#0a0a0b]">Suited for: </span>
+              <div className="p-6 border-t border-[#E5E7EB]">
+                <p className="text-[12.5px] text-[#404040] leading-[1.55] mb-4">
+                  <span className="font-semibold text-[#0A0A0A]">Suited for: </span>
                   {level.suitedFor}
                 </p>
                 <a
@@ -152,10 +142,10 @@ export default function CIACurriculum() {
                   id={`cia-course-cta-${level.id}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-[13px] font-medium text-[#0165FC] hover:text-[#0052d4] transition-colors group"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
                 >
-                  View Course
-                  <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
+                  <span>View Course</span>
+                  <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
                 </a>
               </div>
             </article>

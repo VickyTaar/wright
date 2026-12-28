@@ -3,39 +3,38 @@ import { Mail, Phone } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 
 const footerNav = {
-  services: {
-    label: 'Risk Intelligence',
+  platform: {
+    label: 'Platform',
     links: [
       { label: 'Cyber Risk Intelligence', href: '/platform' },
       { label: 'AI Risk Assurance', href: '/ai' },
-      { label: 'Continuous Monitoring', href: '/platform#monitoring' },
-      { label: 'Vendor Assurance', href: '/platform#vendor' },
-      { label: 'Underwriting Reports', href: '/platform#underwriting' },
+      { label: 'Our Approach', href: '/security' },
+      { label: 'Barbon Risk Index', href: '/risky-tech' },
+      { label: 'Request a Briefing', href: '/demo' },
     ],
   },
-  for: {
-    label: 'Who We Serve',
+  solutions: {
+    label: 'Market Solutions',
     links: [
-      { label: 'Insurers & Underwriters', href: '/solutions#insurers' },
-      { label: 'Brokers & MGAs', href: '/solutions#brokers' },
-      { label: 'Enterprise Organizations', href: '/solutions#enterprise' },
-      { label: 'Technology Providers', href: '/solutions#technology' },
-      { label: 'Financial Institutions', href: '/solutions#financial' },
+      { label: 'Insurers', href: '/solutions#insurers' },
+      { label: 'Reinsurers', href: '/solutions#reinsurers' },
+      { label: 'Insurance brokers', href: '/solutions#insurance-brokers' },
+      { label: 'Managing general agents', href: '/solutions#managing-general-agents' },
+      { label: 'All Market Solutions', href: '/solutions' },
     ],
   },
   company: {
-    label: 'Company',
+    label: 'Company & Education',
     links: [
       { label: 'About Barbon', href: '/about' },
-      { label: 'Barbon CIA (Academy)', href: '/cyber-insurance-academy' },
-      { label: 'Our Approach', href: '/security' },
-      { label: 'Barbon Risk Index', href: '/risky-tech' },
+      { label: 'Barbon CIA', href: '/cyber-insurance-academy' },
+      { label: 'Barbon BCI Program', href: '/resources/barbon-bci-program' },
       { label: 'Insights & Research', href: '/resources' },
       { label: 'Contact', href: '/contact' },
     ],
   },
   legal: {
-    label: 'Legal & Standards',
+    label: 'Legal & Governance',
     links: [
       { label: 'Privacy Policy', href: '/legal/privacy' },
       { label: 'Terms of Service', href: '/legal/terms' },
@@ -49,43 +48,41 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer role="contentinfo" className="border-t border-[#E5E3DC] bg-[#F4F3EE]">
-      {/* Main footer content */}
+    <footer role="contentinfo" className="border-t border-[#E5E7EB] bg-white">
       <div className="container-site py-16 md:py-20">
-        <div className="grid grid-cols-2 md:grid-cols-6 gap-10 lg:gap-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 lg:gap-12">
           {/* Brand column */}
-          <div className="col-span-2">
+          <div className="sm:col-span-2">
             <Link href="/" className="inline-block mb-4">
-              <Logo size={26} />
+              <Logo size={28} />
             </Link>
-            <p className="text-[14px] text-[#52524E] leading-relaxed max-w-[280px] mb-6">
-              The underwriting engine for cyber and AI risk. Partnering with insurers, reinsurers, brokers, and MGAs to pioneer cyber insurance across Africa and beyond.
+            <p className="text-[14.5px] text-[#404040] leading-relaxed max-w-[300px] mb-6">
+              Cyber risk intelligence and underwriting infrastructure for Africa. Enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite modern technology with confidence.
             </p>
-            {/* Contact & Socials */}
-            <div className="flex flex-col gap-2 text-[13px] text-[#767670]">
+            <div className="flex flex-col gap-2.5 text-[14px] text-[#0A0A0A]">
               <a
-                href="mailto:hello@barbon.tech"
-                className="hover:text-[#141413] transition-colors inline-flex items-center gap-2"
+                href="mailto:victor@barbon.tech"
+                className="hover:text-[#0047FF] transition-colors inline-flex items-center gap-2.5 font-medium"
               >
-                <Mail size={14} className="text-[#0F2537]" />
-                hello@barbon.tech
+                <Mail size={15} className="text-[#0047FF]" aria-hidden="true" />
+                victor@barbon.tech
               </a>
               <a
-                href="tel:+25470696363"
-                className="hover:text-[#141413] transition-colors inline-flex items-center gap-2"
+                href="tel:+254706906363"
+                className="hover:text-[#0047FF] transition-colors inline-flex items-center gap-2.5 font-medium"
               >
-                <Phone size={14} className="text-[#0F2537]" />
-                +254 706 963 63
+                <Phone size={15} className="text-[#0047FF]" aria-hidden="true" />
+                0706 906 363
               </a>
               <a
                 href="https://linkedin.com/company/barbon-insurance-technologies"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-[#141413] transition-colors mt-1 inline-flex items-center gap-2"
+                className="hover:text-[#0047FF] transition-colors mt-1 inline-flex items-center gap-2.5 text-[13.5px] text-[#404040]"
               >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
-                  <circle cx="4" cy="4" r="2"/>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" className="text-[#0047FF]" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                  <circle cx="4" cy="4" r="2" />
                 </svg>
                 LinkedIn
               </a>
@@ -95,7 +92,7 @@ export default function Footer() {
           {/* Navigation columns */}
           {Object.values(footerNav).map((section) => (
             <div key={section.label} className="col-span-1">
-              <h3 className="text-[12px] font-mono uppercase tracking-wider text-[#141413] mb-4">
+              <h3 className="text-[12px] font-mono font-semibold uppercase tracking-wider text-[#0A0A0A] mb-4">
                 {section.label}
               </h3>
               <ul className="space-y-2.5">
@@ -103,7 +100,7 @@ export default function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-[13.5px] text-[#52524E] hover:text-[#141413] transition-colors"
+                      className="text-[14px] text-[#404040] hover:text-[#0047FF] transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -116,13 +113,13 @@ export default function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-[#E5E3DC]">
-        <div className="container-site py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12px] text-[#767670]">
+      <div className="border-t border-[#E5E7EB]">
+        <div className="container-site py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[13px] text-[#6B7280]">
           <p>
-            © {currentYear} Barbon Intelligent Technologies Ltd. All rights reserved.
+            © {currentYear} Barbon Insurance Technologies. All rights reserved.
           </p>
           <p>
-            Independent Technology Risk Intelligence & Underwriting Telemetry.
+            Cyber Risk Intelligence &amp; Underwriting Infrastructure for Africa.
           </p>
         </div>
       </div>

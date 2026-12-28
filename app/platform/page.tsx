@@ -24,18 +24,17 @@ export default function PlatformPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content">
-        {/* Page Header */}
-        <div className="pt-32 pb-16 bg-[#FBFBF9] border-b border-[#E5E3DC]">
+      <main id="main-content" className="bg-white">
+        <div className="pt-28 pb-16 md:pt-36 bg-white border-b border-[#E5E7EB]">
           <div className="container-site">
             <div className="max-w-3xl">
-              <span className="text-[11px] font-mono uppercase tracking-widest text-[#767670] block mb-5">
+              <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-4">
                 Product · Cyber Risk Intelligence
               </span>
-              <h1 className="text-[42px] sm:text-[52px] font-serif font-normal text-[#141413] tracking-[-0.025em] leading-[1.08] mb-5">
+              <h1 className="text-[40px] sm:text-[52px] font-bold text-[#0A0A0A] tracking-[-0.03em] leading-[1.06] mb-5">
                 Continuous technical assessment for cyber underwriting.
               </h1>
-              <p className="text-[17px] text-[#52524E] leading-[1.7] max-w-2xl">
+              <p className="text-[17.5px] text-[#404040] leading-[1.65] max-w-2xl">
                 Barbon evaluates organizations throughout the entire policy lifecycle — not just at renewal. We continuously collect technical telemetry, score cyber risk independently, and deliver structured underwriting intelligence that enables confident risk decisions without relying on self-attestation.
               </p>
             </div>
