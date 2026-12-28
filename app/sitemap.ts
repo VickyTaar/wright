@@ -1,13 +1,19 @@
 import type { MetadataRoute } from "next";
+import { MARKET_SEGMENTS, ADDITIONAL_STAKEHOLDERS } from "@/lib/marketSolutions";
 
 const baseUrl = "https://barbon.tech";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const solutionRoutes = [...MARKET_SEGMENTS, ...ADDITIONAL_STAKEHOLDERS].map(
+    (seg) => `/solutions/${seg.id}`
+  );
+
   const routes = [
     "",
     "/platform",
     "/ai",
     "/solutions",
+    ...solutionRoutes,
     "/risky-tech",
     "/security",
     "/cyber-insurance-academy",
@@ -37,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
-    changeFrequency: route === "" ? "monthly" : "monthly",
+    changeFrequency: "monthly",
     priority: route === "" ? 1.0 : route.startsWith("/legal") ? 0.4 : 0.8,
   }));
 }

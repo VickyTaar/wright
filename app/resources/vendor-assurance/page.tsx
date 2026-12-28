@@ -38,7 +38,7 @@ export default function VendorAssurancePage() {
               Because Barbon sells no cybersecurity tools and writes no insurance policies, our vendor assurance reviews are independent. We verify active coverage, tamper-resistance, backup integrity, and third-party dependency exposure directly from read-only telemetry.
             </p>
             <div className="pt-4">
-              <Link href="/platform#vendor" className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors">
+              <Link href="/platform" className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors">
                 <span>View Validation Capabilities</span>
                 <ArrowRight size={14} aria-hidden="true" />
               </Link>

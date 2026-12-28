@@ -16,10 +16,10 @@ const footerNav = {
   solutions: {
     label: 'Market Solutions',
     links: [
-      { label: 'Insurers', href: '/solutions#insurers' },
-      { label: 'Reinsurers', href: '/solutions#reinsurers' },
-      { label: 'Insurance brokers', href: '/solutions#insurance-brokers' },
-      { label: 'Managing general agents', href: '/solutions#managing-general-agents' },
+      { label: 'Insurers', href: '/solutions/insurers' },
+      { label: 'Reinsurers', href: '/solutions/reinsurers' },
+      { label: 'Insurance brokers', href: '/solutions/insurance-brokers' },
+      { label: 'Managing general agents', href: '/solutions/managing-general-agents' },
       { label: 'All Market Solutions', href: '/solutions' },
     ],
   },

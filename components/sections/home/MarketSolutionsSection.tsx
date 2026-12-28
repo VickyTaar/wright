@@ -50,7 +50,7 @@ export default function MarketSolutionsSection() {
               </div>
               <div>
                 <Link
-                  href={`/solutions#${segment.id}`}
+                  href={`/solutions/${segment.id}`}
                   className="inline-flex items-center gap-2 px-4 py-2 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
                 >
                   <span>Learn more</span>

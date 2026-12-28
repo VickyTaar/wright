@@ -10,8 +10,8 @@ const navLinks = [
   { label: 'Cyber Risk', href: '/platform' },
   { label: 'AI Assurance', href: '/ai' },
   { label: 'Solutions', href: '/solutions' },
-  { label: 'Risk Index', href: '/risky-tech' },
-  { label: 'Barbon CIA', href: '/cyber-insurance-academy' },
+  { label: 'Risk Index', href: '/risky-tech', badge: 'NEW' },
+  { label: 'Barbon CIA', href: '/cyber-insurance-academy', badge: 'NEW' },
   { label: 'Approach', href: '/security' },
   { label: 'Insights', href: '/resources' },
   { label: 'About', href: '/about' },
@@ -23,7 +23,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    const onScroll = () => setScrolled(window.scrollY > 12);
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -38,72 +38,90 @@ export default function Navbar() {
   return (
     <header
       role="banner"
-      className={`fixed top-0 left-0 right-0 z-50 bg-white transition-colors duration-200 ${
-        scrolled ? 'border-b border-[#D1D5DB]' : 'border-b border-[#E5E7EB]'
+      className={`fixed top-0 left-0 right-0 z-50 bg-white transition-all duration-200 ${
+        scrolled ? 'border-b border-[#D1D5DB] shadow-xs' : 'border-b border-[#E5E7EB]'
       }`}
     >
       <div className="container-site">
         <nav
           aria-label="Main navigation"
-          className="flex items-center justify-between h-18"
+          className="flex items-center gap-4 h-18"
         >
-          {/* Brand mark */}
+          {/* Logo — always visible, far left */}
           <Link
             href="/"
             aria-label="Barbon Insurance Technologies - Home"
-            className="flex items-center shrink-0 py-2"
+            className="flex items-center gap-2 shrink-0"
           >
-            <Logo size={28} />
+            <Logo size={30} />
           </Link>
 
-          {/* Desktop links */}
-          <div className="hidden xl:flex items-center gap-6">
-            {navLinks.map((link) => {
-              const isActive = pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
+          {/* Spacer */}
+          <div className="flex-1" />
+
+          {/* Desktop Nav Links — centered bubbly pill */}
+          <div className="hidden xl:flex items-center gap-0.5 bg-[#F9FAFB] border border-[#E5E7EB] rounded-full px-1.5 py-1.5">
+            {navLinks.slice(0, 7).map((link) => {
+              const isActive =
+                pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-[14px] transition-colors py-1.5 whitespace-nowrap ${
+                  className={`relative px-3 py-1.5 text-[13px] transition-all duration-150 rounded-full flex items-center gap-1.5 whitespace-nowrap ${
                     isActive
-                      ? 'text-[#0047FF] font-semibold'
-                      : 'text-[#404040] hover:text-[#0A0A0A] font-medium'
+                      ? 'bg-white text-[#0A0A0A] shadow-xs border border-[#E5E7EB] font-semibold'
+                      : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-white font-medium'
                   }`}
                 >
-                  {link.label}
+                  <span>{link.label}</span>
+                  {link.badge && (
+                    <span className="px-1.5 py-0 text-[9px] font-bold tracking-wider text-white uppercase bg-[#0047FF] rounded-full leading-4">
+                      {link.badge}
+                    </span>
+                  )}
                 </Link>
               );
             })}
           </div>
 
-          {/* Tablet / small-desktop links */}
-          <div className="hidden lg:flex xl:hidden items-center gap-5">
-            {navLinks.slice(0, 6).map((link) => {
-              const isActive = pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
+          {/* Medium / Tablet screens: compact pill */}
+          <div className="hidden md:flex xl:hidden items-center gap-0.5 bg-[#F9FAFB] border border-[#E5E7EB] rounded-full px-1.5 py-1">
+            {navLinks.slice(0, 5).map((link) => {
+              const isActive =
+                pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-[13.5px] transition-colors py-1.5 whitespace-nowrap ${
+                  className={`px-2.5 py-1 text-[12.5px] rounded-full transition-all whitespace-nowrap flex items-center gap-1.5 ${
                     isActive
-                      ? 'text-[#0047FF] font-semibold'
-                      : 'text-[#404040] hover:text-[#0A0A0A] font-medium'
+                      ? 'bg-white text-[#0A0A0A] shadow-xs border border-[#E5E7EB] font-semibold'
+                      : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-white font-medium'
                   }`}
                 >
-                  {link.label}
+                  <span>{link.label}</span>
+                  {link.badge && (
+                    <span className="px-1.5 py-0 text-[9px] font-bold tracking-wider text-white uppercase bg-[#0047FF] rounded-full leading-4">
+                      {link.badge}
+                    </span>
+                  )}
                 </Link>
               );
             })}
           </div>
 
-          {/* Right actions */}
-          <div className="hidden lg:flex items-center gap-5 shrink-0">
+          {/* Spacer */}
+          <div className="flex-1" />
+
+          {/* Contact + Pill CTA */}
+          <div className="hidden md:flex items-center gap-3 shrink-0">
             <Link
               href="/contact"
-              className={`text-[14px] transition-colors whitespace-nowrap ${
+              className={`px-3.5 py-2 text-[13.5px] font-medium rounded-full transition-colors whitespace-nowrap ${
                 pathname === '/contact'
-                  ? 'text-[#0047FF] font-semibold'
-                  : 'text-[#404040] hover:text-[#0A0A0A] font-medium'
+                  ? 'text-[#0047FF] bg-[#F0F5FF] font-semibold'
+                  : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-[#F9FAFB]'
               }`}
             >
               Contact
@@ -111,64 +129,70 @@ export default function Navbar() {
             <Link
               href="/demo"
               id="nav-cta"
-              className="inline-flex items-center gap-2 px-4 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors whitespace-nowrap"
+              className="group inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-full transition-colors duration-150 whitespace-nowrap"
             >
               <span>Request a Briefing</span>
-              <ArrowRight size={14} aria-hidden="true" />
+              <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
             </Link>
           </div>
 
-          {/* Mobile / Tablet Menu Button */}
+          {/* Mobile toggle */}
           <button
             type="button"
-            className="lg:hidden inline-flex items-center justify-center p-2.5 text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors cursor-pointer"
+            className="md:hidden inline-flex items-center justify-center p-2.5 rounded-full text-white bg-[#0047FF] hover:bg-[#0038CC] transition-colors shrink-0 cursor-pointer"
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
           >
-            {menuOpen ? <X size={18} /> : <Menu size={18} />}
+            {menuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
         </nav>
       </div>
 
-      {/* Mobile drawer */}
+      {/* Mobile menu */}
       {menuOpen && (
         <div
           id="mobile-menu"
           role="dialog"
           aria-modal="true"
-          aria-label="Mobile navigation"
-          className="lg:hidden fixed inset-0 top-18 bg-white z-40 flex flex-col overflow-y-auto border-t border-[#E5E7EB]"
+          aria-label="Navigation menu"
+          className="md:hidden fixed inset-0 top-18 bg-white z-40 flex flex-col overflow-y-auto border-t border-[#E5E7EB]"
         >
-          <nav className="flex flex-col p-6 space-y-1">
+          <nav className="flex flex-col gap-1 p-5">
             {[...navLinks, { label: 'Contact', href: '/contact' }].map((link) => {
-              const isActive = pathname === link.href;
+              const isActive =
+                pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`py-3.5 text-[16px] transition-colors border-b border-[#E5E7EB] ${
+                  className={`flex items-center justify-between px-4 py-3 text-[15px] rounded-full transition-colors ${
                     isActive
-                      ? 'text-[#0047FF] font-semibold'
-                      : 'text-[#0A0A0A] font-medium hover:text-[#0047FF]'
+                      ? 'bg-[#F0F5FF] text-[#0047FF] font-semibold'
+                      : 'text-[#0A0A0A] hover:bg-[#F9FAFB] font-medium'
                   }`}
                   onClick={() => setMenuOpen(false)}
                 >
-                  {link.label}
+                  <span>{link.label}</span>
+                  {link.badge && (
+                    <span className="px-2 py-0.5 text-[10px] font-bold tracking-wider text-white uppercase bg-[#0047FF] rounded-full">
+                      {link.badge}
+                    </span>
+                  )}
                 </Link>
               );
             })}
-            <div className="pt-6 space-y-4">
+            <div className="mt-4 pt-4 border-t border-[#E5E7EB] space-y-4">
               <Link
                 href="/demo"
-                className="flex items-center justify-center gap-2 w-full py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors"
+                className="flex items-center justify-center gap-2 w-full px-5 py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-full transition-colors"
                 onClick={() => setMenuOpen(false)}
               >
                 <span>Request a Briefing</span>
-                <ArrowRight size={15} />
+                <ArrowRight size={16} aria-hidden="true" />
               </Link>
-              <div className="pt-4 border-t border-[#E5E7EB] flex flex-col gap-2 text-[14px] text-[#404040]">
+              <div className="px-4 flex flex-col gap-2 text-[14px] text-[#404040]">
                 <a href="tel:+254706906363" className="hover:text-[#0047FF] font-medium">
                   0706 906 363
                 </a>
