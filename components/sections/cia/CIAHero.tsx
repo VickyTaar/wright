@@ -15,7 +15,7 @@ export default function CIAHero() {
           <div className="inline-flex items-center gap-2 mb-6">
             <span className="w-2 h-2 rounded-full bg-[#0047FF]" aria-hidden="true" />
             <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF]">
-              Barbon CIA · Professional Education
+              Barbon CIA · Cyber Insurance Academy
             </span>
           </div>
 
@@ -27,7 +27,7 @@ export default function CIAHero() {
           </h1>
 
           <p className="text-[20px] sm:text-[22px] font-semibold text-[#0047FF] mb-5 leading-[1.4]">
-            Training agents, brokers, and insurers on insurance, cyber insurance, and winning clients.
+            Cyber Insurance Academy: training agents, brokers, and insurers on insurance, cyber insurance, and winning clients.
           </p>
 
           <p className="text-[17px] sm:text-[18px] text-[#404040] leading-[1.65] mb-10 max-w-[600px]">

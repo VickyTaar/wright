@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const pillars = [
@@ -53,7 +53,7 @@ export default function CIAWhyBarbon() {
               </p>
               <ul className="space-y-2.5">
                 {[
-                  { label: 'Cyber Risk Intelligence Platform', href: '/platform' },
+                  { label: 'Cyber Insurance & Risk Analytics', href: '/platform' },
                   { label: 'AI Risk Assurance', href: '/ai' },
                   { label: 'Cyber Risk Solutions for Every Part of the Market', href: '/solutions' },
                   { label: 'Barbon BCI Program', href: '/resources/barbon-bci-program' },

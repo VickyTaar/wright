@@ -107,7 +107,7 @@ export default async function MarketSolutionDetailPage({
                   href="/platform"
                   className="inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[15px] font-semibold text-[#0A0A0A] hover:text-[#0047FF] transition-colors"
                 >
-                  <span>Explore Cyber Risk Intelligence</span>
+                  <span>Explore Cyber Insurance &amp; Risk Analytics</span>
                   <ArrowRight size={15} aria-hidden="true" />
                 </Link>
               </div>
@@ -115,36 +115,126 @@ export default async function MarketSolutionDetailPage({
           </div>
         </section>
 
-        {/* Capabilities Delivered */}
+        {/* Key Challenges Addressed */}
+        <section className="py-16 bg-white border-b border-[#E5E7EB]" aria-labelledby="challenges-heading">
+          <div className="container-site">
+            <div className="max-w-2xl mb-10">
+              <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
+                The Challenge
+              </span>
+              <h2
+                id="challenges-heading"
+                className="text-[26px] sm:text-[34px] font-bold text-[#0A0A0A] tracking-[-0.02em] leading-[1.12]"
+              >
+                Why traditional risk models fall short for {segment.title.toLowerCase()}
+              </h2>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-6">
+              {segment.challenges.map((challenge, i) => (
+                <div
+                  key={challenge}
+                  className="border border-[#E5E7EB] rounded-[8px] p-6 bg-white"
+                >
+                  <div className="font-mono text-[12px] font-semibold text-[#0047FF] mb-3">
+                    0{i + 1}
+                  </div>
+                  <p className="text-[15px] text-[#404040] leading-[1.65]">
+                    {challenge}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Expanded Capabilities Delivered */}
         <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="capabilities-delivered">
           <div className="container-site">
             <div className="max-w-2xl mb-12">
               <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
-                Capabilities Delivered
+                Capabilities &amp; Deliverables
               </span>
               <h2
                 id="capabilities-delivered"
-                className="text-[28px] sm:text-[36px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.12]"
+                className="text-[28px] sm:text-[38px] font-bold text-[#0A0A0A] tracking-[-0.025em] leading-[1.12] mb-3"
               >
                 How Barbon supports {segment.title.toLowerCase()}
               </h2>
+              <p className="text-[16px] text-[#404040] leading-[1.65]">
+                Purpose-built technical intelligence, scoring, validation, and operational deliverables designed specifically for {segment.title.toLowerCase()}.
+              </p>
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div className="grid md:grid-cols-2 gap-6">
               {segment.capabilities.map((cap, i) => (
                 <div
-                  key={cap}
-                  className="border border-[#E5E7EB] rounded-[8px] p-6 bg-white flex items-start gap-3.5"
+                  key={cap.title}
+                  className="border border-[#E5E7EB] rounded-[8px] p-7 bg-white flex flex-col justify-between"
                 >
-                  <CheckCircle2 size={18} className="text-[#0047FF] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <div className="text-[11px] font-mono font-semibold text-[#6B7280] mb-1">
-                      0{i + 1}
+                    <div className="flex items-center justify-between gap-2 mb-4">
+                      <span className="font-mono text-[11.5px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#F0F5FF] text-[#0047FF] border border-[#C7D7FF] rounded-[4px]">
+                        {cap.category}
+                      </span>
+                      <span className="font-mono text-[12px] text-[#6B7280]">
+                        0{i + 1}
+                      </span>
                     </div>
-                    <h3 className="text-[16px] font-bold text-[#0A0A0A] leading-snug">
-                      {cap}
+                    <h3 className="text-[20px] font-bold text-[#0A0A0A] leading-snug mb-3">
+                      {cap.title}
                     </h3>
+                    <p className="text-[15px] text-[#404040] leading-[1.65] mb-6">
+                      {cap.description}
+                    </p>
                   </div>
+
+                  <div className="pt-4 border-t border-[#E5E7EB]">
+                    <div className="text-[11px] font-mono font-semibold uppercase tracking-widest text-[#6B7280] mb-2.5">
+                      Key Outputs
+                    </div>
+                    <ul className="space-y-1.5">
+                      {cap.deliverables.map((item) => (
+                        <li key={item} className="flex items-center gap-2 text-[13.5px] text-[#0A0A0A] font-medium">
+                          <CheckCircle2 size={14} className="text-[#0047FF] shrink-0" aria-hidden="true" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Workflow Integration */}
+        <section className="section-spacing bg-white border-b border-[#E5E7EB]" aria-labelledby="workflow-heading">
+          <div className="container-site">
+            <div className="max-w-2xl mb-12">
+              <span className="text-[12px] font-mono font-medium uppercase tracking-widest text-[#0047FF] block mb-3">
+                In Practice
+              </span>
+              <h2
+                id="workflow-heading"
+                className="text-[28px] sm:text-[36px] font-bold text-[#0A0A0A] tracking-[-0.02em] leading-[1.12]"
+              >
+                How Barbon fits into your workflow
+              </h2>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-6">
+              {segment.workflow.map((step) => (
+                <div key={step.stage} className="border border-[#E5E7EB] rounded-[8px] p-7 bg-white">
+                  <div className="font-mono text-[12px] font-semibold text-[#0047FF] uppercase mb-3">
+                    {step.stage}
+                  </div>
+                  <h3 className="text-[19px] font-bold text-[#0A0A0A] mb-2.5">
+                    {step.title}
+                  </h3>
+                  <p className="text-[14.5px] text-[#404040] leading-[1.65]">
+                    {step.detail}
+                  </p>
                 </div>
               ))}
             </div>

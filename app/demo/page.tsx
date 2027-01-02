@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import DemoForm from '@/components/sections/DemoForm';
@@ -62,11 +62,11 @@ export default function DemoPage() {
                   <p>
                     Direct phone:{' '}
                     <a href="tel:+254706906363" className="font-semibold text-[#0047FF] hover:underline">
-                      0706 906 363
+                      +254706906363
                     </a>{' '}
                     · Email:{' '}
-                    <a href="mailto:victor@barbon.tech" className="font-semibold text-[#0047FF] hover:underline">
-                      victor@barbon.tech
+                    <a href="mailto:hello@barbon.tech" className="font-semibold text-[#0047FF] hover:underline">
+                      hello@barbon.tech
                     </a>
                   </p>
                 </div>

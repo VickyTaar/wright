@@ -1,4 +1,4 @@
-﻿import type { Metadata, Viewport } from "next";
+import type { Metadata, Viewport } from "next";
 import { Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
@@ -134,7 +134,7 @@ export default function RootLayout({
                 "Barbon Insurance Technologies builds cyber risk intelligence and underwriting infrastructure for Africa, enabling insurers, reinsurers, brokers, and insurance stakeholders to underwrite cyber and AI risks with confidence.",
               contactPoint: {
                 "@type": "ContactPoint",
-                email: "victor@barbon.tech",
+                email: "hello@barbon.tech",
                 telephone: "+254706906363",
                 contactType: "customer service",
                 availableLanguage: "English",

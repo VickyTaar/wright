@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const pipeline = [
@@ -174,7 +174,7 @@ export default function ApproachContent() {
               href="/platform"
               className="inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors whitespace-nowrap group self-start sm:self-auto"
             >
-              <span>Explore Cyber Risk Intelligence</span>
+              <span>Explore Cyber Insurance &amp; Risk Analytics</span>
               <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
             </Link>
           </div>

@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { MARKET_SEGMENTS, ADDITIONAL_STAKEHOLDERS } from '@/lib/marketSolutions';
 
@@ -67,10 +67,10 @@ export default function WhoWeServeDetailed() {
                   <div className="flex flex-wrap gap-1.5">
                     {seg.capabilities.map((cap) => (
                       <span
-                        key={cap}
+                        key={cap.title}
                         className="text-[11.5px] font-mono text-[#0A0A0A] border border-[#E5E7EB] bg-white px-2.5 py-1 rounded-[4px]"
                       >
-                        {cap}
+                        {cap.title}
                       </span>
                     ))}
                   </div>
@@ -121,10 +121,10 @@ export default function WhoWeServeDetailed() {
                   <div className="flex flex-wrap gap-1.5">
                     {stakeholder.capabilities.map((cap) => (
                       <span
-                        key={cap}
+                        key={cap.title}
                         className="text-[11.5px] font-mono text-[#404040] border border-[#E5E7EB] px-2.5 py-1 rounded-[4px]"
                       >
-                        {cap}
+                        {cap.title}
                       </span>
                     ))}
                   </div>

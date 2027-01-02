@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
@@ -47,7 +47,7 @@ export default function TermsPage() {
               <h2 className="text-[20px] font-bold text-[#0A0A0A] mb-2">4. Contact</h2>
               <p>
                 Questions regarding these terms may be directed to{' '}
-                <a href="mailto:victor@barbon.tech" className="font-semibold text-[#0047FF] hover:underline">victor@barbon.tech</a>.
+                <a href="mailto:hello@barbon.tech" className="font-semibold text-[#0047FF] hover:underline">hello@barbon.tech</a>.
               </p>
             </div>
             <div className="pt-4">

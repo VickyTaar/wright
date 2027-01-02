@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import CIAHero from '@/components/sections/cia/CIAHero';
@@ -17,9 +17,9 @@ const baseUrl = 'https://barbon.tech';
 const pageUrl = `${baseUrl}/cyber-insurance-academy`;
 
 export const metadata: Metadata = {
-  title: 'Barbon CIA | Cyber Insurance Training & Certification | Barbon',
+  title: 'Barbon CIA (Cyber Insurance Academy) | Cyber Insurance Training & Certification | Barbon',
   description:
-    'Barbon CIA trains agents, brokers, insurers, and underwriters on insurance, cyber insurance, and winning clients. Structured cyber insurance training and certification across Africa and beyond.',
+    'Barbon CIA stands for Cyber Insurance Academy. It trains agents, brokers, insurers, and underwriters on insurance, cyber insurance, and winning clients across Africa and beyond.',
   keywords: [
     'Barbon CIA',
     'cyber insurance training',

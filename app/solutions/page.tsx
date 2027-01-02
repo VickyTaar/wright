@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import WhoWeServeDetailed from '@/components/sections/solutions/WhoWeServeDetailed';
@@ -32,7 +32,7 @@ export default function SolutionsPage() {
                 Cyber risk solutions for every part of the market.
               </h1>
               <p className="text-[17.5px] text-[#404040] leading-[1.65] max-w-2xl">
-                From insurers and reinsurers to brokers, managing general agents, capital markets, and public institutions | Barbon builds the cyber risk intelligence and underwriting infrastructure Africa&apos;s insurance ecosystem needs.
+                From insurers and reinsurers to brokers, managing general agents, capital markets, and public institutions, Barbon builds the cyber insurance, risk analytics, and underwriting infrastructure Africa&apos;s insurance ecosystem needs.
               </p>
             </div>
           </div>

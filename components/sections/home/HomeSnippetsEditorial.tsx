@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const snippets = [
@@ -73,13 +72,13 @@ export default function HomeSnippetsEditorial() {
                 </p>
               </div>
               <div>
-                <Link
+                <a
                   href={item.href}
                   className="inline-flex items-center gap-2 px-4 py-2 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
                 >
                   <span>{item.cta}</span>
                   <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
-                </Link>
+                </a>
               </div>
             </article>
           ))}

@@ -1,14 +1,13 @@
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 const pillars = [
   {
     num: '01',
-    title: 'Cyber Risk Intelligence',
+    title: 'Cyber Insurance & Risk Analytics',
     description:
-      'Continuous technical telemetry and an explainable 0–100 Cyber Risk Score that replace static annual questionnaires with real-time exposure monitoring across the policy lifecycle.',
+      'Continuous technical telemetry and an explainable 0–100 Cyber Risk Score that replace static annual questionnaires with real-time exposure analytics across the policy lifecycle.',
     href: '/platform',
-    linkLabel: 'Explore Cyber Risk',
+    linkLabel: 'Explore Cyber Insurance & Risk Analytics',
   },
   {
     num: '02',
@@ -22,7 +21,7 @@ const pillars = [
     num: '03',
     title: 'Barbon CIA',
     description:
-      'Structured training and certification that trains agents, brokers, and underwriters on insurance, cyber insurance, and winning clients across Africa and emerging markets.',
+      'Barbon CIA (Cyber Insurance Academy) trains agents, brokers, and underwriters on insurance, cyber insurance, and winning clients across Africa and emerging markets.',
     href: '/cyber-insurance-academy',
     linkLabel: 'Explore Barbon CIA',
   },
@@ -62,13 +61,13 @@ export default function PillarsEditorial() {
                 </p>
               </div>
               <div>
-                <Link
+                <a
                   href={pillar.href}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 text-[14px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
                 >
                   <span>{pillar.linkLabel}</span>
                   <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
-                </Link>
+                </a>
               </div>
             </div>
           ))}

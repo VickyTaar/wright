@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
@@ -47,9 +47,9 @@ export default function PrivacyPage() {
               <h2 className="text-[20px] font-bold text-[#0A0A0A] mb-2">4. Contact Us</h2>
               <p>
                 For privacy questions or data requests, contact{' '}
-                <a href="mailto:victor@barbon.tech" className="font-semibold text-[#0047FF] hover:underline">victor@barbon.tech</a>{' '}
+                <a href="mailto:hello@barbon.tech" className="font-semibold text-[#0047FF] hover:underline">hello@barbon.tech</a>{' '}
                 or call{' '}
-                <a href="tel:+254706906363" className="font-semibold text-[#0047FF] hover:underline">0706 906 363</a>.
+                <a href="tel:+254706906363" className="font-semibold text-[#0047FF] hover:underline">+254706906363</a>.
               </p>
             </div>
             <div className="pt-4">

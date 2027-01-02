@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { MARKET_SEGMENTS } from '@/lib/marketSolutions';
 
@@ -23,7 +22,7 @@ export default function MarketSolutionsSection() {
             </h2>
           </div>
           <p className="text-[15.5px] text-[#404040] leading-[1.65] max-w-md">
-            Purpose-built risk intelligence and underwriting infrastructure across the insurance, reinsurance, capital markets, and regulatory ecosystem.
+            Purpose-built risk analytics and underwriting infrastructure across the insurance, reinsurance, capital markets, and regulatory ecosystem.
           </p>
         </div>
 
@@ -49,13 +48,13 @@ export default function MarketSolutionsSection() {
                 </p>
               </div>
               <div>
-                <Link
+                <a
                   href={`/solutions/${segment.id}`}
                   className="inline-flex items-center gap-2 px-4 py-2 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
                 >
                   <span>Learn more</span>
                   <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
-                </Link>
+                </a>
               </div>
             </article>
           ))}

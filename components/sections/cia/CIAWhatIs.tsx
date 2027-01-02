@@ -1,4 +1,4 @@
-﻿export default function CIAWhatIs() {
+export default function CIAWhatIs() {
   return (
     <section
       className="section-spacing bg-white border-b border-[#E5E7EB]"
@@ -16,7 +16,7 @@
             What is Barbon CIA?
           </h2>
           <p className="text-[17px] text-[#404040] leading-[1.65]">
-            Barbon CIA is the professional education initiative of Barbon Insurance Technologies, training agents, brokers, and underwriters on insurance, cyber insurance, and winning clients.
+            Barbon CIA stands for <strong className="text-[#0A0A0A]">Cyber Insurance Academy</strong>, the professional education initiative of Barbon Insurance Technologies training agents, brokers, and underwriters on insurance, cyber insurance, and winning clients.
           </p>
         </div>
 

@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowRight, Mail, Phone } from 'lucide-react';
 
 export default function CTAEditorial() {
@@ -21,38 +20,38 @@ export default function CTAEditorial() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
-              <Link
+              <a
                 href="/demo"
                 id="cta-briefing-primary"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors"
               >
                 <span>Request a Briefing</span>
                 <ArrowRight size={15} aria-hidden="true" />
-              </Link>
-              <Link
+              </a>
+              <a
                 href="/contact"
                 id="cta-contact-secondary"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-[6px] transition-colors group"
               >
                 <span>Contact our team</span>
                 <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
-              </Link>
+              </a>
             </div>
 
             <div className="pt-6 border-t border-[#E5E7EB] flex flex-wrap items-center gap-x-8 gap-y-3 text-[14px] text-[#0A0A0A]">
               <a
-                href="mailto:victor@barbon.tech"
+                href="mailto:hello@barbon.tech"
                 className="inline-flex items-center gap-2 font-medium hover:text-[#0047FF] transition-colors"
               >
                 <Mail size={15} className="text-[#0047FF]" aria-hidden="true" />
-                victor@barbon.tech
+                hello@barbon.tech
               </a>
               <a
                 href="tel:+254706906363"
                 className="inline-flex items-center gap-2 font-medium hover:text-[#0047FF] transition-colors"
               >
                 <Phone size={15} className="text-[#0047FF]" aria-hidden="true" />
-                0706 906 363
+                +254706906363
               </a>
               <span className="text-[13px] text-[#6B7280]">
                 Responses within one business day

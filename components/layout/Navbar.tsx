@@ -1,13 +1,12 @@
-﻿'use client';
+'use client';
 
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState, useEffect } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 
 const navLinks = [
-  { label: 'Cyber Risk', href: '/platform' },
+  { label: 'Cyber Insurance & Risk Analytics', href: '/platform' },
   { label: 'AI Assurance', href: '/ai' },
   { label: 'Solutions', href: '/solutions' },
   { label: 'Risk Index', href: '/risky-tech', badge: 'NEW' },
@@ -45,30 +44,29 @@ export default function Navbar() {
       <div className="container-site">
         <nav
           aria-label="Main navigation"
-          className="flex items-center gap-4 h-18"
+          className="flex items-center gap-3 h-18"
         >
-          {/* Logo, always visible, far left */}
-          <Link
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+          <a
             href="/"
             aria-label="Barbon Insurance Technologies - Home"
             className="flex items-center gap-2 shrink-0"
           >
             <Logo size={30} />
-          </Link>
+          </a>
 
-          {/* Spacer */}
           <div className="flex-1" />
 
-          {/* Desktop Nav Links, centered bubbly pill */}
+          {/* Desktop Nav Links: centered pill with full browser page navigation */}
           <div className="hidden xl:flex items-center gap-0.5 bg-[#F9FAFB] border border-[#E5E7EB] rounded-full px-1.5 py-1.5">
             {navLinks.slice(0, 7).map((link) => {
               const isActive =
                 pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
-                <Link
+                <a
                   key={link.href}
                   href={link.href}
-                  className={`relative px-3 py-1.5 text-[13px] transition-all duration-150 rounded-full flex items-center gap-1.5 whitespace-nowrap ${
+                  className={`relative px-2.5 py-1.5 text-[12.5px] transition-all duration-150 rounded-full flex items-center gap-1.5 whitespace-nowrap ${
                     isActive
                       ? 'bg-white text-[#0A0A0A] shadow-xs border border-[#E5E7EB] font-semibold'
                       : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-white font-medium'
@@ -80,21 +78,21 @@ export default function Navbar() {
                       {link.badge}
                     </span>
                   )}
-                </Link>
+                </a>
               );
             })}
           </div>
 
           {/* Medium / Tablet screens: compact pill */}
           <div className="hidden md:flex xl:hidden items-center gap-0.5 bg-[#F9FAFB] border border-[#E5E7EB] rounded-full px-1.5 py-1">
-            {navLinks.slice(0, 5).map((link) => {
+            {navLinks.slice(0, 4).map((link) => {
               const isActive =
                 pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
-                <Link
+                <a
                   key={link.href}
                   href={link.href}
-                  className={`px-2.5 py-1 text-[12.5px] rounded-full transition-all whitespace-nowrap flex items-center gap-1.5 ${
+                  className={`px-2.5 py-1 text-[12px] rounded-full transition-all whitespace-nowrap flex items-center gap-1.5 ${
                     isActive
                       ? 'bg-white text-[#0A0A0A] shadow-xs border border-[#E5E7EB] font-semibold'
                       : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-white font-medium'
@@ -106,34 +104,43 @@ export default function Navbar() {
                       {link.badge}
                     </span>
                   )}
-                </Link>
+                </a>
               );
             })}
           </div>
 
-          {/* Spacer */}
           <div className="flex-1" />
 
-          {/* Contact + Pill CTA */}
-          <div className="hidden md:flex items-center gap-3 shrink-0">
-            <Link
+          {/* About (2xl), Contact + Pill CTA */}
+          <div className="hidden md:flex items-center gap-2.5 shrink-0">
+            <a
+              href="/about"
+              className={`hidden 2xl:inline-flex px-3 py-2 text-[13px] font-medium rounded-full transition-colors whitespace-nowrap ${
+                pathname === '/about'
+                  ? 'text-[#0047FF] bg-[#F0F5FF] font-semibold'
+                  : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-[#F9FAFB]'
+              }`}
+            >
+              About
+            </a>
+            <a
               href="/contact"
-              className={`px-3.5 py-2 text-[13.5px] font-medium rounded-full transition-colors whitespace-nowrap ${
+              className={`px-3 py-2 text-[13px] font-medium rounded-full transition-colors whitespace-nowrap ${
                 pathname === '/contact'
                   ? 'text-[#0047FF] bg-[#F0F5FF] font-semibold'
                   : 'text-[#404040] hover:text-[#0A0A0A] hover:bg-[#F9FAFB]'
               }`}
             >
               Contact
-            </Link>
-            <Link
+            </a>
+            <a
               href="/demo"
               id="nav-cta"
-              className="group inline-flex items-center gap-2 px-5 py-2.5 text-[13.5px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-full transition-colors duration-150 whitespace-nowrap"
+              className="group inline-flex items-center gap-2 px-4.5 py-2.5 text-[13px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-full transition-colors duration-150 whitespace-nowrap"
             >
               <span>Request a Briefing</span>
               <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
 
           {/* Mobile toggle */}
@@ -164,7 +171,7 @@ export default function Navbar() {
               const isActive =
                 pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
-                <Link
+                <a
                   key={link.href}
                   href={link.href}
                   className={`flex items-center justify-between px-4 py-3 text-[15px] rounded-full transition-colors ${
@@ -180,24 +187,24 @@ export default function Navbar() {
                       {link.badge}
                     </span>
                   )}
-                </Link>
+                </a>
               );
             })}
             <div className="mt-4 pt-4 border-t border-[#E5E7EB] space-y-4">
-              <Link
+              <a
                 href="/demo"
                 className="flex items-center justify-center gap-2 w-full px-5 py-3.5 text-[15px] font-semibold text-white bg-[#0047FF] hover:bg-[#0038CC] rounded-full transition-colors"
                 onClick={() => setMenuOpen(false)}
               >
                 <span>Request a Briefing</span>
                 <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              </a>
               <div className="px-4 flex flex-col gap-2 text-[14px] text-[#404040]">
                 <a href="tel:+254706906363" className="hover:text-[#0047FF] font-medium">
-                  0706 906 363
+                  +254706906363
                 </a>
-                <a href="mailto:victor@barbon.tech" className="hover:text-[#0047FF] font-medium">
-                  victor@barbon.tech
+                <a href="mailto:hello@barbon.tech" className="hover:text-[#0047FF] font-medium">
+                  hello@barbon.tech
                 </a>
               </div>
             </div>

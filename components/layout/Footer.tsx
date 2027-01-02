@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { Mail, Phone } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 
@@ -6,7 +5,7 @@ const footerNav = {
   platform: {
     label: 'Platform',
     links: [
-      { label: 'Cyber Risk Intelligence', href: '/platform' },
+      { label: 'Cyber Insurance & Risk Analytics', href: '/platform' },
       { label: 'AI Risk Assurance', href: '/ai' },
       { label: 'Our Approach', href: '/security' },
       { label: 'Barbon Risk Index', href: '/risky-tech' },
@@ -27,7 +26,7 @@ const footerNav = {
     label: 'Company & Education',
     links: [
       { label: 'About Barbon', href: '/about' },
-      { label: 'Barbon CIA', href: '/cyber-insurance-academy' },
+      { label: 'Barbon CIA (Cyber Insurance Academy)', href: '/cyber-insurance-academy' },
       { label: 'Barbon BCI Program', href: '/resources/barbon-bci-program' },
       { label: 'Insights & Research', href: '/resources' },
       { label: 'Contact', href: '/contact' },
@@ -53,26 +52,27 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 lg:gap-12">
           {/* Brand column */}
           <div className="sm:col-span-2">
-            <Link href="/" className="inline-block mb-4">
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a href="/" className="inline-block mb-4">
               <Logo size={28} />
-            </Link>
+            </a>
             <p className="text-[14.5px] text-[#404040] leading-relaxed max-w-[300px] mb-6">
-              Cyber risk intelligence and underwriting infrastructure for Africa. Enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite modern technology with confidence.
+              Cyber insurance, risk analytics, and underwriting infrastructure for Africa. Enabling insurers, reinsurers, brokers, and industry stakeholders to underwrite modern technology with confidence.
             </p>
             <div className="flex flex-col gap-2.5 text-[14px] text-[#0A0A0A]">
               <a
-                href="mailto:victor@barbon.tech"
+                href="mailto:hello@barbon.tech"
                 className="hover:text-[#0047FF] transition-colors inline-flex items-center gap-2.5 font-medium"
               >
                 <Mail size={15} className="text-[#0047FF]" aria-hidden="true" />
-                victor@barbon.tech
+                hello@barbon.tech
               </a>
               <a
                 href="tel:+254706906363"
                 className="hover:text-[#0047FF] transition-colors inline-flex items-center gap-2.5 font-medium"
               >
                 <Phone size={15} className="text-[#0047FF]" aria-hidden="true" />
-                0706 906 363
+                +254706906363
               </a>
               <a
                 href="https://linkedin.com/company/barbon-insurance-technologies"
@@ -98,12 +98,12 @@ export default function Footer() {
               <ul className="space-y-2.5">
                 {section.links.map((link) => (
                   <li key={link.href}>
-                    <Link
+                    <a
                       href={link.href}
                       className="text-[14px] text-[#404040] hover:text-[#0047FF] transition-colors"
                     >
                       {link.label}
-                    </Link>
+                    </a>
                   </li>
                 ))}
               </ul>
@@ -112,14 +112,13 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom bar */}
       <div className="border-t border-[#E5E7EB]">
         <div className="container-site py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[13px] text-[#6B7280]">
           <p>
             © {currentYear} Barbon Insurance Technologies. All rights reserved.
           </p>
           <p>
-            Cyber Risk Intelligence &amp; Underwriting Infrastructure for Africa.
+            Cyber Insurance &amp; Risk Analytics Infrastructure for Africa.
           </p>
         </div>
       </div>

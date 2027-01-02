@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import ContactForm from '@/components/sections/ContactForm';
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
 };
 
 const contactDetails = [
-  { label: 'Email', value: 'victor@barbon.tech', href: 'mailto:victor@barbon.tech' },
-  { label: 'Phone', value: '0706 906 363', href: 'tel:+254706906363' },
+  { label: 'Email', value: 'hello@barbon.tech', href: 'mailto:hello@barbon.tech' },
+  { label: 'Phone', value: '+254706906363', href: 'tel:+254706906363' },
 ];
 
 export default function ContactPage() {

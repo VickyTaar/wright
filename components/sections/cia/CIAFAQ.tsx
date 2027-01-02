@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
@@ -8,7 +8,7 @@ const faqs = [
     id: 'what-is-barbon-cia',
     question: 'What is Barbon CIA?',
     answer:
-      'Barbon CIA is the professional education initiative of Barbon Insurance Technologies. It trains agents, brokers, insurers, and underwriters on insurance, cyber insurance, and winning clients, offering individual enrolment and corporate team training.',
+      'Barbon CIA stands for Cyber Insurance Academy, the professional education initiative of Barbon Insurance Technologies. It trains agents, brokers, insurers, and underwriters on insurance, cyber insurance, and winning clients, offering individual enrolment and corporate team training.',
   },
   {
     id: 'what-is-cyber-insurance-training',
